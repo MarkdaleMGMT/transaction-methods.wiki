@@ -407,7 +407,7 @@ pm2 status
 
 You will see an output similar to the screenshot below, which indicates that application **index** with ID **0** is **online**. We will need this id to interact with the deployment.
 
-![](.gitbook/assets/image.png)
+![](https://github.com/ayeshah/newGitTest/.gitbook/assets/image.png)
 
 View the logs for the application
 
@@ -417,7 +417,7 @@ pm2 log 0
 
 Sample output
 
-![](.gitbook/assets/image%20%282%29.png)
+![](https://github.com/ayeshah/newGitTest.gitbook/assets/image%20%282%29.png)
 
 
 > The server is now up and running. You can proceed with interacting with the application APIs
