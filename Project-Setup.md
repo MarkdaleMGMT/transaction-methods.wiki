@@ -1,7 +1,4 @@
 
-# Project Setup
-
-
 This document is a detailed walk-through of running the application on a new DigitalOcean Droplet (Linux distribution) provisioned with MySQL and phpMyAdmin.
 ## Connecting to your remote instance
 
