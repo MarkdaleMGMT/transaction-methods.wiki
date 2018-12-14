@@ -429,7 +429,7 @@ pm2 log 0
 
 Sample output
 
-![image](https://github.com/ayeshah/newGitTest/tree/master/.gitbook/assets/image%20%282%29.png)
+![image 1](https://user-images.githubusercontent.com/8964380/49983669-22143f00-ff32-11e8-83f1-095682a02919.png)
 
 
 > The server is now up and running. You can proceed with interacting with the application APIs
