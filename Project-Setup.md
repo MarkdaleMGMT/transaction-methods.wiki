@@ -75,8 +75,7 @@ In a web browser, you can view:
  * The MySQL/phpMyAdmin One-Click Quickstart guide: http://do.co/mysql1804#start
  * phpMyAdmin: http://142.93.148.141/phpmyadmin
     Username: admin
-    Password: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
+    Password: <php_my_admin_password>
 ```
 
 **Ensure that phpMyAdmin installation is free of any errors.**
@@ -419,7 +418,8 @@ pm2 status
 
 You will see an output similar to the screenshot below, which indicates that application **index** with ID **0** is **online**. We will need this id to interact with the deployment.
 
-![](https://github.com/ayeshah/newGitTest/tree/master/.gitbook/assets/image.png)
+![image](https://user-images.githubusercontent.com/8964380/49983611-c2b62f00-ff31-11e8-88d0-f6e38f362c64.png)
+
 
 View the logs for the application
 
@@ -429,7 +429,7 @@ pm2 log 0
 
 Sample output
 
-![](https://github.com/ayeshah/newGitTest/tree/master/.gitbook/assets/image%20%282%29.png)
+![image](https://github.com/ayeshah/newGitTest/tree/master/.gitbook/assets/image%20%282%29.png)
 
 
 > The server is now up and running. You can proceed with interacting with the application APIs
