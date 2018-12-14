@@ -21,7 +21,7 @@ Welcome to Ubuntu 18.04.1 LTS (GNU/Linux 4.15.0-38-generic x86_64)
 
   System load:  0.0               Processes:           111
   Usage of /:   9.0% of 24.06GB   Users logged in:     0
-  Memory usage: 48%               IP address for eth0: 142.93.148.141
+  Memory usage: 48%               IP address for eth0: <server_ip_address>
   Swap usage:   0%
 
   Get cloud support with Ubuntu Advantage Cloud Guest:
@@ -44,7 +44,7 @@ All ports are BLOCKED except 22 (SSH), 80 (HTTP), 443 (HTTPS), and 3306 (MySQL).
 
 In a web browser, you can view:
  * The MySQL/phpMyAdmin One-Click Quickstart guide: http://do.co/mysql1804#start
- * phpMyAdmin: http://142.93.148.141/phpmyadmin
+ * phpMyAdmin: http://<server_ip_address>/phpmyadmin
     Username: admin
     Password: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
@@ -55,6 +55,18 @@ On the server:
 For help and more information, visit http://do.co/mysql1804
 
 ```
+
+Credentials to login into phpMyAdmin
+
+```text
+In a web browser, you can view:
+ * The MySQL/phpMyAdmin One-Click Quickstart guide: http://do.co/mysql1804#start
+ * phpMyAdmin: http://<server_ip_address>/phpmyadmin
+    Username: <user_name>
+    Password: <php_my_admin_password>
+
+```
+
 
 Credentials to login into phpMyAdmin
 
