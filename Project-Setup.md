@@ -429,7 +429,7 @@ pm2 log 0
 
 Sample output
 
-![image 1](https://user-images.githubusercontent.com/8964380/49983669-22143f00-ff32-11e8-83f1-095682a02919.png)
+![image 2](https://user-images.githubusercontent.com/8964380/49983692-41ab6780-ff32-11e8-91fc-b9430221a942.png)
 
 
 > The server is now up and running. You can proceed with interacting with the application APIs
