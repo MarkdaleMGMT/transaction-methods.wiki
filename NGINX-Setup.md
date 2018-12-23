@@ -231,6 +231,7 @@ Then enter:
 sudo nano /etc/php/7.2/fpm/php.ini
 ```
 > The current version of php is 7.2 at the time of writing this guide.
+
 Similar to before, a text editor will appear, then scroll down until you see Paths and Directories
 as shown:
 
