@@ -387,6 +387,7 @@ reach the end of each line you want to change and then press the delete/backspac
 
 After your changes lets save the code by press control + x, then when prompted to confirm
 > Save to modified buffer?
+
 Press y. Then press enter to override the existing file. Again, do
 not change the filename.
 
