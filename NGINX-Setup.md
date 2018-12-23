@@ -109,15 +109,17 @@ deny all;
 ```
 So to do so, using your arrow keys press the down button (or use scroll), until your cursor
 reaches the line that says server{ , below the chunk of comments at the top. Now press
-control + shift + 6.
-Now at the bottom of the screen it should say [Mark Set].
+**control + shift + 6**.
+
+Now at the bottom of the screen, it should say **[Mark Set]**.
+
 Now scroll down, or press the down arrow key, and you should see the lines being highlighted
 as you scroll down.
 Then, scroll all the way to the bottom of the file, and it should look like this:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379628-a0509f80-061c-11e9-93c6-e3affcd705cc.png" width="600px" alt="image2">
 
-Now press control + k, and everything should delete leaving you with the following below:
+Now press **control + k**, and everything should delete leaving you with the following below:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
 
@@ -127,14 +129,14 @@ Then copy and paste the above code of what we want the file to look like into th
 
 The formatting of the copy and pasted text does not matter.
 > Note: Replace the http://159.203.7.30/; next to server_name with the ip address of the
-server, so it should look like: server_name http://ip address/; Remember to add the ; symbol
+server, so it should look like: server_name http://ipaddress/; Remember to add the ; symbol
 at the end!
 
 We do this by using the arrow keys to go down to the line that says server_name.
 Then use the right arrow to reach the end of the line and press backspace/delete and type
 in http://ipaddress/;
 
-To save the file press control + x, which should show a prompt at the bottom saying Save
+To save the file press **control + x**, which should show a prompt at the bottom saying Save
 modified buffer?, then press Y, and hit enter when asked for the file name. Do not save it as
 a different file, we want to overwrite the existing one.
 
@@ -242,7 +244,7 @@ So it should look like this, where the cursor is:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379697-5f598a80-061e-11e9-98ad-9efcea21c767.png" width="600px" alt="image7">
 
-Then press control + x, then press Y, then press enter, as we did before with the other text file.
+Then press **control + x**, then press Y, then press enter, as we did before with the other text file.
 
 Now being brought back to the terminal, enter:
 ```
@@ -300,7 +302,7 @@ Enter
 ```
 exit
 ```
-To exit the the MySQL command line.
+To exit the MySQL command line.
 
 ## Setting up APIs
 Now back at the terminal, install Node.JS with the following commands:
@@ -385,7 +387,7 @@ the database from dev to whatever your database name is.
 _Remember_ to include quotation marks around each of these. You can change all these variables by using the arrow keys to
 reach the end of each line you want to change and then press the delete/backspace button.
 
-After your changes lets save the code by press control + x, then when prompted to confirm
+After your changes lets save the code by press **control + x**, then when prompted to confirm
 > Save to modified buffer?
 
 Press y. Then press enter to override the existing file. Again, do
