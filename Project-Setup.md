@@ -416,7 +416,7 @@ Get the application ID from pm2 and verify that the application is running
 pm2 status
 ```
 
-You will see an output similar to the screenshot below, which indicates that application **server** with ID **0** is **online**. We will need this id to interact with the deployment.
+You will see an output similar to the screenshot below, which indicates that application **server** with ID **id** is **online**. We will need this id to interact with the deployment.
 
 ![11](https://user-images.githubusercontent.com/8964380/50655023-cb13ef80-0f5c-11e9-9dca-3cbb469765e6.PNG)
 
@@ -425,7 +425,7 @@ You will see an output similar to the screenshot below, which indicates that app
 View the logs for the application
 
 ```text
-pm2 log 0
+pm2 log <id>
 ```
 
 Sample output
