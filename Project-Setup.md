@@ -161,10 +161,10 @@ git clone https://github.com/MarkdaleMGMT/transaction-methods.git
 
 ### Configure Port and Firewall Access
 
-You can configure the code by changing the value of port variable in index.js
+You can configure the code by changing the value of port variable in server.js
 
 ```javascript
-//index.js
+//server.js
 const port = 3000 // port
 ```
 
@@ -375,7 +375,7 @@ GRANT ALL PRIVILEGES ON `live`.* TO 'app'@'%';
 
 #### Application Configuration
 
-Configure the above database credentials in the node application by changing the variable database\_pass in index.js. Replace &lt;ip\_address&gt; with ip address of your server and &lt;db\_password&gt; with the password configured in the above section.
+Configure the above database credentials in the node application by changing the variable database\_pass in server.js. Replace &lt;ip\_address&gt; with ip address of your server and &lt;db\_password&gt; with the password configured in the above section.
 
 ```javascript
 // development database credentials
@@ -407,7 +407,7 @@ npm install
 Start the node server using pm2
 
 ```text
-pm2 start index.js
+pm2 start server.js
 ```
 
 Get the application ID from pm2 and verify that the application is running 
@@ -416,7 +416,7 @@ Get the application ID from pm2 and verify that the application is running
 pm2 status
 ```
 
-You will see an output similar to the screenshot below, which indicates that application **index** with ID **0** is **online**. We will need this id to interact with the deployment.
+You will see an output similar to the screenshot below, which indicates that application **server** with ID **0** is **online**. We will need this id to interact with the deployment.
 
 ![image](https://user-images.githubusercontent.com/8964380/49983611-c2b62f00-ff31-11e8-88d0-f6e38f362c64.png)
 
