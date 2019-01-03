@@ -418,7 +418,8 @@ pm2 status
 
 You will see an output similar to the screenshot below, which indicates that application **server** with ID **0** is **online**. We will need this id to interact with the deployment.
 
-![image](https://user-images.githubusercontent.com/8964380/49983611-c2b62f00-ff31-11e8-88d0-f6e38f362c64.png)
+![11](https://user-images.githubusercontent.com/8964380/50655023-cb13ef80-0f5c-11e9-9dca-3cbb469765e6.PNG)
+
 
 
 View the logs for the application
@@ -429,7 +430,7 @@ pm2 log 0
 
 Sample output
 
-![image 2](https://user-images.githubusercontent.com/8964380/49983692-41ab6780-ff32-11e8-91fc-b9430221a942.png)
+![12](https://user-images.githubusercontent.com/8964380/50655029-cea77680-0f5c-11e9-9f7f-69ad831f7d24.PNG)
 
 
 > The server is now up and running. You can proceed with interacting with the application APIs
