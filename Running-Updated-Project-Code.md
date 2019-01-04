@@ -1,4 +1,3 @@
-# Running Updated Project Code
 
 This post assumes that you already have the basic project setup on your Linux machine. If not, please refer to **Project Setup** wiki
 
