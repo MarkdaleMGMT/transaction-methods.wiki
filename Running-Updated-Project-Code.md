@@ -32,7 +32,7 @@ git checkout <branch_name>
 git fetch origin
 ```
 
- Merge the changes from the branch **&lt;branch\_name&gt;** of the repository 
+ Merge the changes from the branch **&lt;branch\_name&gt;** of remote repository into your local repository
 
 ```text
 git pull origin <branch_name>
