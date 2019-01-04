@@ -38,6 +38,11 @@ git fetch origin
 git pull origin <branch_name>
 ```
 
+Update project based dependencies
+```text
+npm install
+```
+
 Get the application ID from the below command. In this case the app\_id is 0
 
 ```text
