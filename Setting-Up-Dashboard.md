@@ -1,5 +1,3 @@
-# markdale_frontend
-
 ### Installation
 
 First ssh to the server.
