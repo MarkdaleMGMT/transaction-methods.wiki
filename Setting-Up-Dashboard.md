@@ -43,7 +43,9 @@ location /dashboard{
 So scroll down and copy and paste the above block as shown in the image.
 
 <img width="500" alt="image2" src="https://user-images.githubusercontent.com/40908164/51008226-ebbde580-1518-11e9-96ef-085e75cfa0c0.png">
+
 > Note: The server_name should be showing your server ip instead.
+
 Now press control + x, and then press y to confirm that you wish to save your edits, and then press enter to ensure you are overriding the previous config file.
 
 Then to check if your updates have the correct syntax, enter the following:
