@@ -69,3 +69,4 @@ Which results in:
 root@dev-server-markdale:~# sudo systemctl restart nginx
 root@dev-server-markdale:~# 
 ```
+The dashboard should now be hosted on http://server-ip/dashboard
