@@ -16,8 +16,8 @@ We will also be using the Project feature on Github to update the progress. Each
 2. **In Progress**: feature is under development
 3. **Under Review**: feature has been completed and is waiting to be tested
 4. **Tested**: feature has been tested and validated and is ready to be merged to the main codebase
-5. **Done**:  feature has been merged into the latest stable codebase
-6. **Released**: feature has been deployed to production
+5. **Done**:  feature has been merged into the latest stable codebase (i.e. `develop` branch)
+6. **Released**: feature has been deployed to production (i.e. merged into the `master` branch)
 
 Updating the status of a feature is restricted as follows:
 
