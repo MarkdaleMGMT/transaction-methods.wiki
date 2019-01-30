@@ -82,11 +82,9 @@ server {
         # SSL configuration
         #...
         root /usr/share/nginx/html;
-        #/var/www/html;
         index index.php index.html index.htm index.nginx-debian.html;
         server_name 159.203.7.30;
         location / {
-                #try_files $uri $uri/ =404;
                 proxy_pass http://localhost:3000;
                 proxy_http_version 1.1;
                 proxy_set_header Upgrade $http_upgrade;
