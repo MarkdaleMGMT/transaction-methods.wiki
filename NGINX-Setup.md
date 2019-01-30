@@ -127,7 +127,8 @@ Now press **control + k**, and everything should delete leaving you with the fol
 
 Then copy and paste the above code of what we want the file to look like into the terminal.
 
-![image](https://user-images.githubusercontent.com/8964380/51957342-4b712780-2419-11e9-8f05-ed2a5e5a8ad8.png)
+![image](https://user-images.githubusercontent.com/8964380/51957404-8d01d280-2419-11e9-9691-4f3d1c49d220.png)
+
 
 
 The formatting of the copy and pasted text does not matter.
