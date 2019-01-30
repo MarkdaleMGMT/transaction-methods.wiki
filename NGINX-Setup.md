@@ -178,7 +178,7 @@ Active: active (running) since Fri 2018-12-21 20:00:17 UTC; 58min ago
 Make sure that it says Active: active (running).
 Now enter the following the allow NGINX to access the firewall:
 ```
-sudo ufw allow ’Nginx HTTP’
+sudo ufw allow 'Nginx HTTP'
 ```
 Which you shows:
 ```
