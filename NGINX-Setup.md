@@ -76,7 +76,6 @@ server {
 ```
 We want the file to look like the following below (the method will be shown below):
 ```
-
 server {
         listen 80 default_server;
         listen [::]:80 default_server;
