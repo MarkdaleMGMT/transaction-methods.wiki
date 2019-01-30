@@ -255,6 +255,13 @@ so your terminal looks like:
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart php7.2-fpm
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
+
+Finally enter the following command:
+```
+root@phpmyadmin-s-1vcpu-1gb-tor1-01:sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
+
+```
+
 Now you can try accessing phpMyAdmin with http://ipaddress/phpmyadmin on your web
 browser, i.e http://159.203.7.30/phpmyadmin/. And login with your username and password.
 > There has been reports that after reconfiguring phpMyAdmin, despite not selecting to delete the database,it still was wiped thus if it doesn’t show up on phpMyAdmin, i.e the dev or live database, then
