@@ -84,7 +84,7 @@ server {
         root /usr/share/nginx/html;
         #/var/www/html;
         index index.php index.html index.htm index.nginx-debian.html;
-        server_name 142.93.148.141;
+        server_name 159.203.7.30;
         location / {
                 #try_files $uri $uri/ =404;
                 proxy_pass http://localhost:3000;
@@ -132,13 +132,13 @@ Then copy and paste the above code of what we want the file to look like into th
 
 
 The formatting of the copy and pasted text does not matter.
-> Note: Replace the http://159.203.7.30/; next to server_name with the ip address of the
-server, so it should look like: server_name http://ipaddress/; Remember to add the ; symbol
+> Note: Replace the 159.203.7.30; next to server_name with the ip address of the
+server, so it should look like: server_name ipaddress; Remember to add the ; symbol
 at the end!
 
 We do this by using the arrow keys to go down to the line that says server_name.
 Then use the right arrow to reach the end of the line and press backspace/delete and type
-in http://ipaddress/;
+in ipaddress;
 
 To save the file press **control + x**, which should show a prompt at the bottom saying Save
 modified buffer?, then press Y, and hit enter when asked for the file name. Do not save it as
