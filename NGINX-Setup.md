@@ -256,9 +256,9 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart php7.2-fpm
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
 
-Finally enter the following command:
+Finally enter the following command. This removes a known bug in phpMyAdmin:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
+sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 
 ```
 
