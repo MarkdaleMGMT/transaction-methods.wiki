@@ -127,7 +127,8 @@ Now press **control + k**, and everything should delete leaving you with the fol
 
 Then copy and paste the above code of what we want the file to look like into the terminal.
 
-<img src="https://user-images.githubusercontent.com/40908164/50379739-b14ee000-061f-11e9-896c-0002823d412d.png" width="600px" alt="image4">
+![image](https://user-images.githubusercontent.com/8964380/51957342-4b712780-2419-11e9-8f05-ed2a5e5a8ad8.png)
+
 
 The formatting of the copy and pasted text does not matter.
 > Note: Replace the http://159.203.7.30/; next to server_name with the ip address of the
