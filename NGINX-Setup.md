@@ -76,35 +76,38 @@ server {
 ```
 We want the file to look like the following below (the method will be shown below):
 ```
+
 server {
-listen 80 default_server;
-listen [::]:80 default_server;
-# SSL configuration
-#...
-root /var/www/html;
-index index.php index.html index.htm index.nginx-debian.html;
-server_name http://159.203.7.30/;
-location / {
-proxy_pass http://localhost:3000;
-proxy_http_version 1.1;
-proxy_set_header Upgrade $http_upgrade;
-proxy_set_header Connection ’upgrade’;
-proxy_set_header Host $host;
-proxy_cache_bypass $http_upgrade;
-}
-location /phpmyadmin {
-}
-location ~ \.php$ {
-include snippets/fastcgi-php.conf;
-root /usr/share/;
-fastcgi_pass unix:/var/run/php/php7.2-fpm.sock;
-}
-location ~ \.(.+\.(jpg|jpeg|gif|css|png|js|ico|html|xml|txt))$ {
-root /usr/share/phpmyadmin;
-}
-location ~ /\.ht {
-deny all;
-}
+        listen 80 default_server;
+        listen [::]:80 default_server;
+        # SSL configuration
+        #...
+        root /usr/share/nginx/html;
+        #/var/www/html;
+        index index.php index.html index.htm index.nginx-debian.html;
+        server_name 142.93.148.141;
+        location / {
+                try_files $uri $uri/ =404;
+        #proxy_pass http://localhost:3000;
+        #proxy_http_version 1.1;
+        #proxy_set_header Upgrade $http_upgrade;
+        #proxy_set_header Connection ’upgrade’;
+        #proxy_set_header Host $host;
+        #proxy_cache_bypass $http_upgrade;
+        }
+        location /phpmyadmin {
+        }
+        location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        root /usr/share/;
+        fastcgi_pass unix:/var/run/php/php7.2-fpm.sock;
+        }
+        location ~ \.(.+\.(jpg|jpeg|gif|css|png|js|ico|html|xml|txt))$ {
+        root /usr/share/phpmyadmin;
+        }
+        location ~ /\.ht {
+        deny all;
+        }
 }
 ```
 So to do so, using your arrow keys press the down button (or use scroll), until your cursor
@@ -259,7 +262,6 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 Finally enter the following command. This removes a known bug in phpMyAdmin:
 ```
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
-
 ```
 
 Now you can try accessing phpMyAdmin with http://ipaddress/phpmyadmin on your web
