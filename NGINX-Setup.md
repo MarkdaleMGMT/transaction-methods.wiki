@@ -218,7 +218,7 @@ press tab and the highlighted cursor should be on Ok and then hit enter.
 Now you should be brought back to the terminal again.
 Enter the following command:
 ```
-sudo ln -s /usr/share/phpmyadmin /usr/share/nginx/html
+sudo ln -s /usr/share/phpmyadmin /var/www/html
 ```
 So your terminal looks like the following:
 ```
