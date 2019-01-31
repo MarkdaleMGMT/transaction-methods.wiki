@@ -81,7 +81,7 @@ server {
         listen [::]:80 default_server;
         # SSL configuration
         #...
-        root /usr/share/nginx/html;
+        root /var/www/html;
         index index.php index.html index.htm index.nginx-debian.html;
         server_name 159.203.7.30;
         location / {
