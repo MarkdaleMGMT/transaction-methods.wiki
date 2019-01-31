@@ -222,8 +222,7 @@ sudo ln -s /usr/share/phpmyadmin /var/www/html
 ```
 So your terminal looks like the following:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ln -s /usr/share/phpmyadmin
-/usr/share/nginx/html
+root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ln -s /usr/share/phpmyadmin /var/www/html
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
 Then enter:
