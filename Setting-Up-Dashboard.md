@@ -21,7 +21,7 @@ cd markdale_frontend
 ```
 Then input your server's ip into our frontend files with the following command:
 ```
-sed 's/localhost:3000/165.227.35.11/g' index.js
+sed -i 's/localhost:3000/165.227.35.11/g' index.js
 ```
 > Note: Replace 165.227.35.11 with your server ip before entering the command
 
