@@ -247,13 +247,15 @@ So it should look like this, where the cursor is:
 
 Then press **control + x**, then press Y, then press enter, as we did before with the other text file.
 
-Now being brought back to the terminal, enter:
+Now being brought back to the terminal, enter the following commands one at a time:
 ```
 sudo systemctl restart php7.2-fpm
+sudo systemctl restart nginx
 ```
 so your terminal looks like:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart php7.2-fpm
+root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart nginx
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
 
