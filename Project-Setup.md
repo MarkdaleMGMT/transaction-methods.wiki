@@ -310,7 +310,8 @@ const database_pass = {
 ```
 
 ## Architecture
-![image](https://user-images.githubusercontent.com/8964380/52172415-a61dc280-273c-11e9-84f0-ccc944e7fa27.png)
+![image](https://user-images.githubusercontent.com/8964380/52172435-f7c64d00-273c-11e9-8337-a92495ad6b07.png)
+
 
 The application will have a single web-based interface which is connected to two back-end servers \(NodeJS\):
 
