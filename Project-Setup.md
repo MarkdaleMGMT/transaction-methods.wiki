@@ -327,7 +327,7 @@ The application will have a single web-based interface which is connected to two
 
 These two servers will communicate with a single MySQL database 
 
-## Download Source Code
+## Run Project Backend
 
 Create 2 directories in your home directory, one for core server  and the other for front-end server code base
 
