@@ -1,6 +1,8 @@
 
 This document is a detailed walk-through of running the application on a new DigitalOcean Droplet (Linux distribution) provisioned with MySQL and phpMyAdmin.
-## Connecting to your remote instance
+# Project Setup
+
+##  Connect to your remote instance
 
 From the command line, ssh into the remote instance, replace **&lt;ip\_address&gt;** with the IP of your server
 
@@ -65,17 +67,6 @@ In a web browser, you can view:
     Username: <user_name>
     Password: <php_my_admin_password>
 
-```
-
-
-Credentials to login into phpMyAdmin
-
-```text
-In a web browser, you can view:
- * The MySQL/phpMyAdmin One-Click Quickstart guide: http://do.co/mysql1804#start
- * phpMyAdmin: http://142.93.148.141/phpmyadmin
-    Username: admin
-    Password: <php_my_admin_password>
 ```
 
 **Ensure that phpMyAdmin installation is free of any errors.**
@@ -146,88 +137,11 @@ root@phpmyadmin-ayesha:~# pm2 --version
 
 
 
-> At this point you have all the required packages installed on your instance
+{% hint style="success" %}
+ At this point you have all the required packages installed on your instance
+{% endhint %}
 
-
-## Download Source Code
-
-Navigate to the directory &lt;path/to/project&gt; where you want to download the project code and then type the following command to fetch the code: 
-
-```
-git clone https://github.com/MarkdaleMGMT/transaction-methods.git
-```
-
-## Configure Project
-
-### Configure Port and Firewall Access
-
-You can configure the code by changing the value of port variable in server.js
-
-```javascript
-//server.js
-const port = 3000 // port
-```
-
-In this case, the application is configured to run on port 3000. To access the application, we need to allow traffic on this port if you have not previously done so.
-
-View firewall rules 
-
-```bash
-sudo ufw status verbose
-```
-
-```text
-Status: active
-Logging: on (low)
-Default: deny (incoming), allow (outgoing), disabled (routed)
-New profiles: skip
-To                         Action      From
---                         ------      ----
-22/tcp                     LIMIT IN    Anywhere
-443/tcp                    ALLOW IN    Anywhere
-80/tcp                     ALLOW IN    Anywhere
-3306                       ALLOW IN    Anywhere
-22/tcp (v6)                LIMIT IN    Anywhere (v6)
-443/tcp (v6)               ALLOW IN    Anywhere (v6)
-80/tcp (v6)                ALLOW IN    Anywhere (v6)
-3306 (v6)                  ALLOW IN    Anywhere (v6)
-
-```
-
-Allow access on port. Replace &lt;**port\_number&gt;** with the port you configured
-
-```text
-sudo ufw allow <port_number>
-```
-
-Verify that the rule has been added
-
-```text
-sudo ufw status verbose
-```
-
-```text
-Status: active
-Logging: on (low)
-Default: deny (incoming), allow (outgoing), disabled (routed)
-New profiles: skip
-
-To                         Action      From
---                         ------      ----
-22/tcp                     LIMIT IN    Anywhere
-443/tcp                    ALLOW IN    Anywhere
-80/tcp                     ALLOW IN    Anywhere
-3306                       ALLOW IN    Anywhere
-3000/tcp                   ALLOW IN    Anywhere
-22/tcp (v6)                LIMIT IN    Anywhere (v6)
-443/tcp (v6)               ALLOW IN    Anywhere (v6)
-80/tcp (v6)                ALLOW IN    Anywhere (v6)
-3306 (v6)                  ALLOW IN    Anywhere (v6)
-3000/tcp (v6)              ALLOW IN    Anywhere (v6)
-
-```
-
-### Configure Database
+## Configure Database
 
 #### Schema Configuration
 
@@ -261,6 +175,9 @@ Create a database called **live**:
 
 ```text
 mysql> CREATE DATABASE live;
+```
+
+```text
 Query OK, 1 row affected (0.00 sec)
 ```
 
@@ -268,6 +185,9 @@ Switch to the **live** database.
 
 ```text
 mysql> USE live;
+```
+
+```text
 Reading table information for completion of table and column names
 You can turn off this feature to get a quicker startup with -A
 
@@ -375,7 +295,7 @@ GRANT ALL PRIVILEGES ON `live`.* TO 'app'@'%';
 
 #### Application Configuration
 
-Configure the above database credentials in the node application by changing the variable database\_pass in server.js. Replace &lt;ip\_address&gt; with ip address of your server and &lt;db\_password&gt; with the password configured in the above section.
+Configure the above database credentials in the node application by changing the variable database\_pass in index.js. Replace &lt;ip\_address&gt; with ip address of your server and &lt;db\_password&gt; with the password configured in the above section.
 
 ```javascript
 // development database credentials
@@ -389,16 +309,43 @@ const database_pass = {
 
 ```
 
-## Run the Application
+## Architecture
 
-Switch to the project directory. Replace path to project with the directory where you have placed the project code
+The application will have a single web-based interface which is connected to two back-end servers \(NodeJS\):
+
+1. Front-end Server
+
+* this contains all APIs required by the user interface \(e.g. authentication, signing up, etc ...\)
+* running on port 3001
+
+2. Core back-end server: 
+
+* this contains all transaction related APIs \(transaction methods, getting trial balance,etc \)
+* running on port 3000
+
+These two servers will communicate with a single MySQL database 
+
+## Download Source Code
+
+Create 2 directories in your home directory, one for core server  and the other for front-end server code base
 
 ```text
-cd <path/to/project>
-cd transaction-methods
+cd ~
+mkdir frontend-server
+mkdir core-server
 ```
 
-**Install project-related dependencies**
+### Setup Core Server
+
+Navigate to the **core-server** directory and download the source code. The `master` branch contains the stable code for core server
+
+```
+cd core-server
+git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
+git checkout master
+```
+
+Install project-related dependencies
 
 ```text
 npm install
@@ -410,34 +357,140 @@ Start the node server using pm2
 pm2 start server.js
 ```
 
-Get the application ID from pm2 and verify that the application is running 
+View the logs for the core server
+
+```text
+pm2 log server
+```
+
+Sample output. The server is running on port 3000
+
+![image](https://user-images.githubusercontent.com/8964380/52172063-dc0b7880-2735-11e9-96f5-8bbcdf0d1fca.png)
+
+### Setup Front-end Server
+
+Navigate to the **frontend-server** directory and download the source code. The `frontend_apis` branch creates the stable code for front-end server
+
+```
+cd frontend-server
+git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
+git checkout frontend_apis
+```
+
+Install project-related dependencies
+
+```text
+npm install
+```
+
+Start the node server using pm2
+
+```text
+mv server.js frontend_server.js
+pm2 start frontend_server.js
+```
+
+View the logs for the front-end server
+
+```text
+pm2 log frontend_server
+```
+
+Sample output. The front-end server is running on port 3001
+
+![image](https://user-images.githubusercontent.com/8964380/52172049-a5356280-2735-11e9-86e6-8db89b814537.png)
+
+To view the status of the running servers type the following command 
 
 ```text
 pm2 status
 ```
 
-You will see an output similar to the screenshot below, which indicates that application **server** with ID **id** is **online**. We will need this id to interact with the deployment.
+You will see an output similar to the screenshot below, which indicates that **frontend\_server** with **ID** **0** and **server** \(core server\) with **ID 1** is **online**. We will need this id to interact with the deployment.
 
-![11](https://user-images.githubusercontent.com/8964380/50655023-cb13ef80-0f5c-11e9-9dca-3cbb469765e6.PNG)
+![image](https://user-images.githubusercontent.com/8964380/52172084-51774900-2736-11e9-8f80-2709663fd4b0.png)
 
+##  Configure NGINX and routing 
 
+Follow the steps in the [https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup) to setup the nginx server and phpMyAdmin
 
-View the logs for the application
+Modify nginx configuration to allow routing of requests between to the core and front-end server
+
+1. Update the default configuration file
 
 ```text
-pm2 log <id>
+nano /etc/nginx/sites-available/default
 ```
 
-Sample output
+2.  Navigate the cursor until it reaches the start of line that says `server{` and press **control + shift + 6**. It should say **\[Mark Set\]** at the bottom of the screen. Hold the down arrow until you have selected the entire file. Your screen should look like the one below
 
-![12](https://user-images.githubusercontent.com/8964380/50655029-cea77680-0f5c-11e9-9f7f-69ad831f7d24.PNG)
+![image](https://user-images.githubusercontent.com/8964380/52172190-88e6f500-2738-11e9-81dc-11b66d1bf28a.png)
 
+3. Delete the selected lines by pressing **Ctrl+ k.** Copy the below the configurations and paste it onto the file
 
-> The server is now up and running. You can proceed with interacting with the application APIs
+```text
+server {
+        listen 80 default_server;
+        listen [::]:80 default_server;
+        # SSL configuration
+        #...
+        root /var/www/html;
+        index index.php index.html index.htm index.nginx-debian.html;
+        server_name 142.93.148.141;
+        location / {
+                proxy_pass http://localhost:3000;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection ’upgrade’;
+                proxy_set_header Host $host;
+                proxy_cache_bypass $http_upgrade;
+        }
+        location /frontend {
+                proxy_pass http://localhost:3001;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection ’upgrade’;
+                proxy_set_header Host $host;
+                proxy_cache_bypass $http_upgrade;
+        }
+        location /dashboard {
+                alias /var/www/markdale_frontend;
+                try_files $uri $uri/ /index.html =404;
+        }
+        location /phpmyadmin {
+        }
+        location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        root /usr/share/;
+        fastcgi_pass unix:/var/run/php/php7.2-fpm.sock;
+        }
+        location ~ \.(.+\.(jpg|jpeg|gif|css|png|js|ico|html|xml|txt))$ {
+        root /usr/share/phpmyadmin;
+        }
+        location ~ /\.ht {
+        deny all;
+        }
+}
 
+```
 
+4.  Test if the config file has the correct syntax
 
+```text
+sudo nginx -t
+```
 
+Which results in:
 
- 
+```text
+root@phpmyadmin-ayesha:/etc/nginx/sites-available# sudo nginx -t
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+```
+
+5. Restart the server 
+
+```text
+sudo service nginx restart
+```
 
