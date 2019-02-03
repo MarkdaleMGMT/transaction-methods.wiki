@@ -347,6 +347,13 @@ git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
 git checkout master
 ```
 
+Ensure that the server is configured to run on port 3000, this can be verified by looking at the port variable in server.js file
+
+```
+//server.js
+const port = 3000 // port
+```
+
 Install project-related dependencies
 
 ```text
@@ -390,6 +397,13 @@ Start the node server using pm2
 ```text
 mv server.js frontend_server.js
 pm2 start frontend_server.js
+```
+
+Ensure that the server is configured to run on port 3001, this can be verified by looking at the port variable in frontend_server.js file
+
+```
+//frontend_server.js
+const port = 3001 // port
 ```
 
 View the logs for the front-end server
