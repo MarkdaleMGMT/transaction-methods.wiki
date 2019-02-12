@@ -1,10 +1,11 @@
 
 This post assumes that you already have the basic project setup on your Linux machine. If not, please refer to **Project Setup** wiki
 
-Once you are logged into the server, go to the directory where your project code is downloaded
+
+Once you are logged into the server, go to the directory where your project code is downloaded by replacing **</path/to/project>** with path to where your project is downloaded
 
 ```text
-cd /path/to/project
+cd </path/to/project>
 ```
 
 List all the remote repositories
