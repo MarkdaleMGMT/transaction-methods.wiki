@@ -37,6 +37,6 @@ Below are quick links for developers to refer to:
 
 1. [Project Development & Git Workflow](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Development-&-Git-Workflow) **(must read)**
 2. [API Documentation](https://documenter.getpostman.com/view/1176933/RznELeSs)
-3. Running updated project code
+3. [Running updated project code](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Running-Updated-Project-Code)
 4. Restore database from backups
 
