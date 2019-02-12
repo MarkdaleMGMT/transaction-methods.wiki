@@ -1,7 +1,22 @@
 This wiki is the main source for developers contributing to/ working with the project
 
 # Project Architecture
+![image](https://user-images.githubusercontent.com/8964380/52172435-f7c64d00-273c-11e9-8337-a92495ad6b07.png)
 
+
+The application will have a single web-based interface which is connected to two back-end servers \(NodeJS\):
+
+1. Front-end Server
+
+* this contains all APIs required by the user interface \(e.g. authentication, signing up, etc ...\)
+* running on port 3001
+
+2. Core back-end server: 
+
+* this contains all transaction related APIs \(transaction methods, getting trial balance,etc \)
+* running on port 3000
+
+These two servers will communicate with a single MySQL database 
 
 # Setup Guide
 
