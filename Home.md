@@ -36,7 +36,7 @@ This section contains the step-by-step guide to bring a freshly installed Linux 
 Below are quick links for developers to refer to:
 
 1. Project Development Workflow **(must read)**
-2. API Documentation
+2. [API Documentation](https://documenter.getpostman.com/view/1176933/RznELeSs)
 3. Running updated project code
 4. Restore database from backups
 
