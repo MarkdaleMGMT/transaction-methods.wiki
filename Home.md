@@ -23,7 +23,7 @@ These two servers will communicate with a single MySQL database
 This section contains the step-by-step guide to bring a freshly installed Linux Distribution up to speed.
 1. Connect to your remote instance
 2. Install Prerequisites
-3. Setup and configure the database
+3. Setup and configure the database along with phpMyAdmin
 4. Download and setup the core and front-end servers
 5. Install and configure routing through NGINX 
 6. Download and host the project website (i.e. dashboard)
