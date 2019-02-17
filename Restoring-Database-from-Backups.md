@@ -36,7 +36,7 @@ $ gunzip -k <backup_file>
 8. Check the extracted file 
 
 ```text
-$ls
+$ ls
 ```
 
 Sample output:
@@ -48,13 +48,13 @@ live-20Jan2019.sql  live-20Jan2019.sql.gz
 9. Restore the database with the backup. In the command below replace **&lt;db\_user&gt;** with the database username, **&lt;database\_name&gt;** with database name, **&lt;sql\_backup\_file&gt;** with extracted sql file.
 
 ```text
-mysql -u <db_user> -p <database_name> < <sql_backup_file>
+$ mysql -u <db_user> -p <database_name> < <sql_backup_file>
 ```
 
 Sample command:
 
 ```text
-mysql -u app -p live < live-20Jan2019.sql
+$ mysql -u app -p live < live-20Jan2019.sql
 ```
 
 It will then prompt you for a password as show in the screenshot below. Enter the password and hit **Enter**
