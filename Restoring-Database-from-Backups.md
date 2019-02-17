@@ -12,11 +12,12 @@ Download and install WinSCP, an ftp client which will be used to send files to a
 
 3. In the the left-panel, navigate to where you have downloaded the backup, on the right-panel navigate to where you want to transfer the backup. In the example below, the backup will be transferred to **/root/db\_backups**
 
-![](.gitbook/assets/image%20%285%29.png)
+![image](https://user-images.githubusercontent.com/8964380/52918499-bd74b800-32c5-11e9-8699-8b97c4e05e92.png)
+
 
 4. Drag the file to the right to transfer the backup to the server.
 
-![](.gitbook/assets/image%20%286%29.png)
+![image](https://user-images.githubusercontent.com/8964380/52918492-9c13cc00-32c5-11e9-8d7f-58802bec34c9.png)
 
 5. Login to the server using an SSH client \(e.g. PuTTY\)
 
