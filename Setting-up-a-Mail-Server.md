@@ -77,7 +77,7 @@ inet_interfaces = all
 inet_protocols = ipv4
 ```
 
-3. Ensure that **smtpd\_tls\_cert\_file** and **smtpd\_tls\_key\_file**. If they are in the file prepend the line with \# to comment it out like so:
+3. Ensure that **smtpd\_tls\_cert\_file** and **smtpd\_tls\_key\_file** are not set. If they are in the file prepend the line with \# to comment it out like so:
 
 ```text
 #smtpd_tls_cert_file
