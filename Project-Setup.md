@@ -360,10 +360,21 @@ Install project-related dependencies
 npm install
 ```
 
+Rename the sample-ecosystem.config.js to ecosystem.config.js. 
+
+```text
+mv sample-ecosystem.config.js ecosystem.config.js
+```
+Edit the file and replace <server_ip>, <db_username>, <db_password> and <db_name> with their corresponding values. Save and close once finished.
+
+```text
+nano ecosystem.config.js
+```
+
 Start the node server using pm2
 
 ```text
-pm2 start server.js
+pm2 start ecosystem.config.js
 ```
 
 View the logs for the core server
