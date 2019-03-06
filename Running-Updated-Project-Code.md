@@ -44,6 +44,9 @@ Update project based dependencies
 npm install
 ```
 
+Ensure database is up to data. Follow [instructions here](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Updating-Database-Schema)
+
+
 Get the application ID from the below command. In this case the app\_id is 0
 
 ```text
