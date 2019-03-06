@@ -359,6 +359,7 @@ Install project-related dependencies
 ```text
 npm install
 ```
+Ensure database is up to data. Follow [instructions here](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Updating-Database-Schema)
 
 Rename the sample-ecosystem.config.js to ecosystem.config.js. 
 
