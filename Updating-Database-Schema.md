@@ -20,6 +20,8 @@ Enter database name: <db_name>
 Sample output:
 ![image](https://user-images.githubusercontent.com/8964380/53855597-45341500-3f9c-11e9-8815-85ad7d885040.png)
 
+> Note: if database is up to date, then a migration script is not created.
+
 Open the migration file (migrate.sql) and verify the changes 
 
 ```
