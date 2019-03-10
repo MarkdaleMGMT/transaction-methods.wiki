@@ -104,7 +104,7 @@ Go to the end of the file \(by pressing the down arrow\) and paste the following
 export PATH="$PATH:$HOME/.composer/vendor/bin"
 ```
 
-Load any functions file into the current command prompt
+Load changes into the current session
 
 ```text
 source ~/.bash_profile
