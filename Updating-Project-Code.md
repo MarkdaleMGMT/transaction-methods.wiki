@@ -58,7 +58,7 @@ pm2 status
 Run the updated code.
 
 ```text
-pm2 start eecosystem.config.js
+pm2 start ecosystem.config.js
 ```
 
 
