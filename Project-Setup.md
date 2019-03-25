@@ -2,7 +2,7 @@
 This document is a detailed walk-through of running the application on a new DigitalOcean Droplet (Linux distribution) provisioned with MySQL and phpMyAdmin.
 # Project Setup
 
-##  Connect to your remote instance
+##  1. Connect to your remote instance
 
 From the command line, ssh into the remote instance, replace **&lt;ip\_address&gt;** with the IP of your server
 
@@ -81,7 +81,7 @@ sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" 
 
 You should see an empty prompt after the command is executed, indicating that the execution was successful
 
-## Prerequisites
+## 2. Prerequisites
 
 To be able to run the project we need node, npm and git to be installed on the server. If you already have these packages, you may skip this section. 
 
@@ -141,9 +141,9 @@ root@phpmyadmin-ayesha:~# pm2 --version
  At this point you have all the required packages installed on your instance
 {% endhint %}
 
-## Configure Database
+## 3. Configure Database
 
-#### Schema Configuration
+#### 3.1 Schema Configuration
 
 From the terminal, log in to the database using the following command
 
@@ -271,7 +271,7 @@ mysql> SHOW COLUMNS FROM control;
 
 ```
 
-#### Grant Application Access to live Database
+#### 3.2 Grant Application Access to live Database
 
 Create a user that allows the nodejs server which is restricted access to only the **live** database. 
 
@@ -293,7 +293,7 @@ Grant access to the app user to perform all operations on the **live** database
 GRANT ALL PRIVILEGES ON `live`.* TO 'app'@'%';
 ```
 
-#### Application Configuration
+#### 3.3 Application Configuration
 
 Configure the above database credentials in the node application by changing the variable database\_pass in index.js. Replace &lt;ip\_address&gt; with ip address of your server and &lt;db\_password&gt; with the password configured in the above section.
 
@@ -309,7 +309,7 @@ const database_pass = {
 
 ```
 
-## Architecture
+## 4. Architecture
 ![image](https://user-images.githubusercontent.com/8964380/52172435-f7c64d00-273c-11e9-8337-a92495ad6b07.png)
 
 
@@ -327,7 +327,7 @@ The application will have a single web-based interface which is connected to two
 
 These two servers will communicate with a single MySQL database 
 
-## Run Project Backend
+## 5. Run Project Backend
 
 Create 2 directories in your home directory, one for core server  and the other for front-end server code base
 
@@ -337,7 +337,7 @@ mkdir frontend-server
 mkdir core-server
 ```
 
-### Setup Core Server
+### 5.1 Setup Core Server
 
 Navigate to the **core-server** directory and download the source code. The `master` branch contains the stable code for core server
 
@@ -388,7 +388,7 @@ Sample output. The server is running on port 3000
 
 ![image](https://user-images.githubusercontent.com/8964380/52172063-dc0b7880-2735-11e9-96f5-8bbcdf0d1fca.png)
 
-### Setup Front-end Server
+### 5.2 Setup Front-end Server
 
 Navigate to the **frontend-server** directory and download the source code. The `frontend_apis` branch creates the stable code for front-end server
 
@@ -438,7 +438,7 @@ You will see an output similar to the screenshot below, which indicates that **f
 
 ![image](https://user-images.githubusercontent.com/8964380/52172084-51774900-2736-11e9-8f80-2709663fd4b0.png)
 
-##  Configure NGINX and routing 
+##  6. Configure NGINX and routing 
 
 Follow the steps in the [https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup) to setup the nginx server and phpMyAdmin
 
