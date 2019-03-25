@@ -135,11 +135,8 @@ root@phpmyadmin-ayesha:~# pm2 --version
 3.2.3
 ```
 
+At this point you have all the required packages installed on your instance
 
-
-{% hint style="success" %}
- At this point you have all the required packages installed on your instance
-{% endhint %}
 
 ## 3. Configure Database
 
