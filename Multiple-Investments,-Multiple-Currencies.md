@@ -50,4 +50,15 @@ An administrator can add new investments to the platform. Each investment is att
 + **email_expire** : timestamp indicating when the verification link expires
 + **affiliate** : username of the affiliate (i.e. user whose referral code was used)
 
+### Account Table
+A user can hold multiple accounts (one in each investment)
++ **account_id** : unique identifier for each account
++ **username** : holder of the account
++ **description** : description indicating the account level (investment account, user account, rake account)
++ **account_type** : debit or credit
++ **ledger_account** : asset, liability, equity, etc ...
++ **investment_id** : investment which the account is associated to (e.g. if a user has an account in bitcoin, the investment_id will be that of bitcoin )
++ **account_level** : 0 - user account , 1 - investment account , 2 - rake account 
+
+
 
