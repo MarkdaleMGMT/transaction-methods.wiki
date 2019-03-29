@@ -1,0 +1,36 @@
+# Multiple Investments, Multiple Currencies
+
+## Functional Documentation
+
+The platform enables users to hold accounts in various investments. Each investment is held in a specific currency.
+Investments can be of the nature to but are not limited to portfolios, cryptocurrency miners, gold, etc...
+
+### On Boarding (Sign Up)
+To use the services of the platform, a user is required to sign up using a referral code provided by an affiliate.
+
+### Investing
+When the user has signed up and deposited an amount as an investment, the admin will create an account for the user and deposit the equivalent value (in investment's currency) to user's account. For example, user A would like to invest in clam miner, 60 CAD worth of CLAM coins. The admin will then create an account in clam miner investment, and deposit 10 CLAMS to it (1 CLAM = 6 CAD).  Similarly, the user has the freedom to create accounts and investment in multiple investments.
+
+### Affiliate Marketing
+Every user is provided with a referral code which they can use to market the platform to other prospective users. When a new user signs up with a referral code, he is linked to an affiliate.
+And therefore, a small percentage (i.e. affiliate rake) of the profit/loss the new user makes will go to the affiliate, regardless of whether the affiliate has an account in new user's investment or not.
+This allows users to have earnings regardless of whether they have investments.
+
+### Changes in Investments Values (Global Update)
+An investment's value will be updated daily and can fluctuate in both directions (increase/decrease).
+A percentage (rake) of profit/loss a user makes when the value changes will be absorbed by the rake user.
+
+### Deposit (Restricted to admin)
+When a user decides to invest an amount, the administrator will create an account for the user and deposit the equivalent value into that particular account.
+
+### Withdrawal (Restricted to admin)
+When a user decides to cash out their investment, the administrator will withdraw the equivalent value from the user's account and pay that amount back to the user
+
+### Transfer
+A user can also transfer amount from their account in a specific investment to another user's account. Currently, transfers are restricted between two accounts in a single investment.
+Transfers made between accounts in different investments will be implemented in the future
+
+### Adding New Investments(Restricted to admin)
+An administrator can add new investments to the platform. Each investment is attributed by a name, description, currency, rake and affiliate rake
+
+## Technical Implementation
