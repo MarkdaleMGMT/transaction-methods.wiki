@@ -40,14 +40,14 @@ An administrator can add new investments to the platform. Each investment is att
 ![image](https://user-images.githubusercontent.com/8964380/55244394-7ad4c280-5217-11e9-959a-8ac7e73dc891.png)
 
 ### User Table
-+**username** : unique username of the user
-+**password** : hashed password of the user
-+**level** : 0 - admin, 1 - normal user
-+**last_login** : timestamp for when the user last logged into the system
-+**email** : email of the user
-+**email_verify_key** : unique key appended to the verification link sent to the user
-+**email_verify_flag** : flag which indicates whether the user has verified their email or not (users are not allowed to login without verifying their email address)
-+**email_expire** : timestamp indicating when the verification link expires
-+**affiliate** : username of the affiliate (i.e. user whose referral code was used)
++ **username** : unique username of the user
++ **password** : hashed password of the user
++ **level** : 0 - admin, 1 - normal user
++ **last_login** : timestamp for when the user last logged into the system
++ **email** : email of the user
++ **email_verify_key** : unique key appended to the verification link sent to the user
++ **email_verify_flag** : flag which indicates whether the user has verified their email or not (users are not allowed to login without verifying their email address)
++ **email_expire** : timestamp indicating when the verification link expires
++ **affiliate** : username of the affiliate (i.e. user whose referral code was used)
 
 
