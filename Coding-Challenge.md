@@ -1,4 +1,4 @@
-Use blockcypher's api to return the balance of a specific bitcoin testnet address and also make a payment using testnet bitcoins. Create the program to run from JavaScript (or nodejs), and upload the code to your github profile as a public repo. Create a simple webpage interface allowing a user to interact with what you've made. James must be able to run your program to return the expected results. You can use "testnet bitcoins" to do the challenge by getting coins from a "bitcoin testnet faucet".
+Use blockcypher's API to return the balance of a specific bitcoin testnet address and also make a payment using testnet bitcoins with this API. Create the program to run from JavaScript (or nodejs), and upload the code to your github profile as a public repo. Create a simple webpage interface allowing a user to interact with what you've made. James must be able to run your program to return the expected results. You can use "testnet bitcoins" to do the challenge by getting coins from a "bitcoin testnet faucet".
 
 here are some things you can do to separate yourself from the pack:
 
