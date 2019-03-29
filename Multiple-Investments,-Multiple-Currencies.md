@@ -7,6 +7,7 @@ Investments can be of the nature to but are not limited to portfolios, cryptocur
 
 ### On Boarding (Sign Up)
 To use the services of the platform, a user is required to sign up using a referral code provided by an affiliate.
+The user will be asked verify their email address, and will be able to login to the platform once they have done so.
 
 ### Investing
 When the user has signed up and deposited an amount as an investment, the admin will create an account for the user and deposit the equivalent value (in investment's currency) to user's account. For example, user A would like to invest in clam miner, 60 CAD worth of CLAM coins. The admin will then create an account in clam miner investment, and deposit 10 CLAMS to it (1 CLAM = 6 CAD).  Similarly, the user has the freedom to create accounts and investment in multiple investments.
@@ -30,7 +31,23 @@ When a user decides to cash out their investment, the administrator will withdra
 A user can also transfer amount from their account in a specific investment to another user's account. Currently, transfers are restricted between two accounts in a single investment.
 Transfers made between accounts in different investments will be implemented in the future
 
-### Adding New Investments(Restricted to admin)
+### Adding New Investments (Restricted to admin)
 An administrator can add new investments to the platform. Each investment is attributed by a name, description, currency, rake and affiliate rake
 
 ## Technical Implementation
+
+### Database Design 
+![image](https://user-images.githubusercontent.com/8964380/55244394-7ad4c280-5217-11e9-959a-8ac7e73dc891.png)
+
+### User Table
+**username** : unique username of the user
+**password** : hashed password of the user
+**level** : 0 - admin, 1 - normal user
+**last_login** : timestamp for when the user last logged into the system
+**email** : email of the user
+**email_verify_key** : unique key appended to the verification link sent to the user
+**email_verify_flag** : flag which indicates whether the user has verified their email or not (users are not allowed to login without verifying their email address)
+**email_expire** : timestamp indicating when the verification link expires
+**affiliate** : username of the affiliate (i.e. user whose referral code was used)
+
+
