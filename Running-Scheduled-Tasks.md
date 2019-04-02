@@ -57,7 +57,7 @@ $ timedatectl set-timezone America/Toronto
 
 ### Schedule Tasks
 
-Go to the **/scripts/cronjobs** folder and make all scripts executable
+Go to the **scripts/cronjobs** folder and make all scripts executable
 
 ```text
 $ cd /path/to/project
@@ -65,6 +65,12 @@ $ cd scripts/cronjobs
 ```
 
 Update the configuration parameters in **schedule\_cronjobs.sh** file 
+
+```text
+nano schedule_cronjobs.sh
+```
+
+Make the the following changes
 
 ```text
 //schedule_cronjobs.sh
