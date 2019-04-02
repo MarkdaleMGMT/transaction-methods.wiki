@@ -61,7 +61,7 @@ Go to the **/scripts/cronjobs** folder and make all scripts executable
 
 ```text
 $ cd /path/to/project
-$ cd /scripts/cronjobs
+$ cd scripts/cronjobs
 ```
 
 Update the configuration parameters in **schedule\_cronjobs.sh** file 
