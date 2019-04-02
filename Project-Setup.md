@@ -191,82 +191,10 @@ You can turn off this feature to get a quicker startup with -A
 Database changed
 ```
 
-All commands from here on forth will be performed on the **live** database. 
+Exit mysql
+Creation of mysql script 
 
-Create the **user** table:
 
-```text
-mysql> CREATE TABLE user(id INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY, username VARCHAR(30) NOT NULL, password VARCHAR(30) NOT NULL, level SMALLINT(2) NOT NULL, clam_balance DECIMAL(20,8) NOT NULL, last_login TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, email_verify_key VARCHAR(100) NOT NULL, email_verify_flag BOOL DEFAULT FALSE);
-```
-
-```text
-Query OK, 0 rows affected (0.01 sec)
-```
-
-Verify creation of **user** table
-
-```text
-mysql> SHOW COLUMNS FROM user;
-```
-
-```text
-+-------------------+-----------------+------+-----+-------------------+----------------+
-| Field             | Type            | Null | Key | Default           | Extra          |
-+-------------------+-----------------+------+-----+-------------------+----------------+
-| id                | int(6) unsigned | NO   | PRI | NULL              | auto_increment |
-| username          | varchar(30)     | NO   |     | NULL              |                |
-| password          | varchar(30)     | NO   |     | NULL              |                |
-| level             | smallint(2)     | NO   |     | NULL              |                |
-| clam_balance      | decimal(20,8)   | NO   |     | NULL              |                |
-| last_login        | timestamp       | NO   |     | CURRENT_TIMESTAMP |                |
-| email_verify_key  | varchar(100)    | NO   |     | NULL              |                |
-| email_verify_flag | tinyint(1)      | YES  |     | 0                 |                |
-+-------------------+-----------------+------+-----+-------------------+----------------+
-8 rows in set (0.00 sec)
-
-```
-
-Create **transaction** table
-
-```text
-mysql> CREATE TABLE transaction(id INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY, username VARCHAR(30) NOT NULL, credit_debit VARCHAR(10) NOT NULL, amount DECIMAL(20,8) NOT NULL, created_by VARCHAR(30) NOT NULL, time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, transaction_type VARCHAR(50) NOT NULL, memo VARCHAR(500));
-```
-
-```text
-Query OK, 0 rows affected (0.01 sec)
-```
-
-Similarly, verify the creation of **transaction** table
-
-```text
-mysql> SHOW COLUMNS FROM transaction;
-```
-
-Create **control** table
-
-```text
-mysql> CREATE TABLE control(clam_miner_rake decimal(5,2) NOT NULL);
-```
-
-```text
-Query OK, 0 rows affected (0.01 sec)
-```
-
-Verify the creation of the **control** table
-
-```text
-mysql> SHOW COLUMNS FROM control;
-```
-
-```text
-+-----------------+--------------+------+-----+---------+-------+
-| Field           | Type         | Null | Key | Default | Extra |
-+-----------------+--------------+------+-----+---------+-------+
-| clam_miner_rake | decimal(5,2) | NO   |     | NULL    |       |
-+-----------------+--------------+------+-----+---------+-------+
-1 row in set (0.00 sec)
-
-```
 
 #### 3.2 Grant Application Access to live Database
 
@@ -290,21 +218,7 @@ Grant access to the app user to perform all operations on the **live** database
 GRANT ALL PRIVILEGES ON `live`.* TO 'app'@'%';
 ```
 
-#### 3.3 Application Configuration
 
-Configure the above database credentials in the node application by changing the variable database\_pass in index.js. Replace &lt;ip\_address&gt; with ip address of your server and &lt;db\_password&gt; with the password configured in the above section.
-
-```javascript
-// development database credentials
-const database_pass = {
-    host: '<ip_address>',
-    user: 'app',
-    password: '<db_password>',
-    database: 'live',
-    multipleStatements: true
-}
-
-```
 
 ## 4. Architecture
 ![image](https://user-images.githubusercontent.com/8964380/52172435-f7c64d00-273c-11e9-8337-a92495ad6b07.png)
@@ -330,7 +244,6 @@ Create 2 directories in your home directory, one for core server  and the other 
 
 ```text
 cd ~
-mkdir frontend-server
 mkdir core-server
 ```
 
@@ -363,7 +276,7 @@ Rename the sample-ecosystem.config.js to ecosystem.config.js.
 ```text
 mv sample-ecosystem.config.js ecosystem.config.js
 ```
-Edit the file and replace <server_ip>, <db_username>, <db_password> and <db_name> with their corresponding values. Save and close once finished.
+Edit the file and replace <server_ip>, <db_username>, <db_password>, <db_name>, <rake_user> and < with their corresponding values. Save and close once finished.
 
 ```text
 nano ecosystem.config.js
@@ -386,56 +299,9 @@ Sample output. The server is running on port 3000
 ![image](https://user-images.githubusercontent.com/8964380/52172063-dc0b7880-2735-11e9-96f5-8bbcdf0d1fca.png)
 
 ### 5.2 Setup Front-end Server
+carslon
 
-Navigate to the **frontend-server** directory and download the source code. The `frontend_apis` branch creates the stable code for front-end server
-
-```
-cd frontend-server
-git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
-git checkout frontend_apis
-```
-
-Install project-related dependencies
-
-```text
-npm install
-```
-
-Start the node server using pm2
-
-```text
-mv server.js frontend_server.js
-pm2 start frontend_server.js
-```
-
-Ensure that the server is configured to run on port 3001, this can be verified by looking at the port variable in frontend_server.js file
-
-```
-//frontend_server.js
-const port = 3001 // port
-```
-
-View the logs for the front-end server
-
-```text
-pm2 log frontend_server
-```
-
-Sample output. The front-end server is running on port 3001
-
-![image](https://user-images.githubusercontent.com/8964380/52172049-a5356280-2735-11e9-86e6-8db89b814537.png)
-
-To view the status of the running servers type the following command 
-
-```text
-pm2 status
-```
-
-You will see an output similar to the screenshot below, which indicates that **frontend\_server** with **ID** **0** and **server** \(core server\) with **ID 1** is **online**. We will need this id to interact with the deployment.
-
-![image](https://user-images.githubusercontent.com/8964380/52172084-51774900-2736-11e9-8f80-2709663fd4b0.png)
-
-##  6. Configure NGINX and routing 
+##  6. Configure NGINX and routing (to be removed) 
 
 Follow the steps in the [https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup) to setup the nginx server and phpMyAdmin
 
