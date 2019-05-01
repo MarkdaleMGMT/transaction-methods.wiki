@@ -218,7 +218,9 @@ Exit mysql
 mysql> exit;
 ```
 At this point, we have created an empty database called **live** and granted all privileges on it to user **app**.
-Please note **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. For other database manipulation (import, export, creating new schemas, etc... ) please use the **admin** user.
+
+Note **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. 
+For other database manipulation (import, export, creating new schemas, etc... ), use the **admin** user.
 
 
 ## 4. Architecture
