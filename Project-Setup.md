@@ -140,7 +140,7 @@ At this point you have all the required packages installed on your instance
 
 ## 3. Configure Database
 
-#### 3.1 Schema Configuration
+#### 3.1 Setup a Blank Schema
 
 From the terminal, log in to the database using the following command
 
@@ -250,6 +250,8 @@ mkdir core-server
 
 ### 5.1 Setup Core Server
 
+#### 5.1.1 Download Project Code
+
 Navigate to the **core-server** directory and download the source code. The `master` branch contains the stable code for core server
 
 ```
@@ -258,8 +260,24 @@ git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
 git checkout master
 ```
 
+#### 5.1.2 Configure the database schema
+
+Import schema into database from target.sql file. Replace **<username>**, **<db_name>** in the command below. Enter the password when prompted, followed by hitting Enter key to execute the command
+
+```
+mysql -u <username> -p <db_name> < target.sql
+```
+
+#### 5.1.3 Configure and run core server
+
 Ensure that the server is configured to run on port 3000, this can be verified by looking at the port variable in server.js file
 
+Open server.js for editing
+```
+nano server.js
+```
+
+Ensure that the port is set to 3000 as shown below. Close the file.
 ```
 //server.js
 const port = 3000 // port
@@ -277,7 +295,7 @@ Rename the sample-ecosystem.config.js to ecosystem.config.js.
 ```text
 mv sample-ecosystem.config.js ecosystem.config.js
 ```
-Edit the file and replace <server_ip>, <db_username>, <db_password>, <db_name>, <rake_user> and < with their corresponding values. Save and close once finished.
+Edit the file and replace **<server_ip>, <db_username>, <db_password>, <db_name>, <investment_acnt_username> and <rake_acnt_username>** with their corresponding values. Save and close once finished. Be sure to note down **investment account's username and rake account's username**.
 
 ```text
 nano ecosystem.config.js
