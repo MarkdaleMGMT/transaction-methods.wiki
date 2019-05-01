@@ -191,10 +191,11 @@ You can turn off this feature to get a quicker startup with -A
 Database changed
 ```
 
-Exit mysql
-Creation of mysql script 
-
-
+Exit mysql 
+```text
+mysql> exit;
+```
+At this point, we have created an empty database called **live**.
 
 #### 3.2 Grant Application Access to live Database
 
