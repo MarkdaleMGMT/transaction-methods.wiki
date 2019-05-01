@@ -191,12 +191,6 @@ You can turn off this feature to get a quicker startup with -A
 Database changed
 ```
 
-Exit mysql 
-```text
-mysql> exit;
-```
-At this point, we have created an empty database called **live**.
-
 #### 3.2 Grant Application Access to live Database
 
 Create a user that allows the nodejs server which is restricted access to only the **live** database. 
@@ -219,6 +213,12 @@ Grant access to the app user to perform all operations on the **live** database
 GRANT ALL PRIVILEGES ON `live`.* TO 'app'@'%';
 ```
 
+Exit mysql 
+```text
+mysql> exit;
+```
+At this point, we have created an empty database called **live** and granted all privileges on it to user **app**.
+Please note **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. For other database manipulation (import, export, creating new schemas, etc... ) please use the **admin** user.
 
 
 ## 4. Architecture
@@ -265,7 +265,7 @@ git checkout master
 Import schema into database from target.sql file. Replace **<username>**, **<db_name>** in the command below. Enter the password when prompted, followed by hitting Enter key to execute the command
 
 ```
-mysql -u <username> -p <db_name> < target.sql
+mysql -u admin -p <db_name> < target.sql
 ```
 
 #### 5.1.3 Configure and run core server
