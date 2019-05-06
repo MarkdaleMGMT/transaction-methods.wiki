@@ -1,36 +1,36 @@
 ## Reconfiguring Apache to NGINX
-First, we have to ssh to our server. Then, since the default setup for a DigitalOcean droplet
-is Apache, so we should first stop it from running.
-Enter the following into the terminal:
+
+1. Connect via ssh into the remote instance if you haven't already from the previous step. 
+
+>Note: See https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance
+
+2. Stop DigitalOcean droplet's default Apache setup from running with following command in your terminal:
 ```
 sudo service apache2 stop
 ```
-So your terminal should look like:
+Your terminal should look like:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service apache2 stop
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
 > Note: phpmyadmin-s-1vcpu-1gb-tor1-01 will be the name of your server instead.
-Now run the following commands:
+
+3. Enter the following commands one at a time:
 ```
 sudo apt-get update
 sudo apt-get install nginx
 ```
-A prompt similar to the one below will appear to confirm the installation, type Y and press
-enter.
-```
-Need to get 598 kB of archives.
-After this operation, 2103 kB of additional disk space will be used.
-Do you want to continue? [Y/n] Y
-```
-There will be a varying amount of messages appearing on the terminal depending on the
-amount of new releases, but at this point your terminal should look similar to the following:
+Your terminal should look similar to this
+
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo apt-get update
 Get:1 http://security.ubuntu.com/ubuntu bionic-security InRelease [83.2 kB]
 ....
 Fetched 1429 kB in 2s (943 kB/s)
 Reading package lists... Done
+```
+
+```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo apt-get install nginx
 Reading package lists... Done
 Building dependency tree
@@ -45,6 +45,14 @@ Processing triggers for ureadahead (0.100.0-20) ...
 Processing triggers for ufw (0.35-5) ...
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
+4. When prompted to continue with installation, type Y and press enter to confirm installation.
+```
+Need to get 598 kB of archives.
+After this operation, 2103 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Y
+```
+NGINX should now be installed and ready to be configured.
+
 ## Configuring NGINX
 Now we have to edit our configuration file to allow NGINX to proxy requests, which is a bit
 messy to edit.
@@ -107,7 +115,7 @@ server {
         }
 }
 ```
-So to do so, using your arrow keys press the down button (or use scroll), until your cursor
+Using your arrow keys press the down button (or use scroll), until your cursor
 reaches the line that says server{ , below the chunk of comments at the top. Now press
 **control + shift + 6**.
 
