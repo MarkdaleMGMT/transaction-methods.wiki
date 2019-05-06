@@ -1,6 +1,7 @@
 From the command line, ssh into the remote instance, replace <ip_address> with the IP of your server
 
-ssh root@<ip address>
+**cmd: ssh root@<ip_address>**
+
 You will see the following welcome message. From this message save the phpMyAdmin login credentials
 
 Welcome to Ubuntu 18.04.1 LTS (GNU/Linux 4.15.0-38-generic x86_64)
