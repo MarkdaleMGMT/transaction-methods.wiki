@@ -1,8 +1,20 @@
-From the command line, ssh into the remote instance, replace <ip_address> with the IP of your server
+To connect to a remote instance of a server you will need the following:
 
-**cmd: ssh root@<ip_address>**
+* Server IP address
+* Username & Password
+* SSH Client - https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/
 
-You will see the following welcome message. From this message save the phpMyAdmin login credentials
+1. Open your terminal or by pressing keyboard shortcut - Windows Key + X then A.
+
+2. Connect via ssh into the remote instance by entering the following command in your terminal/command line. 
+
+```
+ssh root@<ip_address>
+```
+> Note: Replace <ip_address> with the IP number of your server ie. 130.130.130.22
+
+3. You will see the following welcome message. Save the phpMyAdmin URL, username, and password.
+```
 
 Welcome to Ubuntu 18.04.1 LTS (GNU/Linux 4.15.0-38-generic x86_64)
 
@@ -54,12 +66,17 @@ In a web browser, you can view:
  * phpMyAdmin: http://<server_ip_address>/phpmyadmin
     Username: <user_name>
     Password: <php_my_admin_password>
+```
 
-Ensure that phpMyAdmin installation is free of any errors.
+Ensure that phpMyAdmin installation is free of any errors. This prevents a common error that occurs where phpMyAdmin throws a lot errors about implementing Countable despite not having to/already have had implemented it.
 
-This step prevents a common error that occurs where phpMyAdmin throws a lot errors about implementing Countable despite not having to/already have had implemented it.
+4. Enter the following command and hit enter:
 
-Type the following command an hit enter:
+```
+your-remote-instance:~#: sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
+```
 
-sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
-You should see an empty prompt after the command is executed, indicating that the execution was successful
+You should see an empty prompt after the command is executed, indicating that the execution was successful.
+```
+your-remote-instance:~#:
+```
