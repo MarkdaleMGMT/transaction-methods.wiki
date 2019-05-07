@@ -54,17 +54,16 @@ Do you want to continue? [Y/n] Y
 NGINX should now be installed and ready to be configured.
 
 ## Configuring NGINX
-Now we have to edit our configuration file to allow NGINX to proxy requests, which is a bit
-messy to edit.
-First to start, we want to access the config file with the following command:
+Editing the config file allows NGINX to proxy requests.
+
+1. Copy and paste command into terminal and hit enter
 ```
 sudo nano /etc/nginx/sites-available/default
 ```
 Then a text file should pop up in your terminal that looks like the following:
 <img src="https://user-images.githubusercontent.com/40908164/50379605-d8a3ae00-061b-11e9-82d2-bfe2e33fc490.png" width="600px" alt="image1">
 
-The lines that start with # are comments which we can ignore, thus, the entire file should
-look like below at the moment without the comments:
+Lines that start with # are comments which we can ignore. Our actual default code looks like this:
 ```
 server {
   listen 80 default_server;
@@ -82,7 +81,9 @@ server {
   }
 }
 ```
-We want the file to look like the following below (the method will be shown below):
+We want to edit the server config file with the "New Server Code" below. If your familiar with using nano, replace the default code with the "New Server Code" and save the server config file Otherwise proceed to step 2.
+
+New Server Code:
 ```
 server {
         listen 80 default_server;
@@ -115,23 +116,21 @@ server {
         }
 }
 ```
-Using your arrow keys press the down button (or use scroll), until your cursor
-reaches the line that says server{ , below the chunk of comments at the top. Now press
-**control + shift + 6**.
+2. Scroll down or press the down arrow key until your cursor is at the line
 
-Now at the bottom of the screen, it should say **[Mark Set]**.
+```
+server { 
+```
 
-Now scroll down, or press the down arrow key, and you should see the lines being highlighted
-as you scroll down.
-Then, scroll all the way to the bottom of the file, and it should look like this:
+3. Hold ctrl + shift and tap page-down/down arrow key until the lines are highlighted as shown:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379628-a0509f80-061c-11e9-93c6-e3affcd705cc.png" width="600px" alt="image2">
 
-Now press **control + k**, and everything should delete leaving you with the following below:
+4. Press ctrl + k to delete the highlighted code
 
 <img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
 
-Then copy and paste the above code of what we want the file to look like into the terminal.
+5. Copy and paste the new server code before step 2 code of what we want the file to look like into the terminal.
 
 ![image](https://user-images.githubusercontent.com/8964380/51957404-8d01d280-2419-11e9-9691-4f3d1c49d220.png)
 
