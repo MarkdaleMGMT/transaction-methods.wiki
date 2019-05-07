@@ -11,9 +11,9 @@ To connect to a remote instance of a server you will need the following:
 ```
 ssh root@<ip_address>
 ```
-> Note: Replace <ip_address> with the IP number of your server ie. 130.130.130.22
+> Note: Replace <ip_address> with the IP number of your server ie. ssh root@130.130.130.22
 
-3. You will see the following welcome message. Save the phpMyAdmin URL, username, and password.
+You will see the following welcome message. 
 ```
 
 Welcome to Ubuntu 18.04.1 LTS (GNU/Linux 4.15.0-38-generic x86_64)
@@ -67,10 +67,22 @@ In a web browser, you can view:
     Username: <user_name>
     Password: <php_my_admin_password>
 ```
+3. Save the phpMyAdmin credentials found at the bottom of the message to notepad.
 
-Ensure that phpMyAdmin installation is free of any errors. This prevents a common error that occurs where phpMyAdmin throws a lot errors about implementing Countable despite not having to/already have had implemented it.
+```
+Credentials to login into phpMyAdmin
 
-4. Enter the following command and hit enter:
+In a web browser, you can view:
+ * The MySQL/phpMyAdmin One-Click Quickstart guide: http://do.co/mysql1804#start
+ * phpMyAdmin: http://<server_ip_address>/phpmyadmin
+    Username: <user_name>
+    Password: <php_my_admin_password>
+```
+
+
+Ensure that phpMyAdmin installation is free of any errors. This prevents a common error that occurs where phpMyAdmin throws a lot of errors about implementing Countable despite not having to/already have had implemented it.
+
+4. Copy and paste the following command and hit enter:
 
 ```
 your-remote-instance:~#: sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
