@@ -21,11 +21,11 @@ These two servers will communicate with a single MySQL database
 # Setup Guide
 
 This section contains the step-by-step guide to bring a freshly installed Linux Distribution up to speed.
-1. Connect to your remote instance
-2. Install Prerequisites
+1. [Connecting to a remote instance](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance)
+2. [Install dependencies](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Dependencies)
 3. Setup and configure the database along with phpMyAdmin
 4. Download and setup the core and front-end servers
-5. Install and configure routing through NGINX 
+5. [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
 6. Download and host the project website (i.e. dashboard)
 7. Setup the email server **(only for live server)**
 8. Schedule tasks to run periodically **(only for live server)**
