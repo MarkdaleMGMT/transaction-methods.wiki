@@ -57,7 +57,7 @@ Database changed
 
 Create a user that allows the nodejs server which is restricted access to only the **live** database. 
 
-> It is good security practice to create a separate user for the application, rather than using the **root** user. The new user will only be able to modify **live** database
+>Note: It is good security practice to create a separate user for the application, rather than using the **root** user. The new user will only be able to modify **live** database
 
 1. Create a user called **app** which can connect from **any IP** \(denoted by %\) with the password **&lt;db\_password&gt;.** Replace the **&lt;db\_password&gt;** with a password of your choice.
 
@@ -83,5 +83,5 @@ mysql> exit;
 ```
 At this point, we have created an empty database called **live** and granted all privileges on it to user **app**.
 
-Note **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. 
+>Note: **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. 
 For other database manipulation (import, export, creating new schemas, etc... ), use the **admin** user.
