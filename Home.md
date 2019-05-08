@@ -22,7 +22,7 @@ These two servers will communicate with a single MySQL database
 
 This section contains the step-by-step guide to bring a freshly installed Linux Distribution up to speed.
 1. [Connecting to a remote instance](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance)
-2. [Install dependencies](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Dependencies)
+2. [Install dependencies](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Install-dependencies)
 3. [MySQL configuration](https://github.com/MarkdaleMGMT/transaction-methods/wiki/MySQL-configuration)
 4. [Setup core back-end and front-end servers](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setup-core-back-end-and-front-end-servers)
 5. [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
