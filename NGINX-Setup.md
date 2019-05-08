@@ -60,10 +60,12 @@ Editing the config file allows NGINX to proxy requests.
 ```
 sudo nano /etc/nginx/sites-available/default
 ```
-Then a text file should pop up in your terminal that looks like the following:
+You should see the following file:
+
 <img src="https://user-images.githubusercontent.com/40908164/50379605-d8a3ae00-061b-11e9-82d2-bfe2e33fc490.png" width="600px" alt="image1">
 
-Lines that start with # are comments which we can ignore. Our actual default code looks like this:
+
+Our actual default code looks like this:
 ```
 server {
   listen 80 default_server;
@@ -81,7 +83,7 @@ server {
   }
 }
 ```
-We want to edit the server config file with the "New Server Code" below. If your familiar with using nano, replace the default code with the "New Server Code" and save the server config file Otherwise proceed to step 2.
+2. Copy the "New Server Code" below. If your familiar with using nano replace the default code with the "New Server Code",  save the config file and proceed to step 5. Otherwise, proceed to step 3.
 
 New Server Code:
 ```
@@ -116,45 +118,33 @@ server {
         }
 }
 ```
-2. Scroll down or press the down arrow key until your cursor is at the line
+3. Scroll down or press the down arrow key until your cursor is at the line
 
 ```
 server { 
 ```
-
-3. Hold ctrl + shift and tap page-down/down arrow key until the lines are highlighted as shown:
+4. Hold shift + tap page-down/down arrow key until the lines are highlighted as shown:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379628-a0509f80-061c-11e9-93c6-e3affcd705cc.png" width="600px" alt="image2">
 
-4. Press ctrl + k to delete the highlighted code
+5. Press ctrl + k to delete the highlighted code
 
 <img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
 
-5. Copy and paste the new server code before step 2 code of what we want the file to look like into the terminal.
+6. Right click anywhere in your terminal screen to paste the "New Server Code".  
 
 ![image](https://user-images.githubusercontent.com/8964380/51957404-8d01d280-2419-11e9-9691-4f3d1c49d220.png)
 
+7. Using the arrow key once again and move the cursor to the end of "server_name". Press delete key to erase the IP and replace "server_name 159.203.7.30;" with "server_name <ip_address>;" where <ip_address> is the same as your droplet's IP. Do NOT include the double quotes. 
 
+8. Press ctrl + X to save the file. Enter Y when prompted to "Save Modified Buffer" and hit enter. Do NOT change the file name.
 
-The formatting of the copy and pasted text does not matter.
-> Note: Replace the 159.203.7.30; next to server_name with the ip address of the
-server, so it should look like: server_name ipaddress; Remember to add the ; symbol
-at the end!
+9. Test if the config file has the correct syntax:
 
-We do this by using the arrow keys to go down to the line that says server_name.
-Then use the right arrow to reach the end of the line and press backspace/delete and type
-in ipaddress;
-
-To save the file press **control + x**, which should show a prompt at the bottom saying Save
-modified buffer?, then press Y, and hit enter when asked for the file name. Do not save it as
-a different file, we want to overwrite the existing one.
-
-Now your screen should be back in the terminal, so now enter the following command to
-test if the file config has the correct syntax:
 ```
 sudo nginx -t
 ```
-Which results in:
+Output:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo nginx -t
 nginx: [warn] server name "http://159.203.7.30/" has suspicious symbols in /etc/nginx/sites-enabled/default:28
@@ -162,21 +152,23 @@ nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
 nginx: configuration file /etc/nginx/nginx.conf test is successful
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
-You can ignore the warning of suspicious symbols.
-Now enter the following:
+>Note: You can ignore the warning of suspicious symbols.
+
+10. Restart nginx
 ```
 sudo service nginx restart
 ```
-Which should result in this:
+Output:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service nginx restart
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
-To confirm NGINX is running, enter the following:
+
+11. Confirm NGINX is running
 ```
 sudo service nginx status
 ```
-Which should show this:
+Ensure you see "Active: active (running)", similar to the output:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service nginx status
 nginx.service - A high performance web server and a reverse proxy server
@@ -184,12 +176,12 @@ Loaded: loaded (/lib/systemd/system/nginx.service; enabled; vendor preset: enabl
 Active: active (running) since Fri 2018-12-21 20:00:17 UTC; 58min ago
 ....
 ```
-Make sure that it says Active: active (running).
-Now enter the following the allow NGINX to access the firewall:
+
+12. Allow NGINX to access the firewall:
 ```
 sudo ufw allow 'Nginx HTTP'
 ```
-Which you shows:
+Output:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ufw allow ’Nginx HTTP’
 Rule added
@@ -197,20 +189,21 @@ Rule added (v6)
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
 ## Reconfiguring PHPMyAdmin
-Now we want to reconfigure PHPMyadmin to NGINX, so lets first remove PHPMyAdmin:
+Now we want to reconfigure PHPMyadmin to NGINX
+
+1. Remove PHPMyAdmin. Type Y and hit enter when prompted for confirmation.
 ```
 sudo apt-get purge phpmyadmin
 ```
-And type Y and enter when prompted for a confirmation.
-Now a purple screen should appear like the following:
+Output:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379678-d17d9f80-061d-11e9-8e22-f146caf3172a.png" width="600px" alt="image5">
 
-Press enter when the cursor is highlighting **Yes**.
-Then using arrow keys, make the cursor highlight **No** when prompted for removing the existing
-database.
+2. Press enter when the cursor is highlighting "Yes". Using arrow keys to highlight "No" when prompted to remove the exisitng database.
 
-Now you should be brought back to the terminal and then you need to enter the following:
+This should bring you back to the terminal
+
+3. Install phpmyadmin
 ```
 sudo apt-get install phpmyadmin
 ```
