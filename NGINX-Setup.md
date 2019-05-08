@@ -208,64 +208,62 @@ This should bring you back to the terminal
 sudo apt-get install phpmyadmin
 ```
 
-Now you should be prompted back to the purple screen, and press enter on Yes to configure
-database with dbconfig-common.
+4. Press Yes to configure database with dbconfig-common and input a password of your choice when prompted.
 
-Then it should ask you for a MySQL password, so type in whatever password you want.
-
-Then it should ask which web server to run on, apache or lighttpd. Since we want NGINX,
-press tab and the highlighted cursor should be on Ok and then hit enter.
+5. Leave boxes unchecked. Tab down to "ok" and hit enter
+ 
 Now you should be brought back to the terminal again.
-Enter the following command:
+
+6. Create a link:
 ```
 sudo ln -s /usr/share/phpmyadmin /var/www/html
 ```
-So your terminal looks like the following:
+
+Output:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ln -s /usr/share/phpmyadmin /var/www/html
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
-Then enter:
+
+7. Install programs:
 ```
 sudo apt-get install php-fpm php-mysql
 ```
-Then enter:
+
+8. Edit file:
 ```
 sudo nano /etc/php/7.2/fpm/php.ini
 ```
-> The current version of php is 7.2 at the time of writing this guide.
+>Note: The current version of php is 7.2 at the time of writing this guide.
 
-Similar to before, a text editor will appear, then scroll down until you see Paths and Directories
-as shown:
+9. Find **;cgi.fix_pathinfo=1** in **Paths and Directories** by using the search function. Press ctrl + w, copy **;cgi.fix_pathinfo=1**. Right click inside **Search: ** at the bottom of the page to paste what you have copied. Press enter to search. 
 
-<img src="https://user-images.githubusercontent.com/40908164/50379695-3c2edb00-061e-11e9-9e39-d9a91bc7b9c9.png" width="600px" alt="image6">
+10. Change **;cgi.fix_pathinfo=1** to **cgi.fix_pathinfo=0**. Copy **cgi.fix_pathinfo=0**. double click on **;cgi.fix_pathinfo=1** and press ctrl + K to delete. Right on the same line you delete and press enter to fix spacing. Press ctrl + X to exit. Type "Y" to save as prompted. Do not change the filename.
 
-Then change the line that says **;cgi.fix pathinfo=1** to **cgi.fix pathinfo=0**, _removing_ the ; symbol.
-So it should look like this, where the cursor is:
+Output:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379697-5f598a80-061e-11e9-98ad-9efcea21c767.png" width="600px" alt="image7">
 
-Then press **control + x**, then press Y, then press enter, as we did before with the other text file.
 
-Now being brought back to the terminal, enter the following commands one at a time:
+11. In terminal, enter the following commands one at a time:
 ```
 sudo systemctl restart php7.2-fpm
 sudo systemctl restart nginx
 ```
-so your terminal looks like:
+
+Output:
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart php7.2-fpm
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart nginx
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
 
-Finally enter the following command. This removes a known bug in phpMyAdmin:
+12. Remove a known bug in phpMyAdmin:
 ```
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
 Now you can try accessing phpMyAdmin with http://ipaddress/phpmyadmin on your web
-browser, i.e http://159.203.7.30/phpmyadmin/. And login with your username and password.
-> There has been reports that after reconfiguring phpMyAdmin, despite not selecting to delete the database,it still was wiped thus if it doesn’t show up on phpMyAdmin, i.e the dev or live database, then
-refer to the previous guide User Guide and start from section 2.
+browser, i.e http://<ip_address>/phpmyadmin/. Login with your phpMyAdmin username and password.
+
 
