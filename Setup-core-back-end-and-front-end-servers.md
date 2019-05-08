@@ -15,13 +15,13 @@ git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
 git checkout <the_branch>
 ```
 >Note: Replace <the_branch> with "master" or the branch you're deploying.
-#### 5.1.2 Configure the database schema
 
-Import schema into database from target.sql file. Replace **<username>**, **<db_name>** in the command below. Enter the password when prompted, followed by hitting Enter key to execute the command
+3. Import schema into database from target.sql file. Replace **<username>**, **<db_name>** in the command below. Enter the phpMyAdmin password when prompted.
 
 ```
 mysql -u admin -p <db_name> < target.sql
 ```
+>Note: phpMyAdmin password is long. Copy the password and right click beside the prompt `Enter password:` and hit enter. The password will not show. Appropriate warnings will be shown for empty/invalid passwords.
 
 #### Configure and run core server
 
