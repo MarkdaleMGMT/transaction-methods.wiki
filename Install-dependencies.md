@@ -1,4 +1,4 @@
-## 2. Dependencies
+## Dependencies
 
 Running the project requires node, npm and git to be installed on the server. If you already have these packages installed, you may skip this section. 
 
