@@ -1,10 +1,10 @@
-Running the startup script will create initial users in the database. We must first include the startup script in our script folder. You will need your droplet ip_address, username and password.
+Running the startup script will create initial users in the database. We must first include the startup script in our script folder. You will need your droplet **ip_address**, **username** and **password**.
 
-1. Log into WinSCP. Enter ip_address for **Host name:**, your droplet **Username** and **Password** and click **Login**.  
+1. Log into WinSCP. Enter ip_address for **Host name**, enter your droplet's **username** and **password** and click **Login**.  
 
 ![image](https://user-images.githubusercontent.com/8964380/52917832-dd07e280-32bd-11e9-8ac0-05e096b1e0b2.png)
 
-2. In the left panel, navigate into your folder that contains **startup_script.sql**. In the right panel, navigate to the path:
+2. The left panel contains your local machine, navigate into your folder that contains **startup_script.sql**. The right panel contains server instance files, navigate to the path below:
 ```
 /root/core-server/scripts/db_scripts
 ```
