@@ -1,4 +1,4 @@
-Running the startup script will create initial users in the database. We must first include the startup script in our script folder. You will need your droplet information from [Connecting to a remote instance] (https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance).
+Running the startup script will create initial users in the database. We must first include the startup script in our script folder. You will need your droplet ip_address, username and password.
 
 1. Log into WinSCP. Enter ip_address for **Host name:**, your droplet **Username** and **Password** and click **Login**.  
 
