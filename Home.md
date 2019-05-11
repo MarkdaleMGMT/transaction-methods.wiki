@@ -26,9 +26,10 @@ This section contains the step-by-step guide to bring a freshly installed Linux 
 3. [MySQL configuration](https://github.com/MarkdaleMGMT/transaction-methods/wiki/MySQL-configuration)
 4. [Setup core back-end and front-end servers](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setup-core-back-end-and-front-end-servers)
 5. [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
-6. Download and host the project website (i.e. dashboard)
-7. Setup the email server **(only for live server)**
-8. Schedule tasks to run periodically **(only for live server)**
+6. [Running Startup Script](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Run-Startup-Script)
+7. Download and host the project website (i.e. dashboard)
+8. Setup the email server **(only for live server)**
+9. Schedule tasks to run periodically **(only for live server)**
 
 
 # Technical Documentation
