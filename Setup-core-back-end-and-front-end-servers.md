@@ -89,7 +89,7 @@ module.exports = {
 * <server_ip>
 * <db_password>
 
-Found in previously saved phpMyAdmin Credentials:
+With previously saved phpMyAdmin Credentials:
 ```
  * phpMyAdmin: http://<server_ip_address>/phpmyadmin
     Username: <user_name>
