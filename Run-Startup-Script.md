@@ -1,30 +1,19 @@
-Running the startup script will create initial users in the database. We must first include the startup script in our script folder. You will need your droplet **ip_address**, **username** and **password**.
+Running the startup script will create initial users in the database.
 
-1. Log into WinSCP. Enter ip_address for **Host name**, enter your droplet's **username** and **password** and click **Login**.  
-
-![image](https://user-images.githubusercontent.com/8964380/52917832-dd07e280-32bd-11e9-8ac0-05e096b1e0b2.png)
-
-2. The left panel contains your local machine, navigate into your folder that contains **startup_script.sql**. The right panel contains server instance files, navigate to the path below:
-```
-/root/core-server/scripts/db_scripts
-```
-
-3. Drag and drop **startup_script.sql** from the left panel into the **db_scripts** folder in the right panel.
-
-4. Open your terminal and verify that you are logged into you are instance inside the **core-server** directory.
+1. Open your terminal and verify that you are logged into you are instance inside the **core-server** directory. If you are not inside **core-server** directory, enter the command below:
 
 ```
 root@multicurrency-sandbox:~# cd core-server
 root@multicurrency-sandbox:~/core-server#
 ```
 
-5. Enter the command below and press enter. Replace **<db_name>** with the name of your database ie. "live".
+2. Enter the command below and press enter. Replace **<db_name>** with the name of your database ie. "live".
 
 ```
-root@multicurrency-sandbox:~/core-server# mysql -u admin -p <db_name> < scripts/db_scripts/startup_script.sql
+root@multicurrency-sandbox:~/core-server# mysql -u admin -p <db_name> < startup_script.sql
 ```
 
-6.  Enter your phpMyAdmin password and press enter. Below shows successfully inputing the password and running the script.
+3.  Enter your phpMyAdmin password and press enter. Below shows successfully inputting the password and running the script.
 
 ```
 Enter password: 
