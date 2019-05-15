@@ -43,14 +43,12 @@ const port = 3000 // port
 ```
 npm install
 ```
-4. Ensure database is up to data. See [Updating Database Schema](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Updating-Database-Schema)
-
-5. Rename the sample-ecosystem.config.js to ecosystem.config.js. 
+4. Rename the sample-ecosystem.config.js to ecosystem.config.js. 
 
 ```text
 mv sample-ecosystem.config.js ecosystem.config.js
 ```
-6. Edit **ecosystem.config.js**.
+5. Edit **ecosystem.config.js**.
 
 ```text
 nano ecosystem.config.js
@@ -84,7 +82,7 @@ module.exports = {
 ...
 };
 ```
-7. Replace the following within **env:{}** and **env_production:{}**:
+6. Replace the following within **env:{}** and **env_production:{}**:
 * <db_username> 
 * <server_ip>
 * <db_password>
@@ -100,15 +98,15 @@ With previously saved phpMyAdmin Credentials:
 * <investment_acnt_username> - *any*
 * <rake_acnt_username> - *any*
 
-8. Write down **investment account's username and rake account's username**. Save and exit the file by pressing ctrl + x. Enter "Y" to confirm and hit enter.
+7. Write down **investment account's username and rake account's username**. Save and exit the file by pressing ctrl + x. Enter "Y" to confirm and hit enter.
 
-9. Start the node server using pm2
+8. Start the node server using pm2
 
 ```
 pm2 start ecosystem.config.js
 ```
 
-10. View the logs for the core back-end server
+9. View the logs for the core back-end server
 
 ```text
 pm2 log server
