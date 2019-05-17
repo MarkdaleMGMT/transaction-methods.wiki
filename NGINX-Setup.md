@@ -1,10 +1,6 @@
 ## Reconfiguring Apache to NGINX
 
-1. Connect via ssh into the remote instance if you haven't already from the previous step. 
-
->Note: See https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance
-
-2. Stop DigitalOcean droplet's default Apache setup from running with following command in your terminal:
+1. Stop DigitalOcean droplet's default Apache setup from running with following command in your terminal:
 ```
 sudo service apache2 stop
 ```
@@ -15,7 +11,7 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
 > Note: phpmyadmin-s-1vcpu-1gb-tor1-01 will be the name of your server instead.
 
-3. Enter the following commands one at a time:
+2. Enter the following commands one at a time:
 ```
 sudo apt-get update
 sudo apt-get install nginx
@@ -45,7 +41,7 @@ Processing triggers for ureadahead (0.100.0-20) ...
 Processing triggers for ufw (0.35-5) ...
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
-4. When prompted to continue with installation, type Y and press enter to confirm installation.
+3. When prompted to continue with installation, type Y and press enter to confirm installation.
 ```
 Need to get 598 kB of archives.
 After this operation, 2103 kB of additional disk space will be used.
@@ -56,36 +52,23 @@ NGINX should now be installed and ready to be configured.
 ## Configuring NGINX
 Editing the config file allows NGINX to proxy requests.
 
-1. Copy and paste command into terminal and hit enter
+1. Copy and paste command into terminal and hit enter. Enter your ip address when prompted.
+```
+./nginx_config_script.sh 
+```
+
+Output:
+```
+Enter ip address: 
+```
+
+2. Check the file to make sure you see your ip address is beside **server name**.
+
 ```
 sudo nano /etc/nginx/sites-available/default
 ```
-You should see the following file:
 
-<img src="https://user-images.githubusercontent.com/40908164/50379605-d8a3ae00-061b-11e9-82d2-bfe2e33fc490.png" width="600px" alt="image1">
-
-
-Our actual default code looks like this:
-```
-server {
-  listen 80 default_server;
-  listen [::]:80 default_server;
-  # SSL configuration
-  #...
-  root /var/www/html;
-  # Add index.php to the list if you are using PHP
-  index index.html index.htm index.nginx-debian.html;
-  server_name _;
-  location / {
-  # First attempt to serve request as file, then
-  # as directory, then fall back to displaying a 404.
-  try_files $uri $uri/ =404;
-  }
-}
-```
-2. Copy the "New Server Code" below. If your familiar with using nano replace the default code with the "New Server Code",  save the config file and proceed to step 5. Otherwise, proceed to step 3.
-
-New Server Code:
+Output:
 ```
 server {
         listen 80 default_server;
@@ -118,28 +101,8 @@ server {
         }
 }
 ```
-3. Scroll down or press the down arrow key until your cursor is at the line
 
-```
-server { 
-```
-4. Hold shift + tap page-down/down arrow key until the lines are highlighted as shown:
-
-<img src="https://user-images.githubusercontent.com/40908164/50379628-a0509f80-061c-11e9-93c6-e3affcd705cc.png" width="600px" alt="image2">
-
-5. Press ctrl + k to delete the highlighted code
-
-<img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
-
-6. Right click anywhere in your terminal screen to paste the "New Server Code".  
-
-![image](https://user-images.githubusercontent.com/8964380/51957404-8d01d280-2419-11e9-9691-4f3d1c49d220.png)
-
-7. Using the arrow key once again and move the cursor to the end of "server_name". Press delete key to erase the IP and replace "server_name 159.203.7.30;" with "server_name <ip_address>;" where <ip_address> is the same as your droplet's IP. Do NOT include the double quotes. 
-
-8. Press ctrl + X to save the file. Enter Y when prompted to "Save Modified Buffer" and hit enter. Do NOT change the file name.
-
-9. Test if the config file has the correct syntax:
+3. Test if the config file has the correct syntax:
 
 ```
 sudo nginx -t
@@ -154,7 +117,7 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
 >Note: You can ignore the warning of suspicious symbols.
 
-10. Restart nginx
+4. Restart nginx
 ```
 sudo service nginx restart
 ```
@@ -164,7 +127,7 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service nginx restart
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
 
-11. Confirm NGINX is running
+5. Confirm NGINX is running
 ```
 sudo service nginx status
 ```
@@ -177,7 +140,7 @@ Active: active (running) since Fri 2018-12-21 20:00:17 UTC; 58min ago
 ....
 ```
 
-12. Allow NGINX to access the firewall:
+6. Allow NGINX to access the firewall:
 ```
 sudo ufw allow 'Nginx HTTP'
 ```
@@ -210,9 +173,9 @@ sudo apt-get install phpmyadmin
 
 4. Press Yes to configure database with dbconfig-common and input a password of your choice when prompted.
 
-5. Leave boxes unchecked. Tab down to "ok" and hit enter
+5. Tab down to "ok", leave boxes unchecked and hit enter
  
-Now you should be brought back to the terminal again.
+Now you should back into the terminal
 
 6. Create a link:
 ```
@@ -230,22 +193,12 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 sudo apt-get install php-fpm php-mysql
 ```
 
-8. Edit file:
+8. Run command below to edit the file:
 ```
-sudo nano /etc/php/7.2/fpm/php.ini
+./php_config_script.sh
 ```
->Note: The current version of php is 7.2 at the time of writing this guide.
 
-9. Find **;cgi.fix_pathinfo=1** in **Paths and Directories** by using the search function. Press ctrl + w, copy **;cgi.fix_pathinfo=1**. Right click inside **Search: ** at the bottom of the page to paste what you have copied. Press enter to search. 
-
-10. Change **;cgi.fix_pathinfo=1** to **cgi.fix_pathinfo=0**. Copy **cgi.fix_pathinfo=0**. double click on **;cgi.fix_pathinfo=1** and press ctrl + K to delete. Right on the same line you delete and press enter to fix spacing. Press ctrl + X to exit. Type "Y" to save as prompted. Do not change the filename.
-
-Output:
-
-<img src="https://user-images.githubusercontent.com/40908164/50379697-5f598a80-061e-11e9-98ad-9efcea21c767.png" width="600px" alt="image7">
-
-
-11. In terminal, enter the following commands one at a time:
+9. In terminal, enter the following commands one at a time:
 ```
 sudo systemctl restart php7.2-fpm
 sudo systemctl restart nginx
@@ -258,7 +211,7 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart nginx
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
 ```
 
-12. Remove a known bug in phpMyAdmin:
+10. Remove a known bug in phpMyAdmin:
 ```
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
