@@ -48,17 +48,10 @@ npm install
 ```text
 cp sample-ecosystem.config.js ecosystem.config.js
 ```
-5. Enter the command below to reconfigure the ecosystem.config.js and follow the prompts. You will use the **user** and **password** you set up from 3. My SQL Configuration.
+5. Enter the command below to reconfigure the ecosystem.config.js. Follow the prompts by entering your **server ip_address**, **database user**, **user password** one at a time and press enter.
 
 ```
 ./ecosystem_config_script.sh
-```
-
-Output:
-```
-Enter server IP: xxx.xxx.xxx.xx
-Enter mysql database user: app
-Enter password: superlongpassword
 ```
 
 6. Inspect the file by entering the command below. Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection.
