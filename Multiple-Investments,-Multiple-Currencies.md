@@ -78,7 +78,7 @@ A user can hold multiple accounts (one in each investment)
 + **account_type** : debit or credit
 + **ledger_account** : asset, liability, equity, etc ...
 + **investment_id** : investment which the account is associated to (e.g. if a user has an account in bitcoin, the investment_id will be that of bitcoin )
-+ **account_level** : 0 - user account , 1 - investment account , 2 - rake account
++ **account_level** : 0 - user account , 1 - investment account , 2 - rake account, 3 - fx account
 
 #### Transactions Table
 Transaction table logs all transaction events that have occured on the system, each transaction event is identified transaction_event_id
