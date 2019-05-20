@@ -55,4 +55,4 @@ root@phpmyadmin-ayesha:~# pm2 --version
 
 All the required dependencies/packages should be installed on your instance.
 
-Step 3: [MySQL configuration](https://github.com/MarkdaleMGMT/transaction-methods/wiki/MySQL-configuration)
+Step 3: [Setup core back end and front end server]https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setup-core-back-end-and-front-end-servers
