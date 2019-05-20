@@ -9,7 +9,7 @@ Login to the server via ssh if you're not already logged in. See [Connecting to 
 apt-get update
 ```
 
-2. Install node, npm, and git.
+2. Install node, npm, and git. Enter 'Y' to continue with installation.
 
 ```
 apt-get install nodejs npm git
@@ -54,3 +54,5 @@ root@phpmyadmin-ayesha:~# pm2 --version
 ```
 
 All the required dependencies/packages should be installed on your instance.
+
+Step 3: [MySQL configuration](https://github.com/MarkdaleMGMT/transaction-methods/wiki/MySQL-configuration)
