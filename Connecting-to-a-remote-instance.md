@@ -92,3 +92,5 @@ You should see an empty prompt after the command is executed, indicating that th
 ```
 your-remote-instance:~#:
 ```
+
+Step 2: [Install dependencies](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Install-dependencies)
