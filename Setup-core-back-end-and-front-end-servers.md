@@ -12,16 +12,16 @@ mkdir core-server
 ```
 cd core-server
 git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
-git checkout master
+git checkout feature-multiple-currency
 ```
->Note: Replace **master** with the branch you're deploying ie. **feature-multiple-currency**.
+>Note: Replace **feature-multiple-currency** with the branch your deploying.
 
 3. Import schema into database from target.sql file. Enter the command below then enter the phpMyAdmin password when prompted.
 
 ```
 mysql -u admin -p live < target.sql
 ```
->Note: phpMyAdmin password is long. Copy the password and right click beside the prompt `Enter password:` and hit enter. The password will not show. Appropriate warnings will be shown for empty/invalid passwords.
+>Note: Copy the password and right click beside the prompt `Enter password:` to paste into terminal and hit enter. 
 
 #### Configure and run core server
 
@@ -43,7 +43,7 @@ const port = 3000 // port
 ```
 npm install
 ```
-4. Copy the sample-ecosystem.config.js to ecosystem.config.js. 
+4. Copy the sample-ecosystem.config.js file to ecosystem.config.js. 
 
 ```text
 cp sample-ecosystem.config.js ecosystem.config.js
@@ -54,7 +54,7 @@ cp sample-ecosystem.config.js ecosystem.config.js
 ./ecosystem_config_script.sh
 ```
 
-6. Inspect the file by entering the command below. Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection.
+6. Inspect the file by entering the command below. Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + w.
 
 ```
 nano ecosystem.config.js
@@ -122,3 +122,5 @@ pm2 log server
 Sample output. The server is running on port 3000
 
 ![image](https://user-images.githubusercontent.com/8964380/52172063-dc0b7880-2735-11e9-96f5-8bbcdf0d1fca.png)
+
+Step 4: [MySQL configuration](https://github.com/MarkdaleMGMT/transaction-methods/wiki/MySQL-configuration)
