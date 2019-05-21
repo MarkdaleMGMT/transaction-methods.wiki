@@ -162,16 +162,25 @@ Output:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379678-d17d9f80-061d-11e9-8e22-f146caf3172a.png" width="600px" alt="image5">
 
-2. Press enter when the cursor is highlighting "Yes". Using arrow keys to highlight "No" when prompted to remove the exisitng database.
+2. Press enter when the cursor is highlighting "Yes". 
+
+Output:
+<img src="https://user-images.githubusercontent.com/41525363/58059628-c763bc80-7b3b-11e9-981b-944165346221.JPG">
+
+
+3. Press tab to highlight "No" and hit enter remove the existing database.
 
 This should bring you back to the terminal
 
-3. Install phpmyadmin
+4. Install phpmyadmin
 ```
 sudo apt-get install phpmyadmin
 ```
 
-4. Press Yes to configure database with dbconfig-common and input a password of your choice when prompted.
+5. Press Yes to configure database with dbconfig-common and input a password of your choice when prompted.
+
+Output:
+<img src="https://user-images.githubusercontent.com/41525363/58059744-41944100-7b3c-11e9-92f0-e4be8020d70c.JPG">
 
 5. Tab down to "ok", leave boxes unchecked and hit enter
  
