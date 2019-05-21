@@ -7,7 +7,7 @@ cd ~
 mkdir core-server
 ```
 
-2. Navigate to the **core-server** directory and download the source code. The `master` branch contains the stable code for core server.
+2. Navigate to the **core-server** directory and download the source code. 
 
 ```
 cd core-server
@@ -54,7 +54,7 @@ cp sample-ecosystem.config.js ecosystem.config.js
 ./ecosystem_config_script.sh
 ```
 
-6. Inspect the file by entering the command below. Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + w.
+6. Inspect the file by entering the command below. Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + x.
 
 ```
 nano ecosystem.config.js
