@@ -18,5 +18,3 @@ mysql -u admin -p live < startup_script.sql
 ```
 
 You may now verify the added users via phpmyadmin.
-
-Step 4: [Setup core back-end and front-end servers](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setup-core-back-end-and-front-end-servers)
