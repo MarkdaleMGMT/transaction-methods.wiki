@@ -56,11 +56,13 @@ cp sample-ecosystem.config.js ecosystem.config.js
 
 Follow the prompts by entering your **server ip_address**, **database user**, **user password** one at a time and press enter.
 
-6. Inspect the file by entering the command below. Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + x.
+6. Inspect the file by entering the command below. 
 
 ```
 nano ecosystem.config.js
 ```
+
+Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + x.
 
 Output:
 ```
