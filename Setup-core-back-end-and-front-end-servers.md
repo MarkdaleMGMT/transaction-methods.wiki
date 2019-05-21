@@ -117,7 +117,7 @@ module.exports = {
 pm2 start ecosystem.config.js
 ```
 
-8. View the logs for the core back-end serve. Press ctrl + c to exit.
+8. View the logs for the core back-end serve. 
 
 ```text
 pm2 log server
@@ -126,5 +126,7 @@ pm2 log server
 Sample output. The server is running on port 3000
 
 ![image](https://user-images.githubusercontent.com/8964380/52172063-dc0b7880-2735-11e9-96f5-8bbcdf0d1fca.png)
+
+Press ctrl + c to exit.
 
 Step 5: [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
