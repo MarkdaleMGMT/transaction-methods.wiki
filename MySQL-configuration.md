@@ -85,3 +85,5 @@ At this point, we have created an empty database called **live** and granted all
 
 >Note: **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. 
 For other database manipulation (import, export, creating new schemas, etc... ), use the **admin** user.
+
+Step 5: [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
