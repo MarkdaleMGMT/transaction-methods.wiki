@@ -62,7 +62,7 @@ Create a user that allows the nodejs server which is restricted access to only t
 1. Create a user called **app** which can connect from **any IP** \(denoted by %\) with the password **&lt;db\_password&gt;.** Replace the **&lt;db\_password&gt;** with a password of your choice.
 
 ```
-mysql> CREATE USER 'app'@'%' IDENTIFIED WITH mysql_native_password AS '<db_password>';
+mysql> CREATE USER 'app'@'%' IDENTIFIED WITH mysql_native_password BY '<db_password>';
 ```
 
 Output:
@@ -86,4 +86,4 @@ At this point, we have created an empty database called **live** and granted all
 >Note: **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. 
 For other database manipulation (import, export, creating new schemas, etc... ), use the **admin** user.
 
-Step 5: [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
+Step 4: [Setup core back end and front end servers](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setup-core-back-end-and-front-end-servers/=)
