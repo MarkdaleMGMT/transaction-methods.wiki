@@ -177,12 +177,18 @@ This should bring you back to the terminal
 sudo apt-get install phpmyadmin
 ```
 
-5. Press Yes to configure database with dbconfig-common and input a password of your choice when prompted.
+Output:
+
+<img src="https://user-images.githubusercontent.com/41525363/58061020-3cd28b80-7b42-11e9-83b3-d00b21369466.JPG">
+
+5. Press 'Yes' to configure database with dbconfig-common and input a password of your choice when prompted.
 
 Output:
+
+
 <img src="https://user-images.githubusercontent.com/41525363/58059744-41944100-7b3c-11e9-92f0-e4be8020d70c.JPG">
 
-5. Tab down to "ok", leave boxes unchecked and hit enter
+5. Tab down to 'ok', leave boxes unchecked and hit enter
  
 Now you should back into the terminal
 
@@ -197,7 +203,7 @@ root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ln -s /usr/share/phpmyadmin /var/www
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
 ```
 
-7. Install programs:
+7. Install programs with the command. Enter 'Y' and press enter to continue.
 ```
 sudo apt-get install php-fpm php-mysql
 ```
@@ -228,4 +234,4 @@ sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" 
 Now you can try accessing phpMyAdmin with http://ipaddress/phpmyadmin on your web
 browser, i.e http://<ip_address>/phpmyadmin/. Login with your phpMyAdmin username and password.
 
-
+Step 6: [Run Startup Script](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Run-Startup-Script)
