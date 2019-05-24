@@ -1,8 +1,8 @@
 ## Dependencies
 
-Running the project requires node, npm and git to be installed on the server. If you already have these packages installed, you may skip this section. 
+Running the project requires **node**, **npm** and **git** to be installed on the server. 
 
-Login to the server via ssh if you're not already logged in. See [Connecting to a remote instance.](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance)
+Login to the server via ssh if you are not already logged in. See [Connecting to a remote instance.](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance)
 
 1. Stage updates by entering the command in your terminal:
 ```
@@ -26,11 +26,11 @@ git --version
 Sample output:
 
 ```
-root@phpmyadmin-ayesha:~# node -v
+root@your-server:~# node -v
 v8.10.0
-root@phpmyadmin-ayesha:~# npm -v
+root@your-server:~# npm -v
 3.5.2
-root@phpmyadmin-ayesha:~# git --version
+root@your-server:~# git --version
 git version 2.17.1
 ```
 
@@ -49,7 +49,7 @@ pm2 --version
 Sample Output:
 
 ```text
-root@phpmyadmin-ayesha:~# pm2 --version
+root@your-server:~# pm2 --version
 3.2.3
 ```
 
