@@ -1,6 +1,6 @@
 ## Configure Database
 
-1. Setup a Blank Schema by entering command below to log into MySql
+1. Setup a Blank Schema by entering command below to log into MySql from any directory.
 
 ```
 mysql
@@ -25,28 +25,30 @@ mysql>
 
 ```
 
-> In this section you will see the command, followed by the terminal output  
+> In MySQL you will see the command, followed by the terminal output, **mysql>**  
 > Note: Every MySQL command must end with a ;
 
 2. Create a database called **live**:
 
 ```
-mysql> CREATE DATABASE live;
+CREATE DATABASE live;
 ```
 
 Output:
 ```
+mysql> CREATE DATABASE live;
 Query OK, 1 row affected (0.00 sec)
 ```
 
 3. Switch to the **live** database.
 
 ```
-mysql> USE live;
+USE live;
 ```
 
 Output:
 ```
+mysql> USE live;
 Reading table information for completion of table and column names
 You can turn off this feature to get a quicker startup with -A
 
@@ -57,16 +59,15 @@ Database changed
 
 Create a user that allows the nodejs server which is restricted access to only the **live** database. 
 
->Note: It is good security practice to create a separate user for the application, rather than using the **root** user. The new user will only be able to modify **live** database
-
 1. Create a user called **app** which can connect from **any IP** \(denoted by %\) with the password **&lt;db\_password&gt;.** Replace the **&lt;db\_password&gt;** with a password of your choice.
 
 ```
-mysql> CREATE USER 'app'@'%' IDENTIFIED WITH mysql_native_password BY '<db_password>';
+CREATE USER 'app'@'%' IDENTIFIED WITH mysql_native_password BY '<db_password>';
 ```
 
 Output:
 ```
+mysql> CREATE USER 'app'@'%' IDENTIFIED WITH mysql_native_password BY '<db_password>';
 Query OK, 0 rows affected (0.00 sec)
 ```
 
@@ -79,11 +80,16 @@ GRANT ALL PRIVILEGES ON `live`.* TO 'app'@'%';
 3. Exit mysql 
 
 ```
-mysql> exit;
+exit;
 ```
-At this point, we have created an empty database called **live** and granted all privileges on it to user **app**.
 
->Note: **app** user is created for application (server) to access the database and hence it's privilege is restricted to the live database. 
-For other database manipulation (import, export, creating new schemas, etc... ), use the **admin** user.
+Output:
+```
+mysql> exit;
+Bye
+root@your-server:~#
+```
+
+At this point, we have created an empty database called **live** and granted all privileges on it to user **app**.
 
 Step 4: [Setup core back end and front end servers](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setup-core-back-end-and-front-end-servers/=)
