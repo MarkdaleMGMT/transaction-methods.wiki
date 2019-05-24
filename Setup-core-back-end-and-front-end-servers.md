@@ -23,20 +23,30 @@ mysql -u admin -p live < target.sql
 ```
 >Note: Copy the password and right click beside the prompt `Enter password:` to paste into terminal and hit enter. 
 
-#### Configure and run core server
 
-Ensure that the server is configured to run on port 3000, this can be verified by looking at the port variable in server.js file.
+Successful output:
+```
+Enter password:
+root@your-server:~/core-server#
+```
+
+
+### Configure and run core server
+
+Ensure that our still in the **core-server** directory.
 
 1. Open server.js for editing
 ```
 nano server.js
 ```
 
-2. Ensure that the port is set to 3000 as shown below. Close the file.
+2. Ensure that the port variable is set to 3000 as shown below. 
 ```
 //server.js
 const port = 3000 // port
 ```
+
+Press ctrl + x to exit the file.
 
 3. Install project-related dependencies
 
@@ -54,7 +64,7 @@ cp sample-ecosystem.config.js ecosystem.config.js
 ./ecosystem_config_script.sh
 ```
 
-Follow the prompts by entering your **server ip_address**, **database user**, **user password** one at a time and press enter.
+Follow the prompts by entering your **server ip address** and **password for mysql user 'app'** one at a time and press enter.
 
 6. Inspect the file by entering the command below. 
 
@@ -62,7 +72,7 @@ Follow the prompts by entering your **server ip_address**, **database user**, **
 nano ecosystem.config.js
 ```
 
-Make sure it looks like the Output where **<db_username>**, **<server_ip>**, and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + x.
+Make sure it looks like the Output where **<server_ip>** and **<db_password>** are replaced with your information. Close the file after inspection with ctrl + x.
 
 Output:
 ```
@@ -81,7 +91,7 @@ module.exports = {
     max_memory_restart: '1G',
     env: {
       NODE_ENV: 'development',
-      DB_USER:<db_username>,
+      DB_USER:'app',
       DB_HOST:<server_ip>,
       DB_PASS:<db_password>,
       DB_DATABASE:'live',
@@ -90,25 +100,14 @@ module.exports = {
     },
     env_production: {
         NODE_ENV: 'development',
-      DB_USER:<db_username>,
+      DB_USER:'app',
       DB_HOST:<server_ip>,
       DB_PASS:<db_password>,
       DB_DATABASE:'live',
       INVESTMENT_ACNT:'investment_user',
       RAKE_ACNT:'rake_user'
     }
-  }],
-
-  deploy : {
-    production : {
-      user : 'node',
-      host : '212.83.163.1',
-      ref  : 'origin/master',
-      repo : 'git@github.com:repo.git',
-      path : '/var/www/production',
-      'post-deploy' : 'npm install && pm2 reload ecosystem.config.js --env production'
-    }
-  }
+  }]
 };
 ```
 7. Start the node server using pm2
