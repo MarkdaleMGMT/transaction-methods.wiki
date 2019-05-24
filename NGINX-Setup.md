@@ -1,15 +1,19 @@
 ## Reconfiguring Apache to NGINX
 
+All of the NGINX Setup should be done in the **core-server** directory
+```
+cd ~/core-server
+```
+
 1. Stop DigitalOcean droplet's default Apache setup from running with following command in your terminal:
 ```
 sudo service apache2 stop
 ```
 Your terminal should look like:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service apache2 stop
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
+root@your-server:~/core-server# sudo service apache2 stop
+root@your-server:~/core-server#
 ```
-> Note: phpmyadmin-s-1vcpu-1gb-tor1-01 will be the name of your server instead.
 
 2. Enter the following commands one at a time:
 ```
@@ -19,7 +23,7 @@ sudo apt-get install nginx
 Your terminal should look similar to this
 
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo apt-get update
+root@your-server:~/core-server# sudo apt-get update
 Get:1 http://security.ubuntu.com/ubuntu bionic-security InRelease [83.2 kB]
 ....
 Fetched 1429 kB in 2s (943 kB/s)
@@ -27,7 +31,7 @@ Reading package lists... Done
 ```
 
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo apt-get install nginx
+root@your-server:~/core-server# sudo apt-get install nginx
 Reading package lists... Done
 Building dependency tree
 Reading state information... Done
@@ -39,7 +43,7 @@ linux-modules-4.15.0-39-generic
 ....
 Processing triggers for ureadahead (0.100.0-20) ...
 Processing triggers for ufw (0.35-5) ...
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
+root@your-server:~/core-server#
 ```
 3. When prompted to continue with installation, type Y and press enter to confirm installation.
 ```
@@ -101,6 +105,7 @@ server {
         }
 }
 ```
+Enter ctrl + x to exit the file.
 
 3. Test if the config file has the correct syntax:
 
@@ -109,11 +114,11 @@ sudo nginx -t
 ```
 Output:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo nginx -t
+root@your-server:~/core-server# sudo nginx -t
 nginx: [warn] server name "http://159.203.7.30/" has suspicious symbols in /etc/nginx/sites-enabled/default:28
 nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
 nginx: configuration file /etc/nginx/nginx.conf test is successful
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
+root@your-server:~/core-server#
 ```
 >Note: You can ignore the warning of suspicious symbols.
 
@@ -123,8 +128,8 @@ sudo service nginx restart
 ```
 Output:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service nginx restart
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
+root@your-server:~/core-server# sudo service nginx restart
+root@your-server:~/core-server#
 ```
 
 5. Confirm NGINX is running
@@ -133,7 +138,7 @@ sudo service nginx status
 ```
 Ensure you see "Active: active (running)", similar to the output:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo service nginx status
+root@your-server:~/core-server# sudo service nginx status
 nginx.service - A high performance web server and a reverse proxy server
 Loaded: loaded (/lib/systemd/system/nginx.service; enabled; vendor preset: enabled)
 Active: active (running) since Fri 2018-12-21 20:00:17 UTC; 58min ago
@@ -146,10 +151,10 @@ sudo ufw allow 'Nginx HTTP'
 ```
 Output:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ufw allow ’Nginx HTTP’
+root@your-server:~/core-server# sudo ufw allow ’Nginx HTTP’
 Rule added
 Rule added (v6)
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
+root@your-server:~/core-server#
 ```
 ## Reconfiguring PHPMyAdmin
 Now we want to reconfigure PHPMyadmin to NGINX
@@ -199,8 +204,8 @@ sudo ln -s /usr/share/phpmyadmin /var/www/html
 
 Output:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# sudo ln -s /usr/share/phpmyadmin /var/www/html
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:~#
+root@your-server:~/core-server# sudo ln -s /usr/share/phpmyadmin /var/www/html
+root@your-server:~/core-server#
 ```
 
 7. Install programs with the command. Enter 'Y' and press enter to continue.
@@ -221,9 +226,9 @@ sudo systemctl restart nginx
 
 Output:
 ```
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart php7.2-fpm
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php# sudo systemctl restart nginx
-root@phpmyadmin-s-1vcpu-1gb-tor1-01:/etc/php#
+root@your-server:~/core-server# sudo systemctl restart php7.2-fpm
+root@your-server:~/core-server# sudo systemctl restart nginx
+root@your-server:~/core-server#
 ```
 
 10. Remove a known bug in phpMyAdmin:
