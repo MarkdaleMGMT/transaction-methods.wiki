@@ -44,6 +44,7 @@ CLAM (and bitcoin, and other cryptocurrencies) rely on [Berkeley DB 4.8](https:/
 sudo add-apt-repository ppa:bitcoin/bitcoin -y
 sudo apt-get --assume-yes update
 sudo apt-get --assume-yes install libdb4.8-dev libdb4.8++-dev
+sudo apt-get install libkrb5-dev
 ```
 
 ## Install the CLAM client
