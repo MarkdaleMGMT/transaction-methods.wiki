@@ -67,7 +67,7 @@ In a web browser, you can view:
     Username: <user_name>
     Password: <php_my_admin_password>
 ```
-3. Save the phpMyAdmin credentials found at the bottom of the message to notepad.
+3. Save the phpMyAdmin credentials found at the bottom of the message.
 
 ```
 Credentials to login into phpMyAdmin
@@ -85,10 +85,10 @@ Ensure that phpMyAdmin installation is free of any errors. This prevents a commo
 4. Copy and paste the following command and hit enter:
 
 ```
-your-remote-instance:~#: sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
+sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
-You should see an empty prompt after the command is executed, indicating that the execution was successful.
+Output:
 ```
 your-remote-instance:~#:
 ```
