@@ -36,7 +36,7 @@ apt-get --assume-yes upgrade
 
 Install build requirements:
 ```bash
-sudo apt-get --assume-yes install git build-essential libtool autotools-dev autoconf pkg-config libssl-dev libboost-all-dev
+sudo apt-get --assume-yes install git build-essential libtool autotools-dev autoconf pkg-config libssl1.0-dev libboost-all-dev libkrb5-dev
 ```
 
 CLAM (and bitcoin, and other cryptocurrencies) rely on [Berkeley DB 4.8](https://en.wikipedia.org/wiki/Berkeley_DB). Install it:
@@ -44,7 +44,6 @@ CLAM (and bitcoin, and other cryptocurrencies) rely on [Berkeley DB 4.8](https:/
 sudo add-apt-repository ppa:bitcoin/bitcoin -y
 sudo apt-get --assume-yes update
 sudo apt-get --assume-yes install libdb4.8-dev libdb4.8++-dev
-sudo apt-get install libkrb5-dev
 ```
 
 ## Install the CLAM client
