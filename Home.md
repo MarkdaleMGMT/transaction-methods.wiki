@@ -29,7 +29,7 @@ This section contains the step-by-step guide to bring a freshly installed Linux 
 6. [Running Startup Script](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Run-Startup-Script)
 7. [Setting Up Dashboard](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setting-Up-Dashboard)
 8. **(only for live server)** [Setting Up a Mail Server](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setting-up-a-Mail-Server)
-9. **(only for live server)** [Schedule tasks to run periodically](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Running-Scheduled-Tasks)
+
 
 
 # Technical Documentation
