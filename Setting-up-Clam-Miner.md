@@ -1,29 +1,6 @@
 # Cloud CLAM Digger/Miner on Ubuntu
 
-[CLAMs](http://clamclient.com/) are awesome! 
-
-Proof of stake, rather than proof of work, allows for everyone who's chipped in to receive a piece of the pie.
-
-Follow the steps below to set up your own cloud CLAM digger (i.e. the equivalent of a bitcoin miner) on [Digital Ocean](https://m.do.co/c/9ff7327d7d00)
-
-
-## Setting up Digital Ocean
-
-If you'd like to run this in the cloud:
-
-* Sign up for [Digital Ocean](https://m.do.co/c/9ff7327d7d00) using referral code [9ff7327d7d00](https://m.do.co/c/9ff7327d7d00). You'll get $10 in credit once you've spent $25.
-* On your local machine, [create an SSH key](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-digitalocean-droplets)
-* Create a Droplet:
-  * Select the latest version of Ubuntu for your distribution image (currently v16.x)
-  * Select the cheapest option available that has at least 1GB of memory (currently USD $10/month)
-  * Paste the SSH key created above into your Digital Ocean droplet
-  * Make a note of your droplet's IP address
-
-## Login
-
-* Connect to your droplet:
-  * On OS X or Linux, simply type `ssh root@<your droplet's IP address>` (e.g. `ssh root@24.101.102.103`) in a terminal window
-  * On Windows, [use Putty](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-putty-on-digitalocean-droplets-windows-users)
+This wiki assumes that installation is done on Linux Distribution
 
 ## Install Dependencies
 
@@ -36,7 +13,7 @@ apt-get --assume-yes upgrade
 
 Install build requirements:
 ```bash
-sudo apt-get --assume-yes install git build-essential libtool autotools-dev autoconf pkg-config libssl1.0-dev libboost-all-dev libkrb5-dev
+sudo apt-get --assume-yes install git build-essential libtool autotools-dev autoconf pkg-config libssl1.0-dev libboost-all-dev libkrb5-dev nodejs npm
 ```
 
 CLAM (and bitcoin, and other cryptocurrencies) rely on [Berkeley DB 4.8](https://en.wikipedia.org/wiki/Berkeley_DB). Install it:
