@@ -4,7 +4,9 @@ System Requirements:
 
 Type the following line to add the Bitcoin Personal Package Archive (PPA) to your system:
 
+```
 sudo apt-add-repository ppa:bitcoin/bitcoin
+```
 
 You will be prompted for your user password. Provide it to continue. Afterwards, the following text will be displayed:
 
