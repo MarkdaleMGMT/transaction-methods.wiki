@@ -60,9 +60,9 @@ root@bitcoin-node:~# bitcoind -daemon
 Bitcoin server starting
 ```
 
-This will now synchronize your full node with the blockchain in the background and will take a while.
+This will now synchronize your full node with the blockchain in the background and will take a while. Wait till your node is synced with the blockchain.
 
-You could view the current block size of your full node by typing in the following command and look at the value of the *blocks*
+You could view the current block size of your full node by typing in the following command and look at the value of the ***blocks***
 
 ```
  bitcoin-cli getblockchaininfo
