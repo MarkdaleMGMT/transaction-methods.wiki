@@ -41,8 +41,9 @@ sudo apt-get update
 ## Install Bitcoin Daemon
 Install the Bitcoin Core daemon (bitcoind) type the following line and proceed to the Bitcoin Core Daemon section below:
 
+```
  sudo apt-get install bitcoind
-
+```
 
 
 https://bitcoin.org/en/full-node#other-linux-distributions
