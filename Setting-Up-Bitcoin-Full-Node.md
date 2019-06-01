@@ -46,4 +46,85 @@ Install the Bitcoin Core daemon (bitcoind) type the following line and proceed t
 ```
 
 
+
+## Start the bitcoin  Daemon
+
+Type the following command to run bitcoin core as a daemon. 
+```
+bitcoind -daemon
+```
+
+You should get the following output
+```
+root@bitcoin-node:~# bitcoind -daemon
+Bitcoin server starting
+```
+
+This will now synchronize your full node with the blockchain in the background and will take a while.
+
+You could view the current block size of your full node by typing in the following command and look at the value of the *blocks*
+
+```
+ bitcoin-cli getblockchaininfo
+```
+
+The output below shows that the node is on block# 207260
+
+```
+{
+  "chain": "main",
+  "blocks": 207260,
+  "headers": 578827,
+  "bestblockhash": "000000000000050a315861f6705b0e4c7c2156dd2a97e9796c37c4ef6b4ee09a",
+  "difficulty": 3304356.392990344,
+  "mediantime": 1352503197,
+  "verificationprogress": 0.02096192768762985,
+  "initialblockdownload": true,
+  "chainwork": "00000000000000000000000000000000000000000000001ff284921b0d436d64",
+  "size_on_disk": 4333116499,
+  "pruned": false,
+  "softforks": [
+    {
+      "id": "bip34",
+      "version": 2,
+      "reject": {
+        "status": false
+      }
+    },
+    {
+      "id": "bip66",
+      "version": 3,
+      "reject": {
+        "status": false
+      }
+    },
+    {
+      "id": "bip65",
+      "version": 4,
+      "reject": {
+        "status": false
+      }
+    }
+  ],
+  "bip9_softforks": {
+    "csv": {
+      "status": "defined",
+      "startTime": 1462060800,
+      "timeout": 1493596800,
+      "since": 0
+    },
+    "segwit": {
+      "status": "defined",
+      "startTime": 1479168000,
+      "timeout": 1510704000,
+      "since": 0
+    }
+  },
+  "warnings": ""
+}
+
+```
+
+
+
 https://bitcoin.org/en/full-node#other-linux-distributions
