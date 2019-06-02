@@ -132,5 +132,10 @@ Starting synchronizing the bitcoin testnet
 bitcoind -testnet -daemon
 ```
 
+You can view the progress of synchronization by typing the following command 
+
+```
+tailf ~/.bitcoin/testnet3/debug.log
+```
 
 https://bitcoin.org/en/full-node#other-linux-distributions
