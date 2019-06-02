@@ -126,7 +126,7 @@ The output below shows that the node is on block# 207260
 ```
 ## TestNet 
 
-All comman can be applied to testnet 
+To operate on testnet add -testnet parameter before the command name : bitcoind -testnet <command>
 
 Starting synchronizing the bitcoin testnet
 
