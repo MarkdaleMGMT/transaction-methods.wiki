@@ -124,7 +124,9 @@ The output below shows that the node is on block# 207260
 }
 
 ```
-## Test
+## TestNet 
+
+All comman can be applied to testnet 
 
 Starting synchronizing the bitcoin testnet
 
@@ -135,7 +137,7 @@ bitcoind -testnet -daemon
 You can view the progress of synchronization by typing the following command 
 
 ```
-tailf ~/.bitcoin/testnet3/debug.log
+tail -f ~/.bitcoin/testnet3/debug.log
 ```
 
 https://bitcoin.org/en/full-node#other-linux-distributions
