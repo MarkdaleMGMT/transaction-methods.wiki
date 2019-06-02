@@ -124,7 +124,13 @@ The output below shows that the node is on block# 207260
 }
 
 ```
+## Test
 
+Starting synchronizing the bitcoin testnet
+
+```
+bitcoind -testnet -daemon
+```
 
 
 https://bitcoin.org/en/full-node#other-linux-distributions
