@@ -2,17 +2,11 @@ To connect to a remote instance of a server you will need the following:
 
 * Server IP address
 * Username & Password
-* SSH Client - https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/
+* SSH Client - such as [PuTTY](https://www.putty.org/) or [PuTTY alternatives](https://www.comparitech.com/net-admin/best-putty-alternatives-ssh-clients/)
 
-1. Open your terminal or by pressing keyboard shortcut - Windows Key + X then A.
-
-2. Connect via ssh into the remote instance by entering the following command in your terminal/command line. 
+1. Connect via ssh into the remote instance by using your server credentials
 
 ```
-ssh root@<ip_address>
-```
-> Note: Replace <ip_address> with the IP number of your server ie. ssh root@130.130.130.22
-
 You will see the following welcome message. 
 ```
 
@@ -67,7 +61,7 @@ In a web browser, you can view:
     Username: <user_name>
     Password: <php_my_admin_password>
 ```
-3. Save the phpMyAdmin credentials found at the bottom of the message.
+2. Save the phpMyAdmin credentials found at the bottom of the message.
 
 ```
 Credentials to login into phpMyAdmin
@@ -82,7 +76,7 @@ In a web browser, you can view:
 
 Ensure that phpMyAdmin installation is free of any errors. This prevents a common error that occurs where phpMyAdmin throws a lot of errors about implementing Countable despite not having to/already have had implemented it.
 
-4. Copy and paste the following command and hit enter:
+3. Copy and paste the following command and hit enter:
 
 ```
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
