@@ -37,7 +37,7 @@ This section contains the step-by-step guide to bring a freshly installed Linux 
 Below are quick links for developers to refer to:
 
 1. [Project Development & Git Workflow](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Development-&-Git-Workflow) **(must read)**
-2. [API Documentation](https://documenter.getpostman.com/view/1176933/RznELeSs)
+2. [API Documentation](https://documenter.getpostman.com/view/1176933/S17qR95n#d6326c1f-f061-4f1f-9930-e48228b26dba)
 3. [Updating Project Code](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Updating-Project-Code)
 4. [Restore database from backups](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Restoring-Database-from-Backups)
 
