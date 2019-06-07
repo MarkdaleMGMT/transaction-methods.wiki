@@ -6,8 +6,9 @@ To connect to a remote instance of a server you will need the following:
 
 1. Connect via ssh into the remote instance by using your server credentials
 
-```
+
 You will see the following welcome message. 
+
 ```
 
 Welcome to Ubuntu 18.04.1 LTS (GNU/Linux 4.15.0-38-generic x86_64)
