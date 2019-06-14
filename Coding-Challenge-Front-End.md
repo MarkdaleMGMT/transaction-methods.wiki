@@ -1,4 +1,4 @@
-This coding challenge will test your ability to create web pages using [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) + [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)), your [Linux](https://en.wikipedia.org/wiki/Linux) & server configuration skills, and your ability to use [Nginx](https://en.wikipedia.org/wiki/Nginx).
+This coding challenge will test your ability to create web pages using [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) + [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)), your [Linux](https://en.wikipedia.org/wiki/Linux) & server configuration skills, and your ability to configure [Nginx](https://en.wikipedia.org/wiki/Nginx).
 
 1.	Using the server credentials provided to you, complete steps 1 to 6 of our [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki) so you have a version of our program running on a Linux server.
 
