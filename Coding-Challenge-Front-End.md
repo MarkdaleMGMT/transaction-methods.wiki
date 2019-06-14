@@ -4,7 +4,7 @@ This coding challenge will test your ability to create web pages using [React](h
 
 2.	With React + Bootstrap, create 3 login pages using the design and CSS displayed on the [this link](https://xd.adobe.com/spec/ed01eb41-1d41-4fb1-7df9-28244e83c8a4-9b30/) (the pages labelled “Sign In”, “Sign Up”, and “Forgot Password”):
 
-3.	With the three login pages you’ve created, enable a user to sign in to a “dashboard” page where they can use our [Deposit](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#dbe4ac4f-a0de-4cbd-9445-eaf42fd35cba) & [Get Account Balance](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#f583f548-509c-4dc2-8bc7-aaf8d632e08f) API methods. This will require you to use the Create Investment API too in order to create an investment to make a deposit to.
+3.	With the three login pages you’ve created, enable a user to sign in to a “dashboard” page where they can use our [Deposit](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#dbe4ac4f-a0de-4cbd-9445-eaf42fd35cba) & [Get Account Balance](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#f583f548-509c-4dc2-8bc7-aaf8d632e08f) API methods. This will require you to use the [Create Investment](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#0c8fcd1b-a4a5-49e5-bf9c-088053669d3e) API too in order to create an investment to make a deposit to.
 
 4.	Use [ChartJS](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#0c8fcd1b-a4a5-49e5-bf9c-088053669d3e) to display a chart on your dashboard page showing the balance history of the user account that is logged in.
 
