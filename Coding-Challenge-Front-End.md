@@ -14,6 +14,6 @@ This coding challenge will test your ability to create web pages using [React](h
 
 7.	Modify/configure Nginx on this server to point to the directory where your front end files are located, to ensure that we can view/access the react app that you’ve created running on the server we provided to you. We must be able to use the login functionality you’ve created use the Deposit & Get Account Balance API methods and view a dashboard with the information outlined above.
 
-8.	Document your work with a README file on the repo you’ve created that provides us with step-by-step instructions for running the front end repo you have initialized on our own servers. We will follow these instructions step-by-step to display the pages you’ve created on web pages from running on our own servers.
+8.	Document your work with a README file on the repo you’ve created that provides us with step-by-step instructions for running the front end repo you have initialized on our own servers. We will follow these instructions step-by-step to display your react app on our own servers.
 
 To complete this coding challenge successfully, we must be able to view the pages you’ve created with a web browser pointing to the server we provided you. The successful candidate will receive a $200 signing bonus for completing this coding challenge.
