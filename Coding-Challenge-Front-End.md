@@ -1,6 +1,6 @@
 This coding challenge will test your ability to create web pages using [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) + [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)), your [Linux](https://en.wikipedia.org/wiki/Linux) & server configuration skills, and your ability to configure [Nginx](https://en.wikipedia.org/wiki/Nginx).
 
-1.	Using the server credentials provided to you, complete steps 1 to 6 of our [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki) so you have a version of our program running on a Linux server.
+1.	Using the server credentials provided to you, complete steps 1 to 6 of our [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki) so you have a version of our "program" - link to transaction-methods directly running on a Linux server.
 
 2.	With React + Bootstrap, create 3 login pages using the design and CSS displayed on the [this link](https://xd.adobe.com/spec/ed01eb41-1d41-4fb1-7df9-28244e83c8a4-9b30/) (the pages labelled “Sign In”, “Sign Up”, and “Forgot Password”).
 
