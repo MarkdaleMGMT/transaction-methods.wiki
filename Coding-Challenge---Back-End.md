@@ -17,5 +17,3 @@ You are being evaluated on the following skills:
 - ability to use chartJS or similar framework
 - ability to display and query tables of data on a webpage
 - ability to work with HTML/CSS/JavaScript
-
-The successful candidate will receive a $200 "signing bonus" as compensation for the time it takes to undertake this task.
