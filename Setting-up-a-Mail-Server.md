@@ -1,26 +1,48 @@
 
 ## 1. Install Required Software
 
-1. To begin, update your local apt package cache and then install postfix and mailutils. **Postfix** is the mail server and **Mailutils** offers a set of utilities and daemons for processing emails
+1. Update your local apt package cache and then install **Postfix** (mail server) and **Mailutils** (utilities and daemons for processing emails).
 
 ```
-$ sudo apt-get update
-$ sudo apt-get install postfix mailutils
+sudo apt-get update
+sudo apt-get install postfix mailutils
 ```
 
-You will be prompted to configure postfix as follows:
+Output:
+```
+Need to get 6647 kB of archives.
+After this operation, 31.2 MB of additional disk space will be used.
+Do you want to continue? [Y/n]
+```
 
-2. Press the **down arrow** until the OK button is highlighted and then hit **Enter**
+2. Type 'y' and hit enter.
 
-![image](https://user-images.githubusercontent.com/8964380/52656602-b106ee80-2ec4-11e9-8f59-eae03068f559.png)
+Output:
 
-3. You will then be asked to select the mail configuration type. Make sure **Internet Site** is selected and then press **Enter**
+![image](https://user-images.githubusercontent.com/41525363/60387830-6f43a280-9a77-11e9-910f-eef6055480b0.png)
 
-![image](https://user-images.githubusercontent.com/8964380/52656732-f3c8c680-2ec4-11e9-9242-dacbc757bd30.png)
+3. Press arrow down ↓ to select **Internet Site**, press tab ↹ to select **Ok** and press enter ⏎.
 
-4. Next, select a mail name. A mail name corresponds to the domain that will be used to send/receive names. **Replace the default mail name** with that of your choice and then press **Enter.** In the example below, I have set it to **phpmyadmin-ayesha** 
+Output:
 
-![image](https://user-images.githubusercontent.com/8964380/52657019-adc03280-2ec5-11e9-856f-bd2ba19375f4.png)
+![image](https://user-images.githubusercontent.com/41525363/60388008-6bb11b00-9a79-11e9-8e5d-d47ad0c817dd.png)
+
+4. Replace system mail name with your **server instance name** and then press enter ⏎.  A mail name corresponds to the domain that will be used to send/receive names. My server name is multicurrency-sandbox.
+
+Sample Output:
+
+```
+...
+...
+Processing triggers for libc-bin (2.27-3ubuntu1) ...
+Processing triggers for systemd (237-3ubuntu10.23) ...
+Processing triggers for ureadahead (0.100.0-21) ...
+Processing triggers for rsyslog (8.32.0-1ubuntu4) ...
+Processing triggers for ufw (0.36-0ubuntu0.18.04.1) ...
+Rules updated for profile 'Nginx HTTP'
+Skipped reloading firewall
+root@multicurrency-sandbox:~/core-server#
+```
 
 ## 2. Configure Gmail Authentication
 
@@ -29,21 +51,19 @@ Create or modify a password file which will be used by Postfix to establish auth
 1. Create or edit the password file:
 
 ```text
-$ nano /etc/postfix/sasl_passwd
+nano /etc/postfix/sasl_passwd
 ```
 
- 2. Add the line and replace **username** and **password** your gmail credentials:
+ 2. Copy and paste the line below. Replace **username** and **password** with your gmail credentials. To save and exit press ctrl x, then 'y' and enter ⏎.
 
 ```text
 [smtp.gmail.com]:587    username@gmail.com:password
 ```
 
-Save and close the file \(**Ctrl+X** followed by **Y**\)
-
 3.  Your Gmail password is stored as plain text, so make the file accessible only by root:
 
 ```text
-$ chmod 600 /etc/postfix/sasl_passwd
+chmod 600 /etc/postfix/sasl_passwd
 ```
 
 ## 3. Configure Postfix
@@ -57,37 +77,46 @@ There are six parameters which must be set in the Postfix configuration file **m
 **smtp\_sasl\_password\_maps**, which specifies the password file to use. This file will be compiled and hashed by **postmap** in a later step.  
 **smtp\_tls\_CAfile**, which specifies the list of certificate authorities to use when verifying server identity.
 
-1.  Edit the main Postfix configuration file
-
-```text
-nano /etc/postfix/main.cf
+1. Enter the commands one at a time:
+```
+cd /root/core-server
+git pull
+git checkout feature-multiple-currency
 ```
 
-2.  Add or modify the following values:
-
-```text
-smtpd_use_tls=yes
-smtp_sasl_auth_enable = yes
-smtp_sasl_security_options = noanonymous
-smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd
-smtp_tls_security_level = encrypt
-smtp_tls_CAfile = /etc/ssl/certs/ca-certificates.crt
-relayhost =[smtp.gmail.com]:587
-inet_interfaces = all
-inet_protocols = ipv4
+Output:
+```
+root@your-server:~# cd /root/core-server
+root@your-server:~/core-server# git pull
+Already up to date.
+root@your-server:~/core-server# git checkout feature-multiple-currency
+Already on 'feature-multiple-currency'
+Your branch is up to date with 'origin/feature-multiple-currency'.
+root@your-server:~/core-server#
 ```
 
-3. Ensure that **smtpd\_tls\_cert\_file** and **smtpd\_tls\_key\_file** are not set. If they are in the file prepend the line with \# to comment it out like so:
-
-```text
-#smtpd_tls_cert_file
-#smtpd_tls_key_file
+2. Enable permissions and run mail server script. Enter commands one a time:
+```
+chmod u+x mail_server_config.sh
+./mail_server_config.sh
 ```
 
-Save and close the file. 
+Output:
+```
+root@your-server:~/core-server# chmod u+x mail_server_config.sh
+root@your-server:~/core-server#
+root@your-server:~/core-server# ./mail_server_config.sh
+Configuration complete. Verify that the configuration is correct
+root@your-server:~/core-server# 
+```
 
-For reference, your configuration file should look similar to the one below
+3. To verify that your configuration file is correct enter the follow command below. Press ctrl x to exit.
 
+```
+nano /usr/share/postfix/main.cf
+```
+
+Output:
 ```text
 # See /usr/share/postfix/main.cf.dist for a commented, more complete version
 
