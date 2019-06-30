@@ -113,7 +113,7 @@ root@your-server:~/core-server#
 3. To verify that your configuration file is correct enter the follow command below. Press ctrl x to exit.
 
 ```
-nano /usr/share/postfix/main.cf
+nano /etc/postfix/main.cf
 ```
 
 Output:
@@ -186,7 +186,7 @@ postmap /etc/postfix/sasl_passwd
 Update firewall to allow sending/receiving traffic on port 587
 
 ```text
-$ sudo ufw allow 587/tcp
+sudo ufw allow 587/tcp
 ```
 
 Your prompt will look like the one below:
@@ -218,7 +218,7 @@ For more information, review the Google Support document "[Allowing less secure 
 You will need to test if your mail server is up and running by sending out a test email. To do so, copy the below command into the terminal and replace **&lt;recipient\_email&gt;** with your own email address.
 
 ```
-$ echo "This is the body" | mail -s "Subject" <recipient_email>
+echo "This is the body" | mail -s "Subject" <recipient_email>
 ```
 
 Your setup is up and running if the email delivery was successful
