@@ -11,7 +11,7 @@ mkdir core-server
 
 ```
 cd core-server
-git clone https://github.com/MarkdaleMGMT/transaction-methods.git
+git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
 git checkout feature-multiple-currency
 ```
 >Note: Replace **feature-multiple-currency** with the branch your deploying.
