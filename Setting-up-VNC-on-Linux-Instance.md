@@ -231,15 +231,15 @@ Your VNC server will now be available when you reboot the machine.
 
 This setup only needs to be done once.
 
-#### 4.1 Download and Install PuTTY
+### 4.1 Download and Install PuTTY
 
 Download and install PuTTY from the following link https://www.putty.org/
 
-#### 4.2 Download and Install VNC Viewer
+### 4.2 Download and Install VNC Viewer
 
 Download and install VNC Viewer from the following link https://www.realvnc.com/en/connect/download/viewer/
 
-#### 4.3 Configure Tunnel on PuTTY
+### 4.3 Configure Tunnel on PuTTY
 
 Enter the IP address under **Host Name** field and name of the server **Saved Sessions** field. Click on the **Save** button
 ![image](https://user-images.githubusercontent.com/8964380/60919890-de35ae00-a264-11e9-901b-d4fbb8a9d1d0.png)
@@ -255,13 +255,13 @@ In the **Source port** field enter 5901, and 127.0.0.1:5901 in the **Destination
 
 Navigate back to **Session** option from the side menu and click Save
 
-### 5. Connecting to a Remote Desktop 
+## 5. Connecting to a Remote Desktop 
 
-#### 5.1 Open an SSH connection to the server
+### 5.1 Open an SSH connection to the server
 
 Open PuTTY and load the session created in Step 4. This will also create a tunnel through port 5901 of your desktop to 5901 of server (port which VNC server is listening for connections on), and therefore allow a remote desktop connection.
 
-#### 5.2 Open a VNC Viewer Session 
+### 5.2 Open a VNC Viewer Session 
 
 Open VNC Viewer. From the **File** Menu, click on **New Connection**
 
