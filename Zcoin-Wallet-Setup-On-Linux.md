@@ -62,8 +62,10 @@ make check
 
 ## Setup a GUI on Instance 
 
-To setup a GUI on a linux instance follow the steps in the following guide: 
+To setup a GUI on a linux instance follow the steps 1-4 in the following guide: [Setup  GUI](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setting-up-VNC-on-Linux-Instance)
 
 ## Access Linux GUI through VNC Viewer
 
-To access the Linux GUI through a VNC Viewer follow the instructions in the following guide: 
+To access the Linux GUI through a VNC Viewer follow step 5 in the following guide: [Access Linux Desktop](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setting-up-VNC-on-Linux-Instance#5-connecting-to-a-remote-desktop)
+
+## 
