@@ -4,7 +4,7 @@ For the zcoin wallet to be used on a Linux server we need a graphical user inter
 
 ## Setup a Swap File
 
-The build process consumes a lot of RAM, as a safeguard we will extend the RAM to a swap file. Follow the steps from the following wiki to allocate a swap file. 
+The build process consumes a lot of RAM, as a safeguard we will extend the RAM to a swap file. Follow the steps from the following wiki to allocate a swap file: [Allocating a Swap File](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Allocating-a-Swap-File) 
 
 ## Install Zcoin Wallet
 
