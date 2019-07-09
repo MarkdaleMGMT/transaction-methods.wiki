@@ -212,4 +212,4 @@ bitcoind -daemon
 sudo ufw allow 8332/tcp
 sudo ufw allow 18332/tcp
 ```
-You can now connect to the clam miner via RPC
+You can now connect to the bitcoin full node via RPC
