@@ -60,3 +60,10 @@ make
 make check
 ```
 
+## Setup a GUI on Instance 
+
+To setup a GUI on a linux instance follow the steps in the following guide: 
+
+## Access Linux GUI through VNC Viewer
+
+To access the Linux GUI through a VNC Viewer follow the instructions in the following guide: 
