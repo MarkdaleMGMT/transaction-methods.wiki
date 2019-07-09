@@ -127,10 +127,14 @@ Comments, criticism, feedback? Please let me know
 ## Configuring RPC Connection
 
 1. Stop the clam daemon by typing the below command
-`clamd stop`
+```
+clamd stop
+```
 
 2. Edit the configuration file 
-`nano ~/.clam/clam.conf`
+```
+nano ~/.clam/clam.conf
+```
 
 3. Paste the following configuration into the clam.conf and replace the <clam_rpc_user>, <clam_rpc_password>, <server_ip> in the below configuration. Replace <connecting_ip> with IP of server instance where the RPC client is running.
 
@@ -153,4 +157,6 @@ rpcallowip=<connecting_ip>
 ```
 
 4. Start the clam daemon
-`clamd`
+```
+clamd
+```
