@@ -136,7 +136,7 @@ clamd stop
 nano ~/.clam/clam.conf
 ```
 
-3. Paste the following configuration into the clam.conf and replace the <clam_rpc_user>, <clam_rpc_password>, <server_ip> in the below configuration. Replace <connecting_ip> with IP of server instance where the RPC client is running.
+3. Paste the following configuration into the clam.conf and replace the **_<clam_rpc_user>_**, _**<clam_rpc_password>**_, _**<server_ip>**_ in the below configuration. Replace _**<connecting_ip>**_ with IP of server instance where the RPC client is running.
 
 ```
 rpcuser=<clam_rpc_user>
