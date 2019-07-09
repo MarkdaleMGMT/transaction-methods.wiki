@@ -113,3 +113,120 @@ Starting applications specified in /home/root/.vnc/xstartup
 Log file is /home/root/.vnc/your_hostname:1.log
 ```
 
+## 3. Running VNC as a System Service
+
+This section will run VNC as a daemon
+
+### 3.1 Configure VNC Service
+
+First, create a new unit file called /etc/systemd/system/vncserver@.service using your favorite text editor:
+
+```
+sudo nano /etc/systemd/system/vncserver@.service
+```
+
+Paste the following lines to the file:
+
+```
+[Unit]
+Description=Start TightVNC server at startup
+After=syslog.target network.target
+
+[Service]
+Type=forking
+User=root
+Group=root
+WorkingDirectory=/root
+
+PIDFile=/root/.vnc/%H:%i.pid
+ExecStartPre=-/usr/bin/vncserver -kill :%i > /dev/null 2>&1
+ExecStart=/usr/bin/vncserver -depth 24 -geometry 1280x800 :%i
+ExecStop=/usr/bin/vncserver -kill :%i
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Save and close the file.
+
+### 3.2 Reload the new configuration
+
+Next, make the system aware of the new unit file.
+
+```
+sudo systemctl daemon-reload
+```
+
+Enable the unit file.
+
+```
+sudo systemctl enable vncserver@1.service
+```
+
+### 3.3 Restart the VNC Service
+
+Stop the current instance of the VNC server if it's still running.
+
+```
+vncserver -kill :1
+```
+
+Then start vncserver systemd service.
+
+```
+sudo systemctl start vncserver@1
+```
+
+You can verify that it started with this command
+```
+sudo systemctl status vncserver@1
+```
+
+If it started correctly, the output should look like this:
+
+```
+● vncserver@1.service - Start TightVNC server at startup
+   Loaded: loaded (/etc/systemd/system/vncserver@.service; indirect; vendor preset: enabled)
+   Active: active (running) since Mon 2019-07-08 04:25:31 UTC; 1 day 14h ago
+ Main PID: 18817 (Xtightvnc)
+    Tasks: 82 (limit: 1152)
+   CGroup: /system.slice/system-vncserver.slice/vncserver@1.service
+           ├─18817 Xtightvnc :1 -desktop X -auth /root/.Xauthority -geometry 1280x800 -depth 24 -rfbwait 120000 -rfbauth /root/.vnc/passwd -rfbport 5901 -fp /usr/share/fonts/X11/misc/,/usr/
+           ├─18823 /bin/sh /etc/xdg/xfce4/xinitrc -- /etc/X11/xinit/xserverrc
+           ├─18833 xfce4-session
+           ├─18836 /usr/bin/dbus-launch --sh-syntax --exit-with-session xfce4-session
+           ├─18837 /usr/bin/dbus-daemon --syslog --fork --print-pid 5 --print-address 7 --session
+           ├─18841 /usr/lib/x86_64-linux-gnu/xfce4/xfconf/xfconfd
+           ├─18845 /usr/bin/ssh-agent -s
+           ├─18849 xfwm4
+           ├─18853 xfce4-panel
+           ├─18855 Thunar --daemon
+           ├─18857 xfdesktop
+           ├─18861 xfsettingsd
+           ├─18874 xfce4-power-manager
+           ├─18878 /usr/lib/at-spi2-core/at-spi-bus-launcher
+           ├─18881 /usr/lib/gvfs/gvfsd
+           ├─18887 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 3
+           ├─18898 /usr/lib/at-spi2-core/at-spi2-registryd --use-gnome-session
+           ├─18901 /usr/lib/x86_64-linux-gnu/xfce4/notifyd/xfce4-notifyd
+           ├─18905 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-1.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libsystray.so 6 20971571 systray Notification Area Area where notification
+           ├─18906 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-1.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libactions.so 2 20971572 actions Action Buttons Log out, lock or other sys
+           ├─18913 /usr/lib/gvfs/gvfs-udisks2-volume-monitor
+           ├─18920 /usr/lib/gvfs/gvfsd-trash --spawner :1.13 /org/gtk/gvfs/exec_spaw/0
+           ├─18927 /usr/lib/gvfs/gvfsd-metadata
+           ├─18952 /usr/lib/gnome-terminal/gnome-terminal-server
+           ├─18958 /usr/lib/dconf/dconf-service
+           ├─18964 sh
+           ├─19134 ./zcoin-qt
+           ├─19179 sh
+           └─19182 xfce4-notes
+```
+
+Your VNC server will now be available when you reboot the machine.
+
+
+
+
+
+
+
