@@ -2,26 +2,26 @@
 
 For the zcoin wallet to be used on a Linux server we need a graphical user interface. A new Linux instance does not come up with GUI setup with default. Therefore, this guide will first help you download and setup the wallet, followed up by the setting up a GUI on Linux
 
-## 1. Setup a Swap File
+## Setup a Swap File
 
 The build process consumers a lot of RAM, as a safeguard we will extend the RAM to a swap file. Follow the steps from the following wiki: 
 
 ## Install Zcoin Wallet
 
-### 2. Install Dependencies
+### 1. Install Dependencies
 
-#### 2.1 Update packages
+#### 1.1 Update packages
 ```
 sudo apt-get update
 ```
 
-#### 2.2 Install required packages
+#### 1.2 Install required packages
 
 ```
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils libboost-all-dev
 ```
 
-#### 2.3 Install Berkeley DB 4.8
+#### 1.3 Install Berkeley DB 4.8
 
 ```
 sudo apt-get install software-properties-common
@@ -30,22 +30,22 @@ sudo apt-get update
 sudo apt-get install libdb4.8-dev libdb4.8++-dev
 ```
 
-#### 2.4 Install QT 5
+#### 1.4 Install QT 5
 
 ```
 sudo apt-get install libminiupnpc-dev libzmq3-dev
 sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler libqrencode-dev
 ```
 
-### 3. Build
+### 2. Build
 
-#### 3.1 Clone the source
+#### 2.1 Clone the source
 
 ```
 git clone https://github.com/zcoinofficial/zcoin
 ```
 
-#### 3.2 Build Zcoin-core
+#### 2.2 Build Zcoin-core
 
 Configure and build the headless Zcoin binaries as well as the GUI 
 
@@ -54,7 +54,7 @@ Configure and build the headless Zcoin binaries as well as the GUI
 ./configure
 make
 ```
-#### 3.3 Verify if the source has been built correctly. The below command will run unit tests
+#### 2.3 Verify if the source has been built correctly. The below command will run unit tests
 
 ```
 make check
