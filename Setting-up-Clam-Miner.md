@@ -161,7 +161,7 @@ rpcallowip=<connecting_ip>
 clamd
 ```
 
-5. Allow port 31174 and 30174 on the firewall by pasting the two commands
+5. Allow port 31174 and 30174 on the firewall by entering the below commands
 ```
 sudo ufw allow 30174/tcp
 sudo ufw allow 31174/tcp
