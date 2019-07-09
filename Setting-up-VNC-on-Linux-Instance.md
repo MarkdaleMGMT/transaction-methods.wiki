@@ -227,7 +227,7 @@ Your VNC server will now be available when you reboot the machine.
 
 
 
-### 4. Setting up VNC Remote Desktop Client
+## 4. Setting up VNC Remote Desktop Client
 
 This setup only needs to be done once.
 
