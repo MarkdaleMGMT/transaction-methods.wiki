@@ -227,6 +227,10 @@ Your VNC server will now be available when you reboot the machine.
 
 
 
+### 4. Connecting to a VNC Server Remotely on Windows 
+
+#### 4.1 Download and Install PuTTY
+
 
 
 
