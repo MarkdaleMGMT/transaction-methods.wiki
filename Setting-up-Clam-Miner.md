@@ -122,3 +122,35 @@ Run `clamd help` to see a list of command available for use.
 * `clamd getaddressesbyaccount ''` - list all your receiving accounts
 
 Comments, criticism, feedback? Please let me know
+
+
+## Configuring RPC Connection
+
+1. Stop the clam daemon by typing the below command
+`clamd stop`
+
+2. Edit the configuration file 
+`nano ~/.clam/clam.conf`
+
+3. Paste the following configuration into the clam.conf and replace the <clam_rpc_user>, <clam_rpc_password>, <server_ip> in the below configuration. Replace <connecting_ip> with IP of server instance where the RPC client is running.
+
+```
+rpcuser=<clam_rpc_user>
+rpcpassword=<clam_rpc_password>
+alertnotify=echo %s | mail -s "Clam Alert" <alert email>
+
+port=31174
+rpcport=30174
+daemon=1
+
+rpcbind=127.0.0.1
+rpcbind=<server_ip>
+
+rpcallowip=127.0.0.1
+rpcallowip=<connecting_ip>
+
+
+```
+
+4. Start the clam daemon
+`clamd`
