@@ -68,4 +68,18 @@ To setup a GUI on a linux instance follow the steps 1-4 in the following guide: 
 
 To access the Linux GUI through a VNC Viewer follow step 5 in the following guide: [Access Linux Desktop](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setting-up-VNC-on-Linux-Instance#5-connecting-to-a-remote-desktop)
 
-## 
+## Run Zcoin Wallet 
+
+Through VNC Viewer, from **Applications** open **Terminal Emulator**
+
+![image](https://user-images.githubusercontent.com/8964380/60921735-3bcbf980-a269-11e9-81cd-e089ae42cf5a.png)
+
+Enter the following commands
+
+```
+cd zcoin/src/qt
+./zcoin-qt
+```
+
+This will open up the zcoin wallet on your Desktop, as show in the screenshot below 
+![image](https://user-images.githubusercontent.com/8964380/60921932-a2e9ae00-a269-11e9-9e15-6116cde603c8.png)
