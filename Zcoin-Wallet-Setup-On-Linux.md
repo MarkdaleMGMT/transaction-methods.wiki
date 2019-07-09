@@ -35,4 +35,27 @@ sudo apt-get install libminiupnpc-dev libzmq3-dev
 sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler libqrencode-dev
 ```
 
+### 2. Build
+
+#### 2.1 Clone the source
+
+```
+git clone https://github.com/zcoinofficial/zcoin
+```
+
+#### 2.2 Build Zcoin-core
+
+Configure and build the headless Zcoin binaries as well as the GUI 
+
+```
+./autogen.sh
+./configure
+make
+```
+#### 2.3 Verify if the source has been built correctly through unit tests
+
+```
+make check
+
+```
 
