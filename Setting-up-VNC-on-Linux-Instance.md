@@ -239,7 +239,12 @@ Download and install PuTTY from the following link https://www.putty.org/
 
 Download and install VNC Viewer from the following link https://www.realvnc.com/en/connect/download/viewer/
 
-### 4.3 Configure Tunnel on PuTTY
+
+## 5. Connecting to a Remote Desktop 
+
+Steps 5.1 and 5.2 only need to be done once
+
+### 5.1 Configure Tunnel on PuTTY
 
 Enter the IP address under **Host Name** field and name of the server **Saved Sessions** field. Click on the **Save** button
 ![image](https://user-images.githubusercontent.com/8964380/60919890-de35ae00-a264-11e9-901b-d4fbb8a9d1d0.png)
@@ -255,13 +260,8 @@ In the **Source port** field enter 5901, and 127.0.0.1:5901 in the **Destination
 
 Navigate back to **Session** option from the side menu and click Save
 
-## 5. Connecting to a Remote Desktop 
 
-### 5.1 Open an SSH connection to the server
-
-Open PuTTY and load the session created in Step 4. This will also create a tunnel through port 5901 of your desktop to 5901 of server (port which VNC server is listening for connections on), and therefore allow a remote desktop connection.
-
-### 5.2 Open a VNC Viewer Session 
+### 5.2 Setup a  VNC Viewer Session 
 
 Open VNC Viewer. From the **File** Menu, click on **New Connection**
 
@@ -274,7 +274,12 @@ Click OK. Your connection is now setup.
 
 ![image](https://user-images.githubusercontent.com/8964380/60921151-d4617a00-a267-11e9-81ed-00211bf75635.png)
 
-Double click on the newly created connection. You will have to enter the VNC password setup in Step 2.1.
+### 5.3 Open an SSH connection to the server
+
+Open PuTTY and load the session created in Step 5.1. This will also create a tunnel through port 5901 of your desktop to 5901 of server (port which VNC server is listening for connections on), and therefore allow a remote desktop connection.
+
+### 5.4 Open an Remote Desktop session to the server via VNC Viewer
+Double click on the newly created connection on VNC Viewer. You will have to enter the VNC password setup in Step 2.1.
 If logged in successfully, you should see a desktop environment similar to the one below.
 
 ![image](https://user-images.githubusercontent.com/8964380/60921285-20142380-a268-11e9-802a-cc9653871303.png)
