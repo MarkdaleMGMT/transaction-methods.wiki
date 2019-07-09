@@ -160,3 +160,10 @@ rpcallowip=<connecting_ip>
 ```
 clamd
 ```
+
+5. Allow port 31174 and 30174 on the firewall by pasting the two commands
+```
+sudo ufw allow 30174/tcp
+sudo ufw allow 31174/tcp
+```
+You can now connect to the clam miner via RPC
