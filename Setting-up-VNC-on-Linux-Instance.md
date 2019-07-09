@@ -22,7 +22,7 @@ sudo apt install tightvncserver
 
 This will enable you to interact with the desktop environment remotely. The linux server will run the VNC server, while your own personal desktop will run a VNC client to connect remotely.
 
-## 2
+## 2. Setup VNC Server
 ### 2.1 Start VNC Server
 
 Use the `vncserver` command to set up a secure password and create the initial configuration files:
