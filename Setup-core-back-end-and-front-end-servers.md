@@ -137,10 +137,10 @@ cd ~
 mkdir frontend-server
 ```
 
-2. Navigate to the **core-server** directory and download the source code. 
+2. Navigate to the **frontend-server** directory and download the source code. 
 
 ```
-cd core-server
+cd frontend-server
 git clone https://github.com/MarkdaleMGMT/frontend-server.git .
 git checkout develop
 ```
