@@ -14,4 +14,4 @@ Before you dive in to the coding challenge, review our Project Overview and Orie
 
 7. Document the functionality of the features you've developed  in the README file of the repo you’ve created. Make sure to comment your code as well.
 
-To complete this coding challenge successfully, we must be able to test out the features you’ve created with a web browser.
+Once we receive your submission, we will deploy it and run on our own servers. To complete this coding challenge successfully, we must be able to test out the features you’ve created with a web browser.
