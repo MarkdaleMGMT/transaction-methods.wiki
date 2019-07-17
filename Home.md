@@ -28,7 +28,8 @@ This section contains the step-by-step guide to bring a freshly installed Linux 
 5. [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
 6. [Running Startup Script](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Run-Startup-Script)
 7. [Set Up a Mail Server](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Setting-up-a-Mail-Server)
-8. [Set Up Dashboard](https://github.com/MarkdaleMGMT/frontend-integration/wiki/Set-Up-Dashboard)
+8. [Set Up Frontend Server](https://github.com/MarkdaleMGMT/frontend-integration/wiki/Set-Up-Frontend-Server)
+9. [Set Up Dashboard](https://github.com/MarkdaleMGMT/frontend-integration/wiki/Set-Up-Dashboard)
 
 
 
