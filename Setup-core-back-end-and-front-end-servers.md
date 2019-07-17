@@ -128,4 +128,61 @@ Sample output. The server is running on port 3000
 
 Press ctrl + c to exit.
 
+## Setup Frontend Server
+
+1. Create a directory for your core back-end server.
+
+```
+cd ~
+mkdir frontend-server
+```
+
+2. Navigate to the **core-server** directory and download the source code. 
+
+```
+cd core-server
+git clone https://github.com/MarkdaleMGMT/frontend-server.git .
+git checkout develop
+```
+>Note: Replace **develop** with the branch your deploying.
+
+3. Configure the database connection with your own server credentials. Change **<db_host_ip>**, **<db_user>** and **<db_password>**
+```
+nano config/components/mysql.js
+```
+
+Sample mysql.js:
+```
+module.exports = mysql_config = {
+    host: <db_host_ip>,
+    user: <db_user>,
+    password: <db_password>,
+    database: live,
+    multipleStatements: true,
+    connectionLimit : 10
+}
+
+```
+Save and close the file.
+
+4. Start the frontend server
+```
+pm2 start frontend-server.js
+```
+5. Verify the status of the frontend server
+
+```text
+pm2 log frontend-server
+```
+
+Sample output. The server is running on port 3001
+
+![image](https://user-images.githubusercontent.com/8964380/61338795-2591e080-a809-11e9-8013-545e0d6f6a07.png)
+
+
+Press ctrl + c to exit.
+
+
+
+
 Step 5: [NGINX Setup](https://github.com/MarkdaleMGMT/transaction-methods/wiki/NGINX-Setup)
