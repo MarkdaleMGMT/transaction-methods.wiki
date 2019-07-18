@@ -2,7 +2,7 @@ This coding challenge will test your ability to create web pages using [React](h
 
 Before you dive in to the coding challenge, review our [Project Overview](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Overview) and [Orientation Guide](https://github.com/MarkdaleMGMT/frontend-app/wiki/Orientation).
 
-1. Fork the frontend-app repo to your own personal Github
+1. Fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app) repo to as public repo on your own personal Github
 
 2. Clone the repository to local development machine and checkout the **develop** branch. You will build features on top of the current develop branch.
 
