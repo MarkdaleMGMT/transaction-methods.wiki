@@ -4,4 +4,6 @@ Over the past 20 years, we have developed a number of systems to provide our cli
 
 The system we’ve created can be used to store data on traditional investments such as stocks, bonds, and real estate. It can also be used for any type of financial data including blockchain investments such as crypto currencies.
 
-To familiarize yourself with our project, please start with reading our [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki)documentation. If you're interested in developing our front end, please read our [Orientation Guide](https://github.com/MarkdaleMGMT/frontend-app/wiki/Orientation).
+Our system uses a MySQL database, Node.js middleware, Nginx web server, and React.js front end. We use Github for our code repos and project management.
+
+To familiarize yourself with our project, please start with reading our [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki) documentation. If you're interested in developing our front end, please read our [Orientation Guide](https://github.com/MarkdaleMGMT/frontend-app/wiki/Orientation).
