@@ -1,6 +1,6 @@
 This coding challenge will test your ability to create web pages using [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) + [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)).
 
-Before you dive in to the coding challenge, review our Project Overview and Orientation Guide.
+Before you dive in to the coding challenge, review our [Project Overview](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Overview) and [Orientation Guide](https://github.com/MarkdaleMGMT/frontend-app/wiki/Orientation).
 
 1. Fork the frontend-app repo to your own personal Github
 
