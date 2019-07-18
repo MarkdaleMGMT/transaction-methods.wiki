@@ -6,7 +6,7 @@ Before you dive in to the coding challenge, review our [Project Overview](https:
 
 2. Clone the repo to your local development machine and checkout the **develop** branch. You will build features on top of the current develop branch
 
-3. Go to the [Projects Tab](https://github.com/MarkdaleMGMT/frontend-app/projects) of your assigned coding challenge and complete the tasks in the to-do list
+3. Go to the [Projects Tab](https://github.com/MarkdaleMGMT/frontend-app/projects), find your assigned coding challenge and complete the tasks in the to-do list
 
 4. As you go through the coding challenge, log how much time it takes you to complete each task on the projects tab and report this to us along with your submission
 
