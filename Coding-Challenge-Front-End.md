@@ -4,7 +4,7 @@ Before you dive in to the coding challenge, review our [Project Overview](https:
 
 1. Fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app) repo to as public repo on your own personal Github profile
 
-2. Clone the repo to local development machine and checkout the **develop** branch. You will build features on top of the current develop branch
+2. Clone the repo to your local development machine and checkout the **develop** branch. You will build features on top of the current develop branch
 
 3. Go to the [Projects Tab](https://github.com/MarkdaleMGMT/frontend-app/projects) of your assigned coding challenge and complete the tasks in the to-do list
 
