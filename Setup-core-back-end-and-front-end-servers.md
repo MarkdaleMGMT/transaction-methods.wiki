@@ -167,6 +167,7 @@ Save and close the file.
 
 4. Start the frontend server
 ```
+npm install
 pm2 start frontend-server.js
 ```
 5. Verify the status of the frontend server
