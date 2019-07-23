@@ -62,8 +62,6 @@ sh nginxConfig.sh frontend-app
 Sample output:
 ```
 /etc/nginx/sites-available/main
-ln: failed to create symbolic link '/etc/nginx/sites-enabled/main': File exists
-unlink: cannot unlink '/etc/nginx/sites-enabled/default': No such file or directory
 nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
 nginx: configuration file /etc/nginx/nginx.conf test is successful
 Dashboard available in 
