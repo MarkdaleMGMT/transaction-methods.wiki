@@ -1,7 +1,7 @@
 This post assumes that the frontend server, backend server and database have already been setup
 
 ## Initial Setup of Dashboard
-The steps in this section needs to be executed only once.
+The steps in this section need to be executed only once.
 
 1. Clone the repositories with deployment scripts
 ```
