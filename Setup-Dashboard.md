@@ -31,7 +31,7 @@ git clone <git_repo_link> .
 git checkout <branch_name>
 ```
 
-6. Deploy the frontend code. The below commands will build the React App and also configure NGINX.
+6. Deploy the frontend code. The below commands will build the React App and configure NGINX.
 ```
 cd ~/FullDeployment
 sh dashboardBuild.sh frontend-app
@@ -52,7 +52,7 @@ git checkout <branch_name>
 git pull origin <branch_name>
 ```
 
-3. Deploy the frontend code. The below commands will build the React App and also configure NGINX.
+3. Deploy the frontend code. The below commands will build the React App and configure NGINX.
 ```
 cd ~/FullDeployment
 sh dashboardBuild.sh frontend-app
