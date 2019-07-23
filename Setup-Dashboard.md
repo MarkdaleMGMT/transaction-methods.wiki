@@ -23,7 +23,7 @@ mkdir frontend-app
 4. Clone the frontend code into the frontend-app folder. Replace **<git_repo_link>** with the link to your frontend repo.
 ```
 cd frontend-app
-git clone <git_repo_link> .
+git clone https://github.com/MarkdaleMGMT/frontend-app.git .
 ```
 
 5. Ensure that you are on the correct branch. Replace **<branch_name>** with the correct branch name.
@@ -59,7 +59,7 @@ sh dashboardBuild.sh frontend-app
 sh nginxConfig.sh frontend-app
 ```
 
-## Running code from a new frontend repo
+## Running code from a new frontend repo (testing out new repos)
 
 Delete the folder containing older repo code 
 1. Empty the frontend-app directory
