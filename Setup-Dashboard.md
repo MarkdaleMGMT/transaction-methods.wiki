@@ -3,7 +3,7 @@ This post assumes that the frontend server, backend server and database have alr
 ## Initial Setup of Dashboard
 The steps in this section need to be executed only once.
 
-1. Clone the repositories with deployment scripts
+#### 1. Clone the repositories with deployment scripts
 ```
 cd ~
 git clone https://github.com/Zartinad/FullDeployment.git
