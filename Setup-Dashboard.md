@@ -15,6 +15,27 @@ cd FullDeployment
 sh installDependancies.sh
 ```
 
+You should see an output similiar to the one below:
+```
+ ======PACKAGE VERSIONS====== 
+
+Node Version:
+v10.16.0
+NPM Version:
+6.9.0
+Git Version:
+git version 2.20.1
+PM2 Version:
+3.5.1
+
+ 
+
+You can now access your default nginx website here
+<ip_address>
+```
+
+Paste the <ip_address> into the browser to ensure nginx has been setup correctly
+
 3. Create a directory for frontend application code
 ```
 mkdir frontend-app
@@ -38,6 +59,19 @@ sh dashboardBuild.sh frontend-app
 sh nginxConfig.sh frontend-app
 ```
 
+Sample output:
+```
+/etc/nginx/sites-available/main
+ln: failed to create symbolic link '/etc/nginx/sites-enabled/main': File exists
+unlink: cannot unlink '/etc/nginx/sites-enabled/default': No such file or directory
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+Dashboard available in 
+<ip_address>/dashboard
+
+```
+Pate the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
+
 ## Running updated code from same repo
 
 1. Navigate to frontend-app directory
@@ -58,6 +92,19 @@ cd ~/FullDeployment
 sh dashboardBuild.sh frontend-app
 sh nginxConfig.sh frontend-app
 ```
+
+Sample output:
+```
+/etc/nginx/sites-available/main
+ln: failed to create symbolic link '/etc/nginx/sites-enabled/main': File exists
+unlink: cannot unlink '/etc/nginx/sites-enabled/default': No such file or directory
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+Dashboard available in 
+<ip_address>/dashboard
+
+```
+Pate the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
 
 ## Running code from a new frontend repo (testing out new repos)
 
@@ -85,4 +132,17 @@ cd ~/FullDeployment
 sh dashboardBuild.sh frontend-app
 sh nginxConfig.sh frontend-app
 ```
+
+Sample output:
+```
+/etc/nginx/sites-available/main
+ln: failed to create symbolic link '/etc/nginx/sites-enabled/main': File exists
+unlink: cannot unlink '/etc/nginx/sites-enabled/default': No such file or directory
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+Dashboard available in 
+<ip_address>/dashboard
+
+```
+Pate the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
 
