@@ -34,7 +34,7 @@ You can now access your default nginx website here
 <ip_address>
 ```
 
-Paste the <ip_address> into the browser to ensure nginx has been setup correctly
+Paste the <ip_address> into the browser to ensure NGINX has been setup correctly
 
 3. Create a directory for frontend application code
 ```
