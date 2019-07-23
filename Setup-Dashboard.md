@@ -70,7 +70,7 @@ Dashboard available in
 <ip_address>/dashboard
 
 ```
-Pate the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
+Paste the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
 
 ## Running updated code from same repo
 
@@ -104,7 +104,7 @@ Dashboard available in
 <ip_address>/dashboard
 
 ```
-Pate the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
+Paste the URL at the end of the output: <ip_address>/dashboard into the browser to access the React App
 
 ## Running code from a new frontend repo (testing out new repos)
 
