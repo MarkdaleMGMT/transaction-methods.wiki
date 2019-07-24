@@ -110,7 +110,9 @@ Delete the folder containing older repo code
 #### 1. Empty the frontend-app directory
  ```
 cd ~/FullDeployment
-rm -r frontend-app/*
+rm -r frontend-app
+mkdir ~/FullDeployment/frontend-app
+cd ~/FullDeployment/frontend-app
 ```
 
 #### 2. Clone the frontend code into the frontend-app folder. Replace **<git_repo_link>** with the link to your frontend repo.
