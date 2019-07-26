@@ -15,7 +15,7 @@ The backend servers are deployed to 178.128.233.31. When integrating with APIs, 
 
 5. As you work through the coding challenge, log how much time it takes you to complete each task on the projects tab and report this to us along with your submission.
 
-6. Commit your work and push your code to your public repo on your own [Github](https://github.com/) profile.
+6. Commit your work and push your code to your public repo on your own [Github](https://github.com/) profile. Use a branch called "develop" as the branch we should review.
 
 7. Document the functionality of the features you've developed in the README file of your repo. Make sure to comment your code as well.
 
