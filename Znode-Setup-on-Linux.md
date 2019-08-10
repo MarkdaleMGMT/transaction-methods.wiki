@@ -1,5 +1,3 @@
-
-***
 This post will walk you through the steps to get a znode up and running on a clean Linux instance. 
 
 ## 1. Secure Your Zcoin Wallet
@@ -95,8 +93,33 @@ Save and close the config file.
 
 #### 3.4 Restart the wallet
 
+## 4. Setup Znode On Linux 
+
+### 4.1 Update the package repository
+
+Enter the following commands. When asked to remove the installed libraries, select _**Keep the local version currently installed**_
+```
+sudo apt update
+sudo apt upgrade
+```
+
+### 4.2 Setup Firewall
+
+Enable the firewall. Enter **Y** to confirm when prompted
+```
+ufw enable
+```
+
+Allow firewall for certain ports by entering the commands below
+```
+ufw allow ssh/tcp
+ufw limit ssh/tcp
+ufw allow 8168/tcp
+ufw logging on
+```
+
+### 4.3 Allocate a Swap File (Optional)
+
+Only allocate a swap file if the server has less than 2GB of RAM, Follow the instructions from the following wiki: 
 
 
-
-
-***
