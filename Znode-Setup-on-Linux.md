@@ -2,15 +2,15 @@ This post will walk you through the steps to get a znode up and running on a cle
 
 ## 1. Secure Your Zcoin Wallet
 
-#### 1.1 Download and install the latest zcoin wallet from the following [Zcoin's Official Download Link](https://zcoin.io/get-zcoin/)
+### 1.1 Download and install the latest zcoin wallet from the following [Zcoin's Official Download Link](https://zcoin.io/get-zcoin/)
 
-#### 1.2 Encrypt your wallet if you have not already done so. 
+### 1.2 Encrypt your wallet if you have not already done so. 
 Go to Settings > Encrypt Wallet. 
 Keep your passphrase secure, you will need to for all future interactions with your Znode.
 
 ![image](https://user-images.githubusercontent.com/8964380/62817073-98d3fd00-bafe-11e9-887e-2e1f018df088.png)
 
-#### 1.3 Backup your wallet. 
+### 1.3 Backup your wallet. 
 Go to File > Backup Wallet. It is recommended to store this wallet on a separate physical drive or pen drive. 
 The wallet.dat is encrypted so even if the wallet.dat is exposed, if your password is long enough, it will be secure.
 
@@ -18,18 +18,18 @@ The wallet.dat is encrypted so even if the wallet.dat is exposed, if your passwo
 
 On your local desktop wallet, click on Help > Debug Window and enter in the following commands.
 
-#### 2.1 Generate the Znode key. Copy the key to a separate notepad file.
+### 2.1 Generate the Znode key. Copy the key to a separate notepad file.
 ```
 znode genkey
 ```
-#### 2.2 Generate the znode deposit address. This generates the Znode Deposit Address for your 1000 XZC. Copy the address into a notepad file.
+### 2.2 Generate the znode deposit address. This generates the Znode Deposit Address for your 1000 XZC. Copy the address into a notepad file.
 ```
 getaccountaddress ZN1
 ```
 
 > If you have multiple znodes you can repeat steps 1 & 2, keeping in mind to increment the Znode Instance number _**ZN<Znode_Instance_No>**_
 
-#### 2.3 Send 1000 XZC in a single transaction to the deposit address noted in Step 2.2
+### 2.3 Send 1000 XZC in a single transaction to the deposit address noted in Step 2.2
 
 Send EXACTLY 1000 XZC into the Znode Deposit Address that you just created in one single transaction. That means, don’t send 500 and then another 500! It has to be in one single transaction! Do not tick subtract fee from amount. 
 
@@ -37,7 +37,7 @@ It is not recommended to send it direct from an exchange as they might deduct ce
 
 You will now need to wait for** 6 confirmations** for this transaction to be valid as your Znode deposit. We can proceed with the other steps in the meantime.
 
-#### 2.4 Lock the Zcoins allocated to the Znode
+### 2.4 Lock the Zcoins allocated to the Znode
 
 To do this, on your local desktop wallet turn on coin control by going to **Settings > Options > Wallet** and click on **Enable coin control features**. This will enable fine grained control of which funds you are using when making your next 1000 XZC deposit.
 
@@ -52,7 +52,7 @@ Once you have done this, you can make the next 1000 XZC deposit for your next Zn
 
 ## 3. Configure your Znode on your desktop wallet
 
-#### 3.1 Get the transaction id and index of your Znode deposit
+### 3.1 Get the transaction id and index of your Znode deposit
 
 From your desktop wallet, go to Help > Debug Window and type:
 ```
@@ -64,13 +64,13 @@ You will receive an output similar to:
 ```
 The key is your transaction id and the value is the index for your Znode deposit.  Note down these two values.
 
-#### 3.2 Create a configuration file in your zcoin wallet's data directory
+### 3.2 Create a configuration file in your zcoin wallet's data directory
 
 Navigate to your wallet's data directory and create a **zcoin.conf** file
 
 > On Windows this is located at %appdata%/zcoin (type this in Windows Explorer) unless you have changed the install directory.. In Mac, this is in your $HOME/Library/Application Support/zcoin/ and in Linux it’s typically in your $HOME/.zcoin folder.
 
-#### 3.3 Edit configuration to include Znode
+### 3.3 Edit configuration to include Znode
 Open **zcoin.conf** file to edit it and enter in the following format:
 ```
 LABEL IP:8168 ZNODEPRIVKEY TXID INDEX​
@@ -91,7 +91,7 @@ ZN2 45.32.123.9:8168 7ER1fSLSDkmQmXX5i2rG7BUQFt8YeEfsNE6CDyjefFX2ZjgLEcJ ce41340
 
 Save and close the config file.
 
-#### 3.4 Restart the wallet
+### 3.4 Restart the wallet
 
 ## 4. Setup Znode On Linux 
 
