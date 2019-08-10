@@ -77,6 +77,7 @@ LABEL IP:8168 ZNODEPRIVKEY TXID INDEX​
 ```
 
 **LABEL**: Any name that you want to call your Znode in one word. For e.g. ZN1
+
 **IP**: Your Znode VPS IP and port (8168 for mainnet and 18168 for testnet)
 **ZNODEPRIVKEY**: This is the znode key that you obtained in **Step 2.1**
 **TXID**: This is the Transaction ID for the transaction in which you got your 1000 XZC deposited which you obtained in 
