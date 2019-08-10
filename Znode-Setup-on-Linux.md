@@ -1,6 +1,6 @@
 This post will walk you through the steps to get a znode up and running on a clean Linux instance. 
 
-## 1 Secure Your Zcoin Wallet
+## 1. Secure Your Zcoin Wallet
 
 #### 1.1 Download and install the latest zcoin wallet from the following [Zcoin's Official Download Link](https://zcoin.io/get-zcoin/)
 
@@ -50,7 +50,7 @@ Then go to your Send tab, and you will see Coin Control Features. Click on Input
 
 Once you have done this, you can make the next 1000 XZC deposit for your next Znode. Repeat this everytime you have made a new Znode.
 
-### 3. Configure your Znode on your desktop wallet
+## 3. Configure your Znode on your desktop wallet
 
 #### 3.1 Get the transaction id and index of your Znode deposit
 
