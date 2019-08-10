@@ -115,11 +115,95 @@ Allow firewall for certain ports by entering the commands below
 ufw allow ssh/tcp
 ufw limit ssh/tcp
 ufw allow 8168/tcp
+ufw allow 8888/tcp
 ufw logging on
 ```
+Port 8168 is required for your znode to communicate, whereas port 8888 is required to allow incoming RPC connections for znode running on mainnet.
 
 ### 4.3 Allocate a Swap File (Optional)
 
 Only allocate a swap file if the server has less than 2GB of RAM, Follow the instructions from the following wiki: 
+
+## 5. Installing ZNode
+
+### 5.1 Download the latest zcoin linux package.
+
+At the time of writing this wiki 0.13.8.3 was the most recent distribution. You will need to check and download the latest distribution 
+
+```
+cd ~
+wget https://bitbucket.org/zcoinofficial/zcoin/downloads/zcoin-v0.13.8.3-linux64.tar.gz
+tar xzvf zcoin-v0.13.8.3-linux64.tar.gz
+```
+
+### 5.2 Configuring ZNode
+
+Create a config file, zcoin.conf:
+```
+mkdir ~/.zcoin
+nano ~/.zcoin/zcoin.conf
+```
+
+Paste the following into the config file and replace the capitalized parameters. 
+```
+#----
+rpcuser=ANYUSERNAME
+rpcpassword=ANYPASSWORD
+rpcallowip=127.0.0.1
+rpcallowip=CONNECTINGIP
+rpcbind=127.0.0.1
+rpcbind=YOURZNODEIP
+#----
+listen=1
+server=1
+daemon=1
+logtimestamps=1
+txindex=1
+#----
+znode=1
+externalip=YOURZNODEIP:8168
+znodeprivkey=ZNODEPRIVKEY
+```
+* **CONNECTINGUP** : IP of the server connecting to Znode via RPC
+* **ZNODEPRIVKEY** : ZNode's private key generated in **Step 2.1**
+* **YOURZNODEIP** : IP of the server where the znode is installed
+
+Save and close the file (Ctrl-X and Y).
+
+### 5.3 Add zcoin-cli and zcoind to the PATH variable
+
+Edit .bash_profile to update the PATH variable with zcoins binary files
+```
+nano ~/.bash_profile
+```
+
+Go to the end of the file (by pressing the down arrow) and paste the following line. Save and close file once done.
+```
+export PATH="$PATH:$HOME/zcoin-0.13.8/bin"
+```
+
+Load changes into the current session
+
+```
+source ~/.bash_profile
+```
+
+### 5.4 Start Zcoin Daemon
+
+```
+zcoind -daemon
+```
+
+The node will start syncing with the blockchain. This will take a while.
+
+You can always check the status of syncing by typing and check how far the block number has gone in relation to our Block Explorer. 
+```
+zcoin-cli getinfo
+```
+
+## 6. Start your ZNode
+
+
+
 
 
