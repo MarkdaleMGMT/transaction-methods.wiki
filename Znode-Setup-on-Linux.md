@@ -1,6 +1,6 @@
 This post will walk you through the steps to get a znode up and running on a clean Linux instance. 
 
-### 1 Secure Your Zcoin Wallet
+## 1 Secure Your Zcoin Wallet
 
 #### 1.1 Download and install the latest zcoin wallet from the following [Zcoin's Official Download Link](https://zcoin.io/get-zcoin/)
 
@@ -14,7 +14,7 @@ Keep your passphrase secure, you will need to for all future interactions with y
 Go to File > Backup Wallet. It is recommended to store this wallet on a separate physical drive or pen drive. 
 The wallet.dat is encrypted so even if the wallet.dat is exposed, if your password is long enough, it will be secure.
 
-### 2. Setup Funds for a Znode
+## 2. Setup Funds for a Znode
 
 On your local desktop wallet, click on Help > Debug Window and enter in the following commands.
 
