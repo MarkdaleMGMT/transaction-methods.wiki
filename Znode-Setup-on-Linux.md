@@ -201,7 +201,7 @@ You can always check the status of syncing by typing and check how far the block
 zcoin-cli getinfo
 ```
 
-## 6. Start your ZNode
+## 6. Start your Znode
 
 From your wallet, go to your **Znodes** tab. If you have done it correctly, it should show your Znodes on the **My Znodes** tab. Click **Start-Missing** which starts all your Znodes that were listed in your _znode.conf_.
 
