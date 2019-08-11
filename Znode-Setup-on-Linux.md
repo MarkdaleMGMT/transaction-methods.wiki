@@ -203,7 +203,13 @@ zcoin-cli getinfo
 
 ## 6. Start your ZNode
 
+From your wallet, go to your **Znodes** tab. If you have done it correctly, it should show your Znodes on the **My Znodes** tab. Click **Start-Missing** which starts all your Znodes that were listed in your _znode.conf_.
+
+Your Znode should show **PRE_ENABLED** status now and after about 15 minutes or so, should transition to **ENABLED**. If it transitions to **EXPIRED**, there might be something wrong with your setup, double check again.
+
+![image](https://user-images.githubusercontent.com/8964380/62840217-cb980580-bc64-11e9-859d-0e2c673a154f.png)
 
 
+## 7. Getting your Znode Payments
 
-
+Your first payment may take a week or more to show but afterwards should take place once every few days. As an estimate, _divide the total number of Znodes by 288_ and that will get you roughly the interval of your payouts in days. For example, there are 4,000 Znodes, the payout would be 4000/288 ≈ 14 days. The more Znodes there are, the longer the queue and wait between payouts.
