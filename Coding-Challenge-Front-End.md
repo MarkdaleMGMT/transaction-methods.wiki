@@ -13,6 +13,6 @@ Before you dive in to the coding challenge, review our [Project Overview](https:
 
 5. Commit your work and push your code to your public repo on your own [Github](https://github.com/) profile. Use a branch called "develop" as the branch we should review.
 
-6. Document the functionality of the features you've developed in the README file of your repo. Make sure to comment your code as well.
+6. Document the functionality of the features you've developed in the README file of your repo, comment your commits, and make sure to comment your code as well.
 
-Submit your results to us by e-mail notification. Once we receive your submission, we will deploy your code and run it on our own servers. To complete this coding challenge successfully, we must be able to test the features you’ve created with a web browser.
+7. Submit your results to us by e-mail notification but providing us with a link to your repo. Once we receive your submission, we will deploy your code and run it on our own servers. To complete this coding challenge successfully, we must be able to test the features you’ve created with a web browser.
