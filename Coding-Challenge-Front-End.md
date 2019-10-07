@@ -5,7 +5,7 @@ Before you dive in to the coding challenge, review our [Project Overview](https:
 
 1. Fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app) repo to as public repo on your own personal Github profile.
 
-2. Clone the repo to your local development machine and checkout the **develop** branch. You will build features on top of the current develop branch.
+2. Clone this repo to your local development machine and checkout the **develop** branch. You will build features on top of the current develop branch.
 
 3. [Follow this link to review our design](https://xd.adobe.com/spec/ed01eb41-1d41-4fb1-7df9-28244e83c8a4-9b30/grid). Rely on this design as you work. What you create must match this design exactly.
 
