@@ -7,7 +7,7 @@ Before you dive in to the coding challenge, review our [Project Overview](https:
 
 2. Clone this repo to your local development machine and checkout the **develop** branch. You will build features on top of the current develop branch. Use whatever [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) you feel comfortable with, some suggestions are [Visual Studio](https://visualstudio.microsoft.com/) and [ATOM](https://atom.io/).
 
-3. Go to the [Projects Tab](https://github.com/MarkdaleMGMT/frontend-app/projects), find your assigned coding challenge and complete the tasks in the to-do list.
+3. Go to the [Projects Tab](https://github.com/MarkdaleMGMT/frontend-app/projects), find your assigned coding challenge and complete the tasks in the to-do list. If you have questions, please comment the issues directly on GitHub.
 
 4. As you work through the coding challenge, log how much time it takes you to complete each task on the projects tab and report this to us along with your submission.
 
