@@ -2,8 +2,6 @@ This coding challenge will test your ability to create web pages using [React](h
 
 Before you dive in to the coding challenge, review our [Project Overview](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Overview) and [Orientation Guide](https://github.com/MarkdaleMGMT/frontend-app/wiki/Orientation).
 
-The backend servers are deployed to 178.128.233.31. When integrating with APIs, make sure to use this IP address.
-
 
 1. Fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app) repo to as public repo on your own personal Github profile.
 
