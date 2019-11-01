@@ -15,4 +15,12 @@ Before you dive in to the coding challenge, review our [Project Overview](https:
 
 6. Document the functionality of the features you've developed in the README file of your repo, comment your commits, and make sure to comment your code as well.
 
-7. Submit your results to us by e-mail notification but providing us with a link to your repo. Once we receive your submission, we will deploy your code and run it on our own servers. To complete this coding challenge successfully, we must be able to test the features you’ve created with a web browser. We will test your on http://165.227.35.11 by running your branch on this server.
+7. Submit your results to us by e-mail notification but providing us with a link to your repo. 
+
+Once we receive your submission, we will deploy your code and run it on our own servers. To complete this coding challenge successfully, we must be able to test the features you’ve created with a web browser. 
+
+FAQs
+
+Applicants can deploy a full version of our software by following our [Deployment Guide](https://github.com/MarkdaleMGMT/FullDeployment/wiki). This coding challenge can be done without running a full version of our program on localhost, but many applicants choose to full a full version locally anyway (easier to test their code).
+
+If you're looking for a signup code to test new users, try 21232 (which is the signup code for "admin" user)
