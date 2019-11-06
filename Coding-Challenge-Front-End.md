@@ -21,7 +21,7 @@ Once we receive your submission, we will deploy your code and run it on our own 
 
 ## FAQs
 
-Applicants can deploy a full version of our software by following our [Deployment Guide](https://github.com/MarkdaleMGMT/FullDeployment/wiki). This coding challenge can be done without running a full version of our program on localhost, but many applicants choose to run a full version locally anyway (easier to test their code).
+Applicants can deploy a full version of our software by following our [Deployment Guide](https://github.com/MarkdaleMGMT/FullDeployment/wiki). This coding challenge can be done without running a full version of our program on localhost, but many applicants choose to run a full version locally anyway (easier to test their code). If you want data, feel free to use our [APIs](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#d6326c1f-f061-4f1f-9930-e48228b26dba) or ask for a SQL file with data.
 
 If you're looking for a signup code to test new users, try 21232 (which is the signup code for "admin" user). Each user account has their own referral code (which is a hash of each username)
 
