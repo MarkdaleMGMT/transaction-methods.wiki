@@ -59,7 +59,7 @@ The output should look similar to this:
 Extract the **blocks** attribute and find the associated hash using any zcoin [block explorer](https://explorer.zcoin.io/).
 For example in this case the **hash** for **block 235203** is `11287adf0f7c2b8e954821dd3644d81126597d4842ff5d57fa13e74aa46b70f6 `. We will need this later.
 
-## 2. Mark the block invalid
+## 3. Mark the block invalid
 
 With the block hash above, the reconsiderblock command is used as shown:
 
@@ -68,13 +68,13 @@ zcoin-cli reconsiderblock 11287adf0f7c2b8e954821dd3644d81126597d4842ff5d57fa13e7
 ```
 
 
-## 3. Stop the znode daemon
+## 4. Stop the znode daemon
 
 ```
 zcoin-cli stop
 ```
 
-## 3. Delete cached data
+## 5. Delete cached data
 
 Delete zncache.dat and znpayments.dat that are located in the Zcoin home directory.
 
@@ -83,9 +83,9 @@ Delete zncache.dat and znpayments.dat that are located in the Zcoin home directo
  rm -v ~/.zcoin/znpayments.dat
 ```
 
-## 4. Upgrade Znode to the latest binary
+## 6. Upgrade Znode to the latest binary
 
-### 4.1 Download the latest binaries 
+### 6.1 Download the latest binaries 
 
 Download the latest binary into your home directory by entering the following commands
 
@@ -97,7 +97,7 @@ cd ~
 wget https://github.com/zcoinofficial/zcoin/releases/download/v0.13.8.10/zcoin-0.13.8.10-linux64.tar.gz
 ```
 
-### 4.2 Delete the old binaries 
+### 6.2 Delete the old binaries 
 
 List the downloaded znode versions
 ```
@@ -117,14 +117,14 @@ cd ~
 rm -rv zcoin-0.13.5
 ```
 
-### 4.3 Unpack the downloaded binaries
+### 6.3 Unpack the downloaded binaries
 
 ```
 cd ~
 tar xvzf zcoin-0.13.6.2-linux64.tar.gz
 ```
 
-### 4.4 Update the environment variable with new binary
+### 6.4 Update the environment variable with new binary
 
 Edit .bash_profile to update the PATH variable with zcoins binary files
 
@@ -150,7 +150,7 @@ Load changes into the current session
 source ~/.bash_profile
 ```
 
-## 5. Start Zcoin Daemon
+## 7. Start Zcoin Daemon
 
 Start zcoind again. 
 ```
@@ -165,6 +165,6 @@ You can always check the status of syncing by typing and check how far the block
 zcoin-cli getinfo
 ```
 
-## 6. Start your ZNode
+## 8. Start your ZNode
 From your wallet, go to **My Znodes** tab. Right click the node which you upgraded and click **Start Alias**. Enter the pass phrase and confirm.
 
