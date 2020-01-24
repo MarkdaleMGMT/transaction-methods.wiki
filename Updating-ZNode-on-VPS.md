@@ -56,7 +56,7 @@ The output should look similar to this:
 
 ```
 
-Extract the **blocks** attribute and find the associated hash using any zcoin block explorer.
+Extract the **blocks** attribute and find the associated hash using any zcoin [block explorer](https://explorer.zcoin.io/).
 For example in this case the **hash** for **block 235203** is `11287adf0f7c2b8e954821dd3644d81126597d4842ff5d57fa13e74aa46b70f6 `. We will need this later.
 
 ## 2. Mark the block invalid
@@ -121,7 +121,7 @@ rm -rv zcoin-0.13.5
 
 ```
 cd ~
-tar xvzf zcoin-qt-0.13.6.2-linux64.tar.gz
+tar xvzf zcoin-0.13.6.2-linux64.tar.gz
 ```
 
 ### 4.4 Update the environment variable with new binary
