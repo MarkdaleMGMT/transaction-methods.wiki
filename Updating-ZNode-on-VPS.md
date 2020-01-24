@@ -61,7 +61,7 @@ For example in this case the **hash** for **block 235203** is `11287adf0f7c2b8e9
 
 ## 2. Mark the block invalid
 
-With the block hash above, the reconsiderblock command is used. Example:
+With the block hash above, the reconsiderblock command is used as shown:
 
 ```
 zcoin-cli reconsiderblock 11287adf0f7c2b8e954821dd3644d81126597d4842ff5d57fa13e74aa46b70f6 
