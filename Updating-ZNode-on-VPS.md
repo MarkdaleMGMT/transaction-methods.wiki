@@ -74,6 +74,15 @@ zcoin-cli reconsiderblock 11287adf0f7c2b8e954821dd3644d81126597d4842ff5d57fa13e7
 zcoin-cli stop
 ```
 
+## 3. Delete cached data
+
+Delete zncache.dat and znpayments.dat that are located in the Zcoin home directory.
+
+```
+ rm -v ~/.zcoin/zncache.dat
+ rm -v ~/.zcoin/znpayments.dat
+```
+
 ## 4. Upgrade Znode to the latest binary
 
 ### 4.1 Download the latest binaries 
@@ -143,4 +152,19 @@ source ~/.bash_profile
 
 ## 5. Start Zcoin Daemon
 
+Start zcoind again. 
+```
+zcoind -daemon
+```
+
+The node will start syncing with the blockchain. This will take a while.
+
+You can always check the status of syncing by typing and check how far the block number has gone in relation to our Block Explorer.
+
+```
+zcoin-cli getinfo
+```
+
+## 6. Start your ZNode
+From your wallet, go to **My Znodes** tab. Right click the node which you upgraded and click **Start Alias**. Enter the pass phrase and confirm.
 
