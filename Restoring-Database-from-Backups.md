@@ -56,7 +56,7 @@ $ mysql -u <db_user> -p <database_name> < <sql_backup_file>
 Sample command:
 
 ```text
-$ mysql -u app -p live < live-20Jan2019.sql
+$ mysql -u app -p live < 'live-20Jan2019.sql
 ```
 
 It will then prompt you for a password as show in the screenshot below. Enter the password and hit **Enter**
