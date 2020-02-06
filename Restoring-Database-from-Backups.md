@@ -12,6 +12,8 @@ Download and install WinSCP, an ftp client which will be used to send files to a
 
 3. In the the left-panel, navigate to where you have downloaded the backup, on the right-panel navigate to where you want to transfer the backup. In the example below, the backup will be transferred to **/root/db\_backups**
 
+need to create a folder mentioned above
+
 ![image](https://user-images.githubusercontent.com/8964380/52918499-bd74b800-32c5-11e9-8699-8b97c4e05e92.png)
 
 
