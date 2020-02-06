@@ -70,6 +70,7 @@ If no messages are returned back, it means that the database is restored.
 # If Linux
 
 # If Mac
+- filezilla
 
 # which port? Port 22
 
