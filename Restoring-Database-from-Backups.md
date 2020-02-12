@@ -60,6 +60,8 @@ live-20Jan2019.sql  live-20Jan2019.sql.gz
 
 9. Restore the database with the backup. In the command below replace **&lt;db\_user&gt;** with the database username, **&lt;database\_name&gt;** with database name, **&lt;sql\_backup\_file&gt;** with extracted sql file.
 
+**Note that db_user and database_name are the same as set up in [Backend Setup](https://github.com/MarkdaleMGMT/fulldeployment/wiki/Backend-setup) credentials
+
 ```text
 $ mysql -u <db_user> -p <database_name> < <sql_backup_file>
 ```
