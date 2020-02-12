@@ -77,11 +77,3 @@ It will then prompt you for a password as show in the screenshot below. Enter th
 If no messages are returned back, it means that the database is restored.
 
 
-
-# If Linux
-
-# If Mac
-- filezilla
-
-# which port? Port 22
-
