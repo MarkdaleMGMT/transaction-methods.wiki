@@ -6,7 +6,7 @@ Download and install WinSCP, an ftp client which will be used to send files to a
 
 For Linux:
 ```
-sudo apt-get install filezilla
+$ sudo apt-get install filezilla
 ```
 
 For Mac:
