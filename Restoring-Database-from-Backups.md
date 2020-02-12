@@ -15,7 +15,8 @@ Download and install [Filezilla](https://filezilla-project.org/download.php?plat
 ## Transfer backup to the server
 
 1. Download the backup from the email to your PC. 
-2. Open WinSCP and Enter the **IP address** in the **Host name** field, then fill in the **username** and **password** and 22 for **port**. Click **Login**
+2. Open WinSCP and Enter the **IP address** in the **Host name** field, then fill in the **username** and **password**. Click **Login**
+**Port** should be **22**
 
 ![image](https://user-images.githubusercontent.com/8964380/52917832-dd07e280-32bd-11e9-8ac0-05e096b1e0b2.png)
 
