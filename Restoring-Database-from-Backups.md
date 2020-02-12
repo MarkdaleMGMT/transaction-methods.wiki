@@ -23,7 +23,7 @@ Download and install [Filezilla](https://filezilla-project.org/download.php?plat
 
 3. In the the left-panel, navigate to where you have downloaded the backup, on the right-panel navigate to where you want to transfer the backup. In the example below, the backup will be transferred to **/root/db\_backups**
 
-need to create a folder mentioned above
+***You will need to create the folder /root/db\_backups in order to transfer to it or choose any name and follow the same steps with that folder.***
 
 ![image](https://user-images.githubusercontent.com/8964380/52918499-bd74b800-32c5-11e9-8699-8b97c4e05e92.png)
 
