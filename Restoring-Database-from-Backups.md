@@ -1,7 +1,16 @@
 ## Install required software
 
+For Windows:
 Download and install WinSCP, an ftp client which will be used to send files to and from the server:  
 [https://winscp.net/eng/download.php](https://winscp.net/eng/download.php)
+
+For Linux:
+```
+sudo apt-get install filezilla
+```
+
+For Mac:
+Download and install [Filezilla](https://filezilla-project.org/download.php?platform=osx)
 
 ## Transfer backup to the server
 
