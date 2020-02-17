@@ -18,6 +18,7 @@ Here you can change what text gets sent to the invitee.
 For example to change the email subject:
 
 Go to the line below:
+
 ![](https://github.com/MarkdaleMGMT/frontend-app/blob/update/exchange_testing/picwiki.png)
 
 In the brackets where it says "Invitation to Qoinify" change this text to desired subject line.
