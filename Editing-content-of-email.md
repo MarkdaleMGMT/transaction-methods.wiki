@@ -1,4 +1,4 @@
-To change the subject line for the sign up email affiliate invitation
+To change information for email.
 
 In the terminal:
 ```
