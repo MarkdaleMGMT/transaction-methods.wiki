@@ -25,3 +25,5 @@ This table takes the spread defined in the fx_path and quotes prices for buy, as
 #### fx_raw_rates
 
 This table includes the rates called from other places such as banks.
+
+### fx_user
