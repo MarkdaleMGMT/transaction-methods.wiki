@@ -1,3 +1,27 @@
 ### How To Change Spread
 Log on to phyMyAdmin
-Go to 
+
+Go into live,tables,fx_path.
+
+Click edit by currency pair you'd like to change the sprea
+
+Change spread to new amount.
+
+Then click go on the bottom.
+
+Restart the backend to view changes in the front end.
+
+### What The Tables in the Database Mean
+
+#### fx_path
+
+This table is where the spread between currencies is assigned. The spread is the difference between the buy and ask prices and is set as a percentage.
+
+#### fx_quoted_rates
+
+This table takes the spread defined in the fx_path and quotes prices for buy, ask and mid.
+
+
+#### fx_raw_rates
+
+This table includes the rates called from other places such as banks.
