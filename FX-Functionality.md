@@ -27,3 +27,5 @@ This table takes the spread defined in the fx_path and quotes prices for buy, as
 This table includes the rates called from other places such as banks.
 
 ### fx_user
+
+The FX User transfers the funds when the user makes and exchange
