@@ -3,7 +3,7 @@ Log on to phyMyAdmin
 
 Go into live,tables,fx_path.
 
-Click edit by currency pair you'd like to change the sprea
+Click edit by currency pair you'd like to change the spread
 
 Change spread to new amount.
 
