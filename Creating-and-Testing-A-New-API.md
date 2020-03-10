@@ -28,6 +28,88 @@ module.exports = async function secret(req, res){ //Export a function with the s
     }
   };
 ```
-Using this project structure, we can copy the patterns and create an api with the following format
+Using this project structure, we can copy the patterns and create an api with the same format
 
-### Creating an API to return a simple string
+### Creating an API
+
+Our task is to create an API such that when a user makes a POST request to `/backend/contact/hello` with their username as a part of the request body, the backend server will respond "Hello [username]" as a msg.
+
+1. Since we want to create `/backend/contact/hello` a valid API path, lets first create a `hello.js` file in `transaction-methods/app/contact`
+2. Copy over the following code template into `hello.js`:
+```
+module.exports = async function hello(req, res){ //Export a function with the same filename
+    try{
+      
+    }
+    catch(err){
+      console.error(err);
+      res.status(400).send({msg: 'Error in processing withdrawal', error:err.message});
+    }
+  };
+```
+3. Since we expect the user to send their username as part of the request body, lets create a local variable to extract that:
+```
+module.exports = async function hello(req, res){ //Export a function with the same filename
+    try{
+      let username = req.body.username
+    }
+    catch(err){
+      console.error(err);
+      res.status(400).send({msg: 'Error in processing withdrawal', error:err.message});
+    }
+  };
+```
+4. We want to create message such that it is in the form "Hello [username]":
+```
+module.exports = async function hello(req, res){ //Export a function with the same filename
+    try{
+      let username = req.body.username
+      let user_msg = "Hello" + req.body.username
+
+    }
+    catch(err){
+      console.error(err);
+      res.status(400).send({msg: 'Error in processing withdrawal', error:err.message});
+    }
+  };
+```
+5. Now return that message to that user using `res`:
+```
+module.exports = async function hello(req, res){ //Export a function with the same filename
+    try{
+      let username = req.body.username
+      let user_msg = "Hello" + req.body.username
+      res.send({"msg": user_msg})
+    }
+    catch(err){
+      console.error(err);
+      res.status(400).send({msg: 'Error in processing withdrawal', error:err.message});
+    }
+  };
+```
+6. We are done with the new file, we just need to add the path to index.js found in `transaction-methods/app/contact`. Add the following line at the end of the file transaction-methods/app/contact/index.js.
+```
+app.post('/hello', require('./hello'));
+```
+7. Once that is done, let's restart the backend server with either of the following commands:
+
+From the transactions-method folder run:
+``` 
+pm2 restart ecosystem.config.js
+```
+
+Or, from the Full-Deployment server fun:
+``` 
+sh restartServer.sh transaction-method
+```
+### Testing w/ Postman
+To test if your new API works properly, we can use [Postman](https://www.postman.com/) to test the request
+1. Open Postman
+2. Create and save a new request from Postman with your new API path (http://localhost:3001/backend/contact/hello)
+3. Your request should look like the following
+![Header Tab](https://imgur.com/MpSTPkz)
+![Body Tab](https://imgur.com/D6uWNWP)
+4. Click send and it should return
+```
+msg: "hello newuser123"
+```
