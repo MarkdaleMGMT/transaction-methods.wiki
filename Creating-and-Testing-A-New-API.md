@@ -107,8 +107,8 @@ To test if your new API works properly, we can use [Postman](https://www.postman
 1. Open Postman
 2. Create and save a new request from Postman with your new API path (http://localhost:3001/backend/contact/hello)
 3. Your request should look like the following
-![Header Tab](https://imgur.com/MpSTPkz)
-![Body Tab](https://imgur.com/D6uWNWP)
+![Header Tab](https://imgur.com/MpSTPkz.jpg)
+![Body Tab](https://imgur.com/D6uWNWP.jpg)
 4. Click send and it should return
 ```
 msg: "hello newuser123"
