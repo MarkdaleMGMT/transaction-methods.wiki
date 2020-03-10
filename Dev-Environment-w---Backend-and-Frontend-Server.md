@@ -14,16 +14,29 @@ Lets first clone the FullDeployment repo and cd into it:
 git clone https://github.com/MarkdaleMGMT/FullDeployment.git
 cd FullDeployment
 ```
-Now we will install the dependencies needed to deploy a local instance:
+We will now clone each of the backend server, frontend server, and frontend app repos with the following command. The script will clone the develop branch for each of the repos:
+
+```
+sh cloneRepos.sh develop develop develop
+```
+
+Now we will install the dependencies needed to deploy the local instances:
 ```
 npm install
 ```
 ### Setting up a local backend and frontend server
-We will now set up a local instance of the backend and frontend server which can be accessed on [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) once this step is complete.
+We will now set up a local instance of the backend and frontend server which can be accessed on [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) once this section is complete.
+
+When doing the steps below, it will ask you to input credentials for database access. One of the members here will provide that to you.
 
 Follow the instructions [here](https://github.com/MarkdaleMGMT/FullDeployment/wiki/backend-setup) to set up a local instance of the backend server.
 
 Follow the instructions [here](https://github.com/MarkdaleMGMT/fulldeployment/wiki/frontendserver-setup) to set up a local instance of the backend server.
 
+If all goes well, accessing [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) on a browser or through Post-man (with a GET request) should return the following:
 ```
+{"msg":"hello! Server is up and running"}
+```
+### Setting Up Frontend App to local instances
+
 
