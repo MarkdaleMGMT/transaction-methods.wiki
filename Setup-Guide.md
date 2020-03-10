@@ -1,1 +1,0 @@
-this is where we will put the new setup guide
