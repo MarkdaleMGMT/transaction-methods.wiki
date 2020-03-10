@@ -28,4 +28,4 @@ This table includes the rates called from other places such as banks.
 
 ### fx_user
 
-The FX User transfers the funds when the user makes and exchange
+The FX User transfers the funds when the user makes an exchange. The FX User holds the funds stored on the system and all trades and exchanges goes through it. A transfer or exchange can an amount within the FX user balance. 
