@@ -28,3 +28,6 @@ module.exports = async function secret(req, res){ //Export a function with the s
     }
   };
 ```
+Using this project structure, we can copy the patterns and create an api with the following format
+
+### Creating an API to return a simple string
