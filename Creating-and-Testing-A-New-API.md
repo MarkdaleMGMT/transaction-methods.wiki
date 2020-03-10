@@ -87,7 +87,7 @@ module.exports = async function hello(req, res){ //Export a function with the sa
     }
   };
 ```
-6. We are done with the new file, we just need to add the path to index.js found in `transaction-methods/app/contact`. Add the following line at the end of the file transaction-methods/app/contact/index.js.
+6. We are done with the new file, we just need to add the path to index.js found in `transaction-methods/app/contact`. Add the following line at the end of the file `transaction-methods/app/contact/index.js`. This line basically says that we want to add POST request path under `/hello`, that uses the `./hello` file found under this folder i.e (`transaction-methods/app/contact`)
 ```
 app.post('/hello', require('./hello'));
 ```
