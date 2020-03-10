@@ -37,6 +37,22 @@ If all goes well, accessing [http://localhost:3000/backend](http://localhost:300
 ```
 {"msg":"hello! Server is up and running"}
 ```
-### Setting Up Frontend App to local instances
+### Setting Up Frontend App with local backend and frontend server
 
+Once we have the local backend and frontend server running, we want to run the frontend app as well. Lets run the following commands to make sure that all the dependencies are installed before running the frontend app.
+```
+cd frontend-app
+npm install
+```
+We'll run the frontend app locally with the following command. It should take a while but you should see a login screen on [http://localhost:3002/login](http://localhost:3002/login).
+```
+npm start
+```
+The last step is to connect our frontend-app to the local backend and frontend server from the previous section. With your favorite code editor go and edit `frontend-app/src/config/config.js`.
 
+Currently the code should look like this:
+![](https://imgur.com/IXsB7op)
+But we want it to look like this:
+![](https://imgur.com/m8rAqrb)
+
+Once you have changed it, try logging into [http://localhost:3002/login](http://localhost:3002/login). If that works then your local environment is ready.
