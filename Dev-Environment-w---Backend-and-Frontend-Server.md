@@ -18,3 +18,12 @@ Now we will install the dependencies needed to deploy a local instance:
 ```
 npm install
 ```
+### Setting up a local backend and frontend server
+We will now set up a local instance of the backend and frontend server which can be accessed on [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) once this step is complete.
+
+Follow the instructions [here](https://github.com/MarkdaleMGMT/FullDeployment/wiki/backend-setup) to set up a local instance of the backend server.
+
+Follow the instructions [here](https://github.com/MarkdaleMGMT/fulldeployment/wiki/frontendserver-setup) to set up a local instance of the backend server.
+
+```
+
