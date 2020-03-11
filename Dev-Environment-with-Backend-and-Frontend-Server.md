@@ -47,7 +47,7 @@ Lets repeat the same process with the frontend-server, but this time with just o
 sh setupFrontendDevServer.sh frontend-server
 ```
 
-If all goes well, accessing [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) on a browser or through Post-man (with a GET request) should return the following:
+If all goes well, accessing [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3001/frontend) on a browser or through Post-man (with a GET request) should return the following:
 ```
 {"msg":"hello! Server is up and running"}
 ```
