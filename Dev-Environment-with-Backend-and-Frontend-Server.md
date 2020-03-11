@@ -66,6 +66,7 @@ The last step is to connect our frontend-app to the local backend and frontend s
 
 Currently the code should look like this:
 ![](https://imgur.com/IXsB7op.jpg)
+
 But we want it to look like this:
 ![](https://imgur.com/m8rAqrb.jpg)
 
