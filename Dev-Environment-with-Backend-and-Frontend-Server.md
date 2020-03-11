@@ -29,9 +29,19 @@ We will now set up a local instance of the backend and frontend server which can
 
 When doing the steps below, it will ask you to input credentials for database access. One of the members here will provide that to you.
 
-Follow the instructions [here](https://github.com/MarkdaleMGMT/FullDeployment/wiki/backend-setup) to set up a local instance of the backend server.
+Lets set up the backend ecosystem credentials with the following command:
+```
+sh setupBackendEcosystem.sh transaction-methods
+```
+Then we want to deploy the server with:
+```
+sh setupBackendDevServer.sh transaction-methods
+```
 
-Follow the instructions [here](https://github.com/MarkdaleMGMT/fulldeployment/wiki/frontendserver-setup) to set up a local instance of the backend server.
+Lets repeat the same process with the frontend-server, but this time with just one command:
+```
+sh setupFrontendDevServer.sh frontend-server
+```
 
 If all goes well, accessing [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) on a browser or through Post-man (with a GET request) should return the following:
 ```
