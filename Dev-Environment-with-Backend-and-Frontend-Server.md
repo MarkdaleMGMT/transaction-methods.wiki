@@ -29,6 +29,10 @@ We will now set up a local instance of the backend and frontend server which can
 
 When doing the steps below, it will ask you to input credentials for database access. One of the members here will provide that to you.
 
+First, lets wipe out the existing servers from pm2:
+```
+sh killServers.sh
+```
 Lets set up the backend ecosystem credentials with the following command:
 ```
 sh setupBackendEcosystem.sh transaction-methods
