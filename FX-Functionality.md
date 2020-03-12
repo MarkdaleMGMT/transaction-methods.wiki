@@ -30,11 +30,6 @@ This table includes the rates called from other places such as banks.
 
 The FX User transfers the funds when the user makes an exchange. The FX User holds the funds stored on the system and all trades and exchanges goes through it. A transfer or exchange can an amount within the FX user balance. 
 
-#### How to Add a new Data Source for scraping exchange rates
+#### New Data Source For Exchange Rate Scraping
 
-- added a row to the API_info, (type, description, base_URL)
-- change FX_weight table, add a new row for the new data source, ensure the from_to makes sense
-- you'll need to add a new file for the particular exchange
-
-
-
+[Tutorial](https://github.com/MarkdaleMGMT/transaction-methods/wiki/FX-Functionality:-Adding-A-New-Data-Scraping-Source)
