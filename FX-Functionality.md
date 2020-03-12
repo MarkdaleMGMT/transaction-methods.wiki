@@ -34,6 +34,7 @@ The FX User transfers the funds when the user makes an exchange. The FX User hol
 
 - added a row to the API_info, (type, description, base_URL)
 - change FX_weight table, add a new row for the new data source, ensure the from_to makes sense
+- you'll need to add a new file for the particular exchange
 
 
 
