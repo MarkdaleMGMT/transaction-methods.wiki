@@ -40,3 +40,8 @@ Now restart the server by typing the following command:
 ```
 sh restartServer.sh transaction-methods
 ```
+## Ending Notes:
+You should be able to see new rates being scraped from your new source after 15 mins.
+![](https://i.imgur.com/n1FdrCf.jpg)
+
+Please look into how the other sources are scraped also from their respective files in the exchanges folder. It will give you insight when approaching similar sites.
