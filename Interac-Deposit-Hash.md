@@ -1,0 +1,1 @@
+https://qoinify.com/backend/payments/secret?username=adam
