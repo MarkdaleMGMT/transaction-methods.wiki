@@ -78,7 +78,7 @@ module.exports = async function hello(req, res){ //Export a function with the sa
 module.exports = async function hello(req, res){ //Export a function with the same filename
     try{
       let username = req.body.username
-      let user_msg = "Hello" + req.body.username
+      let user_msg = "Hello" + username
       res.send({"msg": user_msg})
     }
     catch(err){
@@ -113,3 +113,6 @@ To test if your new API works properly, we can use [Postman](https://www.postman
 ```
 msg: "hello newuser123"
 ```
+### Concluding Remarks:
+
+Everytime we make change to the codebase for the backend or frontend server, we need to restart pm2. So if you are in a situation where nothing changes, make sure that you ran `sh restartServer.sh transaction-method` or `sh restartServer.sh frontend-server`. If you are debugging, you can look into `pm2 log` to see the outputs of console.log commands.
