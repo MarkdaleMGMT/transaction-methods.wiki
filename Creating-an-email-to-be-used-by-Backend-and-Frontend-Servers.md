@@ -3,8 +3,10 @@ Currently, the backend and frontend servers use a node library called [nodemaile
 The process is simple:
 
 1.[Create a new google account](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp)
+
 2. Once you have created an account, Google will redirect you to the account homepage. Click on the Security tab on the left.
 ![](https://i.imgur.com/zkIPvzl.jpg)
+
 3. If you scroll down on the security page, you will see a section about `Less Secure Apps Access`.  Make sure that it is turned on like the image below
 ![](https://i.imgur.com/r0nSEje.jpg)
 
