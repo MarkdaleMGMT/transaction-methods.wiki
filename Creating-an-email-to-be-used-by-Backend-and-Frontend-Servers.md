@@ -2,7 +2,7 @@ Currently, the backend and frontend servers use a node library called [nodemaile
 
 The process is simple:
 
-1.[Create a new google account](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp)
+1. [Create a new google account](https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp)
 
 2. Once you have created an account, Google will redirect you to the account homepage. Click on the Security tab on the left.
 ![](https://i.imgur.com/zkIPvzl.jpg)
