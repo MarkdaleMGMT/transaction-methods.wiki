@@ -23,6 +23,7 @@ sh cloneRepos.sh develop develop develop
 Now we will install the dependencies needed to deploy the local instances:
 ```
 npm install
+npm install pm2@latest -g
 ```
 ### Setting up a local backend and frontend server
 We will now set up a local instance of the backend and frontend server which can be accessed on [http://localhost:3000/backend](http://localhost:3000/backend) and [http://localhost:3001/frontend](http://localhost:3000/frontend) once this section is complete.
