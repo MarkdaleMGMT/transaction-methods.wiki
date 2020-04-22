@@ -13,6 +13,9 @@ Restart the backend to view changes in the front end.
 
 ### What The Tables in the Database Mean
 
+#### api_info
+This table gives the program the information it needs to scrape the right data.
+
 #### fx_path
 
 This table is where the spread between currencies is assigned. The spread is the difference between the buy and ask prices and is set as a percentage.
