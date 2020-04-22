@@ -73,4 +73,6 @@ But we want it to look like this:
 
 Once you have changed it, try logging into [http://localhost:3002/login](http://localhost:3002/login). If that works then your local environment is ready.
 
+The frontend-app has hot-fixes, so whenever you change and save code on the frontend-app, your browser will change accordingly.
+
 If everything works out well, you can try [creating an API](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Creating-and-Testing-A-New-API)
