@@ -29,6 +29,9 @@ Let's create a row for freebitcoins. Like the other sources, this row will have 
 ### fx_weight table
 Let's create a row for freebitcoins here as well. Like the other rows, we'll keep frequency_min and weight as 15 and 1 respectively. Since freebitcoins converts the value of Clams into Bitcoins we'll be set that to CLAM_BTC accordingly. This part is important as this is the value that is passed as the argument to param in [freebitcoin.js](https://github.com/MarkdaleMGMT/transaction-methods/blob/develop/app/exchanges/freebitcoins.js)
 
+### fx_path table
+Ensure this table is populated.
+
 ## Part 5: Restarting the server
 
 Let's make sure we're in the FullDeployment server by typing 
