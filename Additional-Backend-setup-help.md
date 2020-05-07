@@ -38,7 +38,7 @@ Then run:
 ```
 pm2 log
 ```
-to view console.log statements in your code
+to view console log statements in your code.
 
 You can also view more lines by running:
 ```
