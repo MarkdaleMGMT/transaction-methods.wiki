@@ -9,3 +9,38 @@ and ensure "export const BACKEND_API = "http://localhost:3000/" + "backend/";" i
 Do the same for the Frontend Sever but if that doesn't work, then uncomment "export const FRONTEND_API = SERVERIP + "/frontend/";" 
 
 and re comment "export const FRONTEND_API = "http://localhost:3001/" + "frontend/";"
+
+#### Open Terminal
+Go to your terminal and run 
+```
+sh setupBackendDevServer.sh transaction-methods
+```
+```
+sh setupFrontendDevServer.sh frontend-server
+```
+```
+sh restartServer.sh transaction-methods
+```
+#### Viewing Backend changes
+After making changes to backend code restart the backend by running:
+```
+sh setupBackendDevServer.sh transaction-methods
+```
+and
+```
+sh restartServer.sh transaction-methods
+```
+Install pm2 by running:
+```
+npm install -g pm2 
+```
+Then run:
+```
+pm2 log
+```
+to view console.log statements in your code
+
+You can also view more lines by running:
+```
+pm2 log --lines 100(or whatever number you desire)
+```
