@@ -53,14 +53,6 @@ rm node_modules/
 ```
 then:
 ```
-rm -r -f node_modules/
-```
-followed by:
-```
-rm -r -f node_modules
-```
-and then:
-```
 sudo rm -r -f node_modules
 ```
 next:
