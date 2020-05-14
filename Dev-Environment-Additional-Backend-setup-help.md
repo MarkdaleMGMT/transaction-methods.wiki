@@ -44,3 +44,35 @@ You can also view more lines by running:
 ```
 pm2 log --lines 100(or whatever number you desire)
 ```
+
+### Remove Node Modules if needed
+Sometimes you may notice an error with node modules in the console log after running pm2 log. 
+In order to fix this, run:
+```
+rm node_modules/
+```
+then:
+```
+rm -r -f node_modules/
+```
+followed by:
+```
+rm -r -f node_modules
+```
+and then:
+```
+sudo rm -r -f node_modules
+```
+next:
+```
+ls
+```
+followed by:
+```
+rm package-lock.json 
+```
+then:
+```
+npm install
+```
+Then restart the Frontend Server.
