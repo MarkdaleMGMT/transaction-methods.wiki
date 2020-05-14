@@ -66,10 +66,11 @@ npm start
 The last step is to connect our frontend-app to the local backend and frontend server from the previous section. With your favorite code editor go and edit `frontend-app/src/config/config.js`.
 
 Currently the code should look like this:
-![](https://imgur.com/IXsB7op.jpg)
+![](https://imgur.com/m8rAqrb.jpg)
+
 
 But we want it to look like this:
-![](https://imgur.com/m8rAqrb.jpg)
+![](https://imgur.com/IXsB7op.jpg)
 
 Once you have changed it, try logging into [http://localhost:3002/login](http://localhost:3002/login). If that works then your local environment is ready.
 
