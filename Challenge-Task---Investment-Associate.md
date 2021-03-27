@@ -7,7 +7,7 @@ This challenge task will test your ability to use excel, powerpoint, and demonst
 - assume the sub shop sells 25 subs per day over the course of a year, create a pro-forma annual income statement.
 - e-mail your results to me attaching your excel spreadsheet, your slide deck, the answers to the questions above, and include your own thoughts and opinions about this challenge task.
 
-Note, for each 3 subs sold, 1 pop and 1 chips will also be sold (1 pop and 1 chips will be ordered 1/3 of the time a sub is sold). Each sub is sold for 5 dollars and each pop and chips are sold for 1 dollar each. Startup costs wear out in 1 year (startup costs must be replaced each year). The sub shop is open for 10 hours per day and minimum of 1 employee must be present at all times the shop is open.
+Note, for each 3 subs sold, 1 pop and 1 chips will also be sold (1 pop and 1 chips will be ordered 1/3 of the time a sub is sold). Each sub is sold for 5 dollars and each pop and chips are sold for 1 dollar. Startup costs wear out in 1 year (startup costs must be replaced each year). The sub shop is open for 10 hours per day and minimum of 1 employee must be present at all times the shop is open.
 
 ## variable costs
 
