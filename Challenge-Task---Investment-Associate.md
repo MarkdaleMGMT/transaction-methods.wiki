@@ -11,7 +11,10 @@ This challenge task will test your ability to use excel, powerpoint, and demonst
 
 ## notes
 
-For each 3 subs sold, 1 pop and 1 chips will also be sold (1 pop and 1 chips will be ordered 1/3 of the time a sub is sold). Each sub is sold for 5 dollars and a pop and chips are sold for 1 dollar each. Startup costs wear out in 1 year (startup costs must be replaced each year). The sub shop is open for 10 hours per day and a minimum of 1 employee must be present at all times the shop is open.
+* for each 3 subs sold, 1 pop and 1 chips will also be sold (1 pop and 1 chips will be ordered 1/3 of the time a sub is sold)
+* each sub is sold for 5 dollars and a pop and chips are sold for 1 dollar each
+* startup costs wear out in 1 year (startup costs must be replaced each year)
+* the sub shop is open for 10 hours per day and a minimum of 1 employee must be present at all times the shop is open
 
 ## variable costs
 
