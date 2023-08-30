@@ -15,7 +15,7 @@ This challenge task will test your ability to use Excel, PowerBI, and demonstrat
 - use the Excel CSV file labelled "Challenge Task 2 Data".
 - bring the data found in this Excel CSV into PowerBI, and clean the data using the Power Query Editor.
 - display the data in PowerBI.
-- hint, this data is a general ledger of transactions over a period of time. It contains transaction data and values. So, you could use this data to display income/expense values, or balance sheet values.
+- hint, this data is a general ledger of transactions over a period of time. It contains transaction data and asset/liability values. So, you could use this data to display income/expense reports, or balance sheet data.
 - once you've completed the preceding steps, share a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
 
 
