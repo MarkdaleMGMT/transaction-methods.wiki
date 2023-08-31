@@ -1,4 +1,4 @@
-This challenge task will test your ability to use Excel, PowerBI, and demonstrate your ability to use Power Query Editor, Excel Macros, and write some DAX. This task should take no more than a couple of hours. Choose to complete either task or both.
+This challenge task will test your ability to use Excel, PowerBI, and demonstrate your ability to use Power Query Editor, Excel Macros, and writing DAX Expressions / Measures. This task should take no more than a couple of hours. Choose to complete either task or both.
 
 ## Challenge Task #1
 
