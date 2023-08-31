@@ -3,22 +3,24 @@ This challenge task will test your ability to use Excel, PowerBI, and demonstrat
 ## Challenge Task #1
 
 - use the excel file provided labelled "Challenge Task 1 Data" and re-work the tab labelled "Data Entry" so that a user can update the account values on various tabs by a certain date, taking into consideration the cashflow for the period. Use a Macro to do this.
+- assume that new values will create new data rows in the associated tabs for each investment.
 - take into consideration that some values will be null and some values will be empty.
 - feel free to re-work the spreadsheet in whatever way you desire in order to make it work in the way you envision.
 - once the spreadsheet data can be updated, visualize the date using PowerBI.
 - hint, use the Power Query Editor within PowerBI to clean up the data before you display it.
-- within PowerBI, make a table, pie chart, graphs, etc. It doesn't have to be complex, just something useful that will demonstrate your ability to use PowerBI.
-- once you've completed the preceding steps, share your Excel file, a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
+- within PowerBI, make a table, pie chart, graphs, or any other display you think is relevant. It doesn't have to be complex, just something useful that will demonstrate your ability to visualize data using PowerBI.
+- once you've completed the preceding steps, share your updated Excel file, a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
 
 ## Challenge Task #2
 
 - use the Excel CSV file labelled "Challenge Task 2 Data".
 - bring the data found in this Excel CSV into PowerBI, and clean the data using the Power Query Editor.
-- display the data in PowerBI.
-- hint, this data is a general ledger of transactions over a period of time. It contains transaction data and asset/liability values. So, you could use this data to display income/expense reports, or balance sheet data.
-- once you've completed the preceding steps, share a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
+- display the data in PowerBI using tables, charts, graphs, etc. Be creative.
+- hint, the data used for this task includes a general ledger of transactions over a period of time exported from our bookkeeping software. It contains transaction data and asset/liability values. So, you could use this data to display income/expense reports, or balance sheet data, etc.
+- once you've completed the preceding steps, share your results with a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
 
 
 ## FAQs
 
 What if some information is missing? use your discretion, make your own assumptions, be creative.
+Feel free to ask questions and provide feedback if the instructions are not clear.
