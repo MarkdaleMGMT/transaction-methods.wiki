@@ -10,7 +10,7 @@ This challenge task will test your ability to use Excel, PowerBI, and demonstrat
 - feel free to re-work the spreadsheet in whatever way you desire in order to make it work in the way you envision.
 - once the spreadsheet data can be updated, visualize the date using PowerBI.
 - hint, use the Power Query Editor within PowerBI to clean up the data before you display it.
-- within PowerBI, make a table, pie chart, graphs, or any other display you think is relevant. It doesn't have to be complex, just something useful that will demonstrate your ability to visualize data using PowerBI.
+- within PowerBI, make a table, pie chart, graphs, or any other display you think is relevant. It doesn't have to be complex, just something useful that will demonstrate your ability to visualize data using PowerBI. Note: most applicants display a pie chart of the SUM of all values, when what is useful is just displaying a pie chart of the most recent values of each account.
 - once you've completed the preceding steps, share your updated Excel file, a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
 
 ## Challenge Task #2
