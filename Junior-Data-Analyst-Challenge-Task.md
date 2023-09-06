@@ -63,8 +63,10 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 ### FAQs:
 
-•	Missing Information? If any information seems absent or ambiguous, use your discretion and make educated assumptions. Creativity is encouraged.
+* **Missing Information?** If any information seems absent or ambiguous, use your discretion and make educated assumptions. Creativity is encouraged.
 
-•	Clarifications: If any part of the instructions seems unclear, don't hesitate to reach out for clarification. We appreciate feedback that helps improve the clarity of our processes.
+* **Clarifications:** If any part of the instructions seems unclear, don't hesitate to reach out for clarification. We appreciate feedback that helps improve the clarity of our processes.
 
-* Evaluation: Your submission will be evaluated based on how well you can follow the instructions provided, how your output demonstrates creativity, and how well potential users could use the data illustrated.
+* **Evaluation:** Your submission will be evaluated based on how well you can follow the instructions provided, how your output demonstrates creativity, and how well potential users could use the data illustrated.
+
+* **Feedback:** Feel free to provide your feedback about these challenge tasks, how could we improve this process in the future?
