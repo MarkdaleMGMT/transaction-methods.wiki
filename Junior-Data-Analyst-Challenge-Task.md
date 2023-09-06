@@ -38,17 +38,17 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 
 ## Challenge Task #2: General Ledger Data Representation
-### ** 1.	Data Import:**
+### 1.	Data Import:
 
 •	File: Use the provided Excel CSV named "Challenge Task 2 Data."
 
 •	Action: Import this data into PowerBI.
 
-### ** 2.	Data Cleaning:**
+### 2.	Data Cleaning:
 
 •	Cleanse the imported data using the Power Query Editor in PowerBI.
 
-### ** 3.	Visualization:**
+### 3.	Visualization:
 
 •	The provided data consists of a general ledger capturing transactions over time, sourced from our accounting software. It contains transaction data and asset/liability values. To see what the data represents, you may need some understanding of basic accounting (debits, credits, etc).
 
@@ -56,12 +56,12 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	Be creative and use visualizations that best represent the data insights.
 
-### ** 4.	Submission:**
+### 4.	Submission:
 
 •	Share your results via a PowerBI link and/or a PDF report generated from PowerBI with James by your assigned deadline.
 
 
-### ** FAQs:**
+### FAQs:
 
 •	Missing Information? If any information seems absent or ambiguous, use your discretion and make educated assumptions. Creativity is encouraged.
 
