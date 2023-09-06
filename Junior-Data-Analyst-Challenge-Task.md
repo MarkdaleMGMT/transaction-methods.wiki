@@ -40,9 +40,9 @@ This challenge task is linked to applicants for the following position: [Junior 
 ## Challenge Task #2: General Ledger Data Representation
 ### 1.	Data Import:
 
-•	File: Use the provided Excel CSV named "Challenge Task 2 Data."
+•	**File:** Use the provided Excel CSV named "Challenge Task 2 Data."
 
-•	Action: Import this data into PowerBI.
+•	**Action:** Import this data into PowerBI.
 
 ### 2.	Data Cleaning:
 
