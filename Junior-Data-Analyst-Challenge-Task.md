@@ -34,7 +34,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 ### **3.	Submission:**
 
-•	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your assigned deadline.
+•	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your Chosen deadline.
 
 
 ## Challenge Task #2: General Ledger Data Representation
@@ -58,7 +58,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 ### 4.	Submission:
 
-•	Share your results via a PowerBI link and/or a PDF report generated from PowerBI with James by your assigned deadline.
+•	Share your results via a PowerBI link and/or a PDF report generated from PowerBI with James by your Chosen deadline.
 
 
 ### FAQs:
