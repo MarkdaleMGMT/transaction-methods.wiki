@@ -12,7 +12,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**File:** Use the provided Excel file named "Challenge Task 1 Data."
 
-•	**Target:** Re-work the tab labelled "Data Entry" so that users can update account values by writing new rows on various tabs by a specific date, reflecting the cashflow for that period.
+•	**Target:** Re-work the tab labelled "Data Entry" so that users can update account values by writing new rows to various tabs by a specific date, reflecting the cashflow for that period.
 
 •	**Macro:** Implement a Macro to assist in the above task. Hint, create a button, etc.
 
