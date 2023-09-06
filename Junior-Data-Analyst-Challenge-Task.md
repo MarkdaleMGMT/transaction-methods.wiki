@@ -10,27 +10,27 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 **1.	Excel Data Transformation:**
 
-•	File: Use the provided Excel file named "Challenge Task 1 Data."
+•	**File:** Use the provided Excel file named "Challenge Task 1 Data."
 
-•	Target: Re-work the tab labelled "Data Entry" so that users can update account values on various tabs by a specific date, reflecting the cashflow for that period.
+•	**Target:** Re-work the tab labelled "Data Entry" so that users can update account values on various tabs by a specific date, reflecting the cashflow for that period.
 
-•	Macro: Implement a Macro to assist in the above task. Hint, create a button, etc.
+•	**Macro:** Implement a Macro to assist in the above task. Hint, create a button, etc.
 
-•	Data Addition: Assume adding new values will create new rows in the respective tabs for each investment.
+•	**Data Addition:** Assume adding new values will create new rows in the respective tabs for each investment.
 
-•	Data Integrity: Account for null values and empty cells. Design the sheet to handle these gracefully.
+•	**Data Integrity:** Account for null values and empty cells. Design the sheet to handle these gracefully.
 
-•	Flexibility: Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward.
+•	**Flexibility:** Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward.
 
-•	Finance Skills: Use the benchmark data found alongside the Canadian Stocks data to compare the returns of the Canadian stocks to their benchmark. Hint IRR.
+•	**Finance Skills:** Use the benchmark data found alongside the Canadian Stocks data to compare the returns of the Canadian stocks to their benchmark. Hint IRR.
 
 **2.	PowerBI Visualization:**
 
-•	Data Cleaning: Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
+•	**Data Cleaning:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
 
-•	Visualization: Design tables, pie charts, graphs, etc., in PowerBI to represent the data.
+•	**Visualization:** Design tables, pie charts, graphs, etc., in PowerBI to represent the data.
 
-•	Note: Most applicants represent the SUM of all values. But what is more insightful to only display the most recent values of each account in a pie chart of current asset allocation or a table summarizing the current value of investments.
+•	**Note:** Most applicants represent the SUM of all values. But what is more insightful to only display the most recent values of each account in a pie chart of current asset allocation or a table summarizing the current value of investments.
 
 **3.	Submission:**
 
