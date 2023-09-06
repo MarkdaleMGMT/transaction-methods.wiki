@@ -8,7 +8,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 ## Challenge Task #1: Data Manipulation and Visualization
 
-**1.	Excel Data Transformation:**
+### **1.	Excel Data Transformation:**
 
 •	**File:** Use the provided Excel file named "Challenge Task 1 Data."
 
@@ -24,7 +24,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Finance Skills:** Use the benchmark data found alongside the Canadian Stocks data to compare the returns of the Canadian stocks to their benchmark. Hint IRR.
 
-**2.	PowerBI Visualization:**
+### **2.	PowerBI Visualization:**
 
 •	**Data Cleaning:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
 
@@ -32,7 +32,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Note:** Most applicants represent the SUM of all values. But what is more insightful to only display the most recent values of each account in a pie chart of current asset allocation or a table summarizing the current value of investments.
 
-**3.	Submission:**
+### **3.	Submission:**
 
 •	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your assigned deadline.
 
