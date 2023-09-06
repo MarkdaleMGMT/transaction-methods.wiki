@@ -37,13 +37,18 @@ This challenge task is linked to applicants for the following position: [Junior 
 •	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your assigned deadline.
 
 
-## Challenge Task #2
-
-- use the Excel CSV file labelled "Challenge Task 2 Data".
-- bring the data found in this Excel CSV into PowerBI, and clean the data using the Power Query Editor.
-- display the data in PowerBI using tables, charts, graphs, etc. Be creative.
-- hint, the data used for this task includes a general ledger of transactions over a period of time exported from our bookkeeping software. It contains transaction data and asset/liability values. So, you could use this data to display income/expense reports, or balance sheet data, etc.
-- once you've completed the preceding steps, share your results with a PowerBI link and/or PDF report generated from PowerBI with James by your assigned due date.
+**## Challenge Task #2: General Ledger Data Representation**
+**### 1.	Data Import:**
+•	File: Use the provided Excel CSV named "Challenge Task 2 Data."
+•	Action: Import this data into PowerBI.
+**### 2.	Data Cleaning:**
+•	Cleanse the imported data using the Power Query Editor in PowerBI.
+### **3.	Visualization:**
+•	The provided data consists of a general ledger capturing transactions over time, sourced from our accounting software. It contains transaction data and asset/liability values. To see what the data represents, you may need some understanding of basic accounting (debits, credits, etc).
+•	Showcase the data in tables, charts, or graphs in PowerBI. Consider creating visuals such as income/expense reports or balance sheets.
+•	Be creative and use visualizations that best represent the data insights.
+**### 4.	Submission:**
+•	Share your results via a PowerBI link and/or a PDF report generated from PowerBI with James by your assigned deadline.
 
 
 ## FAQs
