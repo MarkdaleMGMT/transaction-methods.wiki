@@ -1,7 +1,9 @@
 This challenge task is linked to applicants for the following position: [Junior Data Analyst](https://markdalefinancialmanagement.com/junior-data-analyst/).
 
 **Objective:** This task aims to test your proficiency with Excel, PowerBI, Power Query Editor, Excel Macros, and your skills in writing DAX Expressions / Measures.
+
 **Time:** We anticipate these tasks taking no more than a couple of hours.
+
 **Tasks:** You can choose to complete either Task #1, Task #2, or both.
 
 ## Challenge Task #1: Data Manipulation and Visualization
