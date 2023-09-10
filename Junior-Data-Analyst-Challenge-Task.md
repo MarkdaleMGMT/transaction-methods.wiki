@@ -14,11 +14,9 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Target:** Re-work the tab labelled "Data Entry" so that users can update account values by writing new rows to various tabs by a specific date, reflecting the cashflow for that period.
 
-•	**Macro:** Implement a Macro to assist in the above task. Hint, create a button, etc.
+•	**Macro:** Implement a Macro to assist in the above task. Hint, create a button that will write new rows of data, etc.
 
-•	**Data Addition:** Assume adding new values will create new rows in the respective tabs for each investment.
-
-•	**Data Integrity:** Account for null values and empty cells. Design the sheet to handle these gracefully.
+•	**Data Integrity:** Account for null values and empty cells when writing new rows of data. Design the sheet to handle these gracefully.
 
 •	**Flexibility:** Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward.
 
