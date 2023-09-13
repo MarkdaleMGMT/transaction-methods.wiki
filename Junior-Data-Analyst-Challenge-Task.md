@@ -46,6 +46,8 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	Cleanse the imported data using the Power Query Editor in PowerBI.
 
+•	What makes Challenge Task # 2 "challenging" is transforming the data. Being able to recognize what the data is (a list of transactions by associated bookkeeping account) and then using the data in an illustrative way that tells the end user things about the data that they otherwise wouldn't be able to see if they simply looked at the unformatted data with the human eye.
+
 ### 3.	Visualization:
 
 •	The provided data consists of a general ledger capturing transactions over time, sourced from our accounting software. It contains transaction data and asset/liability values. To see what the data represents, you may need some understanding of basic accounting (debits, credits, etc).
